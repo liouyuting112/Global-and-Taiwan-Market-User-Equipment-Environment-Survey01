@@ -1,7 +1,7 @@
 {
   "country_code": "id",
   "country_name": "印尼",
-  "update_time": "2026-11-30 12:03:19",
+  "update_time": "2026-12-01 19:33:57",
   "data": {
     "platform": {
       "all": {
@@ -9,15 +9,15 @@
         "data": [
           {
             "name": "Desktop",
-            "value": 58.37
+            "value": 59.8
           },
           {
             "name": "Mobile",
-            "value": 41.13
+            "value": 39.74
           },
           {
             "name": "Tablet",
-            "value": 0.49
+            "value": 0.47
           }
         ]
       }
@@ -28,19 +28,19 @@
         "data": [
           {
             "name": "Windows",
-            "value": 50.74
+            "value": 52.33
           },
           {
             "name": "Android",
-            "value": 32.85
+            "value": 31.79
           },
           {
             "name": "iOS",
-            "value": 8.99
+            "value": 8.62
           },
           {
             "name": "OS X",
-            "value": 3.54
+            "value": 3.46
           },
           {
             "name": "Linux",
@@ -48,7 +48,7 @@
           },
           {
             "name": "macOS",
-            "value": 1.42
+            "value": 1.35
           }
         ]
       },
@@ -57,11 +57,11 @@
         "data": [
           {
             "name": "Android",
-            "value": 78.68
+            "value": 78.86
           },
           {
             "name": "iOS",
-            "value": 21.28
+            "value": 21.11
           },
           {
             "name": "Linux",
@@ -74,23 +74,23 @@
         "data": [
           {
             "name": "Windows",
-            "value": 87.28
+            "value": 87.84
           },
           {
             "name": "OS X",
-            "value": 6.1
+            "value": 5.81
           },
           {
             "name": "Linux",
-            "value": 3.99
+            "value": 3.91
           },
           {
             "name": "macOS",
-            "value": 2.45
+            "value": 2.26
           },
           {
             "name": "Chrome OS",
-            "value": 0.19
+            "value": 0.18
           }
         ]
       },
@@ -99,15 +99,19 @@
         "data": [
           {
             "name": "Android",
-            "value": 61.91
+            "value": 60.6
           },
           {
             "name": "iOS",
-            "value": 38.06
+            "value": 39.36
           },
           {
             "name": "Linux",
             "value": 0.03
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
           }
         ]
       }
@@ -118,27 +122,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 76.89
+            "value": 78.1
           },
           {
             "name": "Safari",
-            "value": 9.5
+            "value": 9.2
           },
           {
             "name": "Edge",
-            "value": 6.81
+            "value": 6.28
           },
           {
             "name": "Firefox",
-            "value": 3.4
+            "value": 3.12
           },
           {
             "name": "Samsung Internet",
-            "value": 1.52
+            "value": 1.41
           },
           {
             "name": "Opera",
-            "value": 0.9
+            "value": 0.81
           }
         ]
       },
@@ -147,27 +151,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 75.49
+            "value": 75.33
           },
           {
             "name": "Safari",
-            "value": 18.04
+            "value": 18.16
           },
           {
             "name": "Samsung Internet",
-            "value": 3.48
+            "value": 3.36
           },
           {
             "name": "UC Browser",
-            "value": 1.34
+            "value": 1.46
           },
           {
             "name": "Opera",
-            "value": 1.11
+            "value": 1.14
           },
           {
             "name": "Firefox",
-            "value": 0.22
+            "value": 0.25
           }
         ]
       },
@@ -176,23 +180,23 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 77.92
+            "value": 80.0
           },
           {
             "name": "Edge",
-            "value": 11.58
+            "value": 10.42
           },
           {
             "name": "Firefox",
-            "value": 5.67
+            "value": 5.06
           },
           {
             "name": "Safari",
-            "value": 3.4
+            "value": 3.15
           },
           {
             "name": "Opera",
-            "value": 0.75
+            "value": 0.59
           },
           {
             "name": "Brave",
@@ -205,23 +209,23 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 71.14
+            "value": 71.51
           },
           {
             "name": "Safari",
-            "value": 19.86
+            "value": 20.5
           },
           {
             "name": "Android",
-            "value": 4.25
+            "value": 3.77
           },
           {
             "name": "Samsung Internet",
-            "value": 1.79
+            "value": 1.53
           },
           {
             "name": "Opera",
-            "value": 1.56
+            "value": 1.48
           },
           {
             "name": "UC Browser",
@@ -235,24 +239,24 @@
         "url": "https://gs.statcounter.com/screen-resolution-stats/all/indonesia",
         "data": [
           {
+            "name": "1920x1080",
+            "value": 10.27
+          },
+          {
             "name": "1280x720",
-            "value": 7.89
+            "value": 7.58
           },
           {
             "name": "1366x768",
-            "value": 7.61
-          },
-          {
-            "name": "1920x1080",
-            "value": 6.78
+            "value": 7.24
           },
           {
             "name": "1536x864",
-            "value": 5.38
+            "value": 6.4
           },
           {
             "name": "360x800",
-            "value": 4.96
+            "value": 5.02
           }
         ]
       },
@@ -261,23 +265,23 @@
         "data": [
           {
             "name": "360x800",
-            "value": 8.7
+            "value": 9.24
           },
           {
             "name": "414x896",
-            "value": 4.57
+            "value": 4.74
           },
           {
             "name": "384x832",
-            "value": 4.53
+            "value": 4.35
           },
           {
             "name": "393x873",
-            "value": 3.54
+            "value": 3.58
           },
           {
             "name": "390x844",
-            "value": 3.35
+            "value": 3.4
           }
         ]
       },
@@ -285,24 +289,24 @@
         "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/indonesia",
         "data": [
           {
+            "name": "1920x1080",
+            "value": 21.8
+          },
+          {
             "name": "1280x720",
-            "value": 17.87
+            "value": 16.18
           },
           {
             "name": "1366x768",
-            "value": 17.07
-          },
-          {
-            "name": "1920x1080",
-            "value": 15.22
+            "value": 15.34
           },
           {
             "name": "1536x864",
-            "value": 12.17
+            "value": 13.6
           },
           {
-            "name": "800x600",
-            "value": 7.52
+            "name": "2560x1600",
+            "value": 5.31
           }
         ]
       },
@@ -310,24 +314,24 @@
         "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/indonesia",
         "data": [
           {
-            "name": "1138x712",
-            "value": 6.64
+            "name": "820x1180",
+            "value": 6.83
           },
           {
-            "name": "820x1180",
-            "value": 6.49
+            "name": "1138x712",
+            "value": 6.14
           },
           {
             "name": "1098x686",
-            "value": 5.72
+            "value": 5.75
           },
           {
             "name": "712x1138",
-            "value": 5.38
+            "value": 5.27
           },
           {
-            "name": "601x1007",
-            "value": 4.38
+            "name": "1280x800",
+            "value": 4.6
           }
         ]
       }
@@ -338,15 +342,15 @@
         "data": [
           {
             "name": "Unknown",
-            "value": 21.81
+            "value": 21.25
           },
           {
             "name": "Apple",
-            "value": 21.27
+            "value": 21.1
           },
           {
             "name": "Samsung",
-            "value": 13.9
+            "value": 14.14
           },
           {
             "name": "Oppo",
@@ -354,7 +358,7 @@
           },
           {
             "name": "Xiaomi",
-            "value": 10.76
+            "value": 11.12
           }
         ]
       },
@@ -363,15 +367,15 @@
         "data": [
           {
             "name": "Unknown",
-            "value": 21.81
+            "value": 21.25
           },
           {
             "name": "Apple",
-            "value": 21.27
+            "value": 21.1
           },
           {
             "name": "Samsung",
-            "value": 13.9
+            "value": 14.14
           },
           {
             "name": "Oppo",
@@ -379,7 +383,7 @@
           },
           {
             "name": "Xiaomi",
-            "value": 10.76
+            "value": 11.12
           }
         ]
       }
@@ -390,23 +394,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 38.06
+            "value": 39.36
           },
           {
             "name": "Samsung",
-            "value": 25.28
+            "value": 25.05
           },
           {
             "name": "Xiaomi",
-            "value": 22.69
+            "value": 22.25
           },
           {
             "name": "Huawei",
-            "value": 4.94
+            "value": 4.73
           },
           {
             "name": "Infinix",
-            "value": 3.68
+            "value": 3.71
           }
         ]
       },
@@ -415,23 +419,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 38.06
+            "value": 39.36
           },
           {
             "name": "Samsung",
-            "value": 25.28
+            "value": 25.05
           },
           {
             "name": "Xiaomi",
-            "value": 22.69
+            "value": 22.25
           },
           {
             "name": "Huawei",
-            "value": 4.94
+            "value": 4.73
           },
           {
             "name": "Infinix",
-            "value": 3.68
+            "value": 3.71
           }
         ]
       }
@@ -442,23 +446,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 91.42
+            "value": 91.01
           },
           {
             "name": "bing",
-            "value": 3.44
+            "value": 3.67
           },
           {
             "name": "DuckDuckGo",
-            "value": 2.32
+            "value": 2.74
           },
           {
             "name": "Yahoo!",
-            "value": 1.87
+            "value": 1.88
           },
           {
             "name": "YANDEX",
-            "value": 0.9
+            "value": 0.64
           }
         ]
       },
@@ -467,23 +471,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 93.31
+            "value": 92.86
           },
           {
             "name": "DuckDuckGo",
-            "value": 3.98
+            "value": 4.75
           },
           {
             "name": "YANDEX",
-            "value": 1.54
+            "value": 1.1
           },
           {
             "name": "bing",
-            "value": 0.84
+            "value": 0.97
           },
           {
             "name": "Yahoo!",
-            "value": 0.27
+            "value": 0.26
           }
         ]
       },
@@ -492,23 +496,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 88.9
+            "value": 88.57
           },
           {
             "name": "bing",
-            "value": 6.81
+            "value": 7.14
           },
           {
             "name": "Yahoo!",
-            "value": 3.97
+            "value": 3.96
           },
           {
             "name": "DuckDuckGo",
-            "value": 0.21
+            "value": 0.23
           },
           {
             "name": "YANDEX",
-            "value": 0.09
+            "value": 0.07
           }
         ]
       },
@@ -517,23 +521,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 97.26
+            "value": 97.32
           },
           {
             "name": "DuckDuckGo",
-            "value": 1.25
+            "value": 1.39
           },
           {
             "name": "bing",
-            "value": 0.75
+            "value": 0.78
           },
           {
             "name": "YANDEX",
-            "value": 0.48
+            "value": 0.32
           },
           {
             "name": "Yahoo!",
-            "value": 0.22
+            "value": 0.17
           }
         ]
       }
@@ -544,23 +548,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 71.38
+            "value": 80.25
           },
           {
             "name": "YouTube",
-            "value": 17.0
+            "value": 10.52
           },
           {
             "name": "Instagram",
-            "value": 8.57
+            "value": 6.69
           },
           {
             "name": "Twitter",
-            "value": 1.56
+            "value": 1.35
           },
           {
             "name": "Pinterest",
-            "value": 0.84
+            "value": 0.66
           }
         ]
       },
@@ -569,23 +573,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 74.25
+            "value": 82.39
           },
           {
             "name": "YouTube",
-            "value": 15.28
+            "value": 9.57
           },
           {
             "name": "Instagram",
-            "value": 8.74
+            "value": 6.73
           },
           {
             "name": "Twitter",
-            "value": 1.24
+            "value": 0.96
           },
           {
             "name": "Pinterest",
-            "value": 0.23
+            "value": 0.16
           }
         ]
       },
@@ -594,23 +598,23 @@
         "data": [
           {
             "name": "YouTube",
-            "value": 48.61
-          },
-          {
-            "name": "Pinterest",
-            "value": 15.87
+            "value": 38.41
           },
           {
             "name": "Facebook",
-            "value": 10.09
+            "value": 17.35
+          },
+          {
+            "name": "Pinterest",
+            "value": 15.4
           },
           {
             "name": "Twitter",
-            "value": 9.54
+            "value": 12.53
           },
           {
             "name": "LinkedIn",
-            "value": 7.06
+            "value": 5.63
           }
         ]
       },
@@ -618,24 +622,24 @@
         "url": "https://gs.statcounter.com/social-media-stats/tablet/indonesia",
         "data": [
           {
-            "name": "YouTube",
-            "value": 60.97
+            "name": "Facebook",
+            "value": 51.17
           },
           {
-            "name": "Facebook",
-            "value": 29.61
+            "name": "YouTube",
+            "value": 23.59
           },
           {
             "name": "Instagram",
-            "value": 4.35
-          },
-          {
-            "name": "Pinterest",
-            "value": 2.43
+            "value": 9.05
           },
           {
             "name": "Twitter",
-            "value": 2.14
+            "value": 7.85
+          },
+          {
+            "name": "Pinterest",
+            "value": 6.36
           }
         ]
       }

@@ -1,7 +1,7 @@
 {
   "country_code": "europe",
   "country_name": "歐洲",
-  "update_time": "2026-11-30 11:55:40",
+  "update_time": "2026-12-01 19:26:39",
   "data": {
     "platform": {
       "all": {
@@ -9,15 +9,15 @@
         "data": [
           {
             "name": "Mobile",
-            "value": 54.45
+            "value": 53.52
           },
           {
             "name": "Desktop",
-            "value": 43.46
+            "value": 44.25
           },
           {
             "name": "Tablet",
-            "value": 2.09
+            "value": 2.23
           }
         ]
       }
@@ -28,27 +28,27 @@
         "data": [
           {
             "name": "Android",
-            "value": 36.06
+            "value": 35.06
           },
           {
             "name": "Windows",
-            "value": 33.2
+            "value": 33.54
           },
           {
             "name": "iOS",
-            "value": 20.83
+            "value": 21.08
           },
           {
             "name": "OS X",
-            "value": 4.45
-          },
-          {
-            "name": "macOS",
-            "value": 2.67
+            "value": 4.98
           },
           {
             "name": "Linux",
-            "value": 2.14
+            "value": 2.36
+          },
+          {
+            "name": "macOS",
+            "value": 2.33
           }
         ]
       },
@@ -57,15 +57,11 @@
         "data": [
           {
             "name": "Android",
-            "value": 63.67
+            "value": 62.71
           },
           {
             "name": "iOS",
-            "value": 36.32
-          },
-          {
-            "name": "Linux",
-            "value": 0.01
+            "value": 37.27
           }
         ]
       },
@@ -74,23 +70,23 @@
         "data": [
           {
             "name": "Windows",
-            "value": 77.13
+            "value": 76.59
           },
           {
             "name": "OS X",
-            "value": 10.34
-          },
-          {
-            "name": "macOS",
-            "value": 6.21
+            "value": 11.37
           },
           {
             "name": "Linux",
-            "value": 4.96
+            "value": 5.38
+          },
+          {
+            "name": "macOS",
+            "value": 5.32
           },
           {
             "name": "Chrome OS",
-            "value": 1.34
+            "value": 1.33
           },
           {
             "name": "FreeBSD",
@@ -103,18 +99,18 @@
         "data": [
           {
             "name": "Android",
-            "value": 55.65
+            "value": 55.83
           },
           {
             "name": "iOS",
-            "value": 44.28
+            "value": 44.09
           },
           {
             "name": "Linux",
             "value": 0.06
           },
           {
-            "name": "Windows",
+            "name": "BlackBerry OS",
             "value": 0.01
           }
         ]
@@ -126,27 +122,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 60.02
+            "value": 60.36
           },
           {
             "name": "Safari",
-            "value": 20.13
+            "value": 19.21
           },
           {
             "name": "Edge",
-            "value": 7.11
+            "value": 7.04
           },
           {
             "name": "Firefox",
-            "value": 4.23
+            "value": 4.46
           },
           {
             "name": "Samsung Internet",
-            "value": 3.16
+            "value": 3.18
           },
           {
             "name": "Opera",
-            "value": 2.71
+            "value": 2.28
           }
         ]
       },
@@ -155,27 +151,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 62.07
+            "value": 62.69
           },
           {
             "name": "Safari",
-            "value": 28.91
+            "value": 27.97
           },
           {
             "name": "Samsung Internet",
-            "value": 5.31
+            "value": 5.4
           },
           {
             "name": "Opera",
-            "value": 1.14
+            "value": 1.13
           },
           {
             "name": "Firefox",
-            "value": 1.02
+            "value": 1.1
           },
           {
             "name": "Yandex Browser",
-            "value": 0.72
+            "value": 0.83
           }
         ]
       },
@@ -184,27 +180,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 57.85
+            "value": 58.01
           },
           {
             "name": "Edge",
-            "value": 15.87
-          },
-          {
-            "name": "Safari",
-            "value": 8.78
+            "value": 15.42
           },
           {
             "name": "Firefox",
-            "value": 8.45
+            "value": 8.75
+          },
+          {
+            "name": "Safari",
+            "value": 8.2
           },
           {
             "name": "Opera",
-            "value": 4.73
+            "value": 3.71
           },
           {
-            "name": "Yandex Browser",
-            "value": 1.64
+            "name": "Mozilla",
+            "value": 2.07
           }
         ]
       },
@@ -213,27 +209,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 53.18
+            "value": 52.75
           },
           {
             "name": "Safari",
-            "value": 27.95
+            "value": 27.86
           },
           {
             "name": "Android",
-            "value": 13.55
+            "value": 13.98
           },
           {
             "name": "Samsung Internet",
-            "value": 2.01
+            "value": 2.02
           },
           {
             "name": "Opera",
-            "value": 1.43
+            "value": 1.52
           },
           {
             "name": "Yandex Browser",
-            "value": 0.74
+            "value": 0.75
           }
         ]
       }
@@ -244,23 +240,23 @@
         "data": [
           {
             "name": "1920x1080",
-            "value": 13.85
+            "value": 14.25
           },
           {
             "name": "414x896",
-            "value": 9.83
+            "value": 9.08
           },
           {
             "name": "384x832",
-            "value": 6.14
+            "value": 5.83
           },
           {
             "name": "1536x864",
-            "value": 4.83
+            "value": 5.03
           },
           {
             "name": "390x844",
-            "value": 4.4
+            "value": 4.23
           }
         ]
       },
@@ -269,23 +265,23 @@
         "data": [
           {
             "name": "414x896",
-            "value": 17.89
+            "value": 16.81
           },
           {
             "name": "384x832",
-            "value": 11.06
+            "value": 10.68
           },
           {
             "name": "390x844",
-            "value": 8.02
+            "value": 7.85
+          },
+          {
+            "name": "360x800",
+            "value": 6.33
           },
           {
             "name": "393x873",
-            "value": 5.64
-          },
-          {
-            "name": "360x780",
-            "value": 5.38
+            "value": 5.19
           }
         ]
       },
@@ -294,23 +290,23 @@
         "data": [
           {
             "name": "1920x1080",
-            "value": 32.11
+            "value": 32.44
           },
           {
             "name": "1536x864",
-            "value": 11.21
-          },
-          {
-            "name": "2560x1440",
-            "value": 5.53
+            "value": 11.47
           },
           {
             "name": "1366x768",
-            "value": 4.59
+            "value": 4.98
           },
           {
-            "name": "800x600",
-            "value": 4.49
+            "name": "2560x1440",
+            "value": 4.87
+          },
+          {
+            "name": "1280x720",
+            "value": 4.53
           }
         ]
       },
@@ -319,23 +315,23 @@
         "data": [
           {
             "name": "1280x800",
-            "value": 10.85
+            "value": 11.2
           },
           {
             "name": "800x1280",
-            "value": 9.92
+            "value": 10.09
           },
           {
             "name": "768x1024",
-            "value": 9.52
+            "value": 9.15
           },
           {
             "name": "810x1080",
-            "value": 4.32
+            "value": 4.27
           },
           {
             "name": "820x1180",
-            "value": 2.59
+            "value": 2.6
           }
         ]
       }
@@ -346,23 +342,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 36.32
+            "value": 37.27
           },
           {
             "name": "Samsung",
-            "value": 33.56
+            "value": 32.97
           },
           {
             "name": "Xiaomi",
-            "value": 14.62
+            "value": 13.49
           },
           {
             "name": "Unknown",
-            "value": 2.73
+            "value": 3.25
           },
           {
             "name": "Motorola",
-            "value": 2.12
+            "value": 2.21
           }
         ]
       },
@@ -371,23 +367,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 36.32
+            "value": 37.27
           },
           {
             "name": "Samsung",
-            "value": 33.56
+            "value": 32.97
           },
           {
             "name": "Xiaomi",
-            "value": 14.62
+            "value": 13.49
           },
           {
             "name": "Unknown",
-            "value": 2.73
+            "value": 3.25
           },
           {
             "name": "Motorola",
-            "value": 2.12
+            "value": 2.21
           }
         ]
       }
@@ -398,23 +394,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 44.27
+            "value": 44.08
           },
           {
             "name": "Samsung",
-            "value": 31.48
+            "value": 32.0
           },
           {
             "name": "Amazon",
-            "value": 8.52
+            "value": 8.45
           },
           {
             "name": "Lenovo",
-            "value": 4.16
+            "value": 4.1
           },
           {
-            "name": "Xiaomi",
-            "value": 3.41
+            "name": "Unknown",
+            "value": 3.27
           }
         ]
       },
@@ -423,23 +419,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 44.27
+            "value": 44.08
           },
           {
             "name": "Samsung",
-            "value": 31.48
+            "value": 32.0
           },
           {
             "name": "Amazon",
-            "value": 8.52
+            "value": 8.45
           },
           {
             "name": "Lenovo",
-            "value": 4.16
+            "value": 4.1
           },
           {
-            "name": "Xiaomi",
-            "value": 3.41
+            "name": "Unknown",
+            "value": 3.27
           }
         ]
       }
@@ -450,23 +446,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 88.77
+            "value": 88.28
           },
           {
             "name": "bing",
-            "value": 5.58
+            "value": 5.62
           },
           {
             "name": "YANDEX",
-            "value": 2.5
+            "value": 2.61
           },
           {
             "name": "Yahoo!",
-            "value": 1.51
+            "value": 1.74
           },
           {
             "name": "DuckDuckGo",
-            "value": 0.77
+            "value": 0.82
           }
         ]
       },
@@ -475,23 +471,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 96.09
+            "value": 95.87
           },
           {
             "name": "YANDEX",
-            "value": 1.91
+            "value": 2.03
           },
           {
             "name": "DuckDuckGo",
-            "value": 0.53
+            "value": 0.57
           },
           {
             "name": "bing",
-            "value": 0.48
+            "value": 0.49
           },
           {
             "name": "Ecosia",
-            "value": 0.44
+            "value": 0.47
           }
         ]
       },
@@ -500,23 +496,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 73.59
+            "value": 73.23
           },
           {
             "name": "bing",
-            "value": 15.66
+            "value": 15.23
           },
           {
             "name": "Yahoo!",
-            "value": 4.31
+            "value": 4.92
           },
           {
             "name": "YANDEX",
-            "value": 3.93
+            "value": 3.98
           },
           {
             "name": "DuckDuckGo",
-            "value": 1.28
+            "value": 1.32
           }
         ]
       },
@@ -525,23 +521,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 84.1
+            "value": 83.41
           },
           {
             "name": "bing",
-            "value": 13.22
+            "value": 13.79
           },
           {
             "name": "YANDEX",
-            "value": 1.01
+            "value": 1.04
           },
           {
             "name": "DuckDuckGo",
-            "value": 0.73
+            "value": 0.81
           },
           {
             "name": "Yahoo!",
-            "value": 0.41
+            "value": 0.39
           }
         ]
       }
@@ -552,23 +548,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 82.24
+            "value": 81.2
           },
           {
             "name": "Instagram",
-            "value": 5.06
+            "value": 5.48
           },
           {
             "name": "Twitter",
-            "value": 4.15
+            "value": 5.38
           },
           {
             "name": "YouTube",
-            "value": 3.47
+            "value": 3.26
           },
           {
             "name": "Pinterest",
-            "value": 2.48
+            "value": 2.4
           }
         ]
       },
@@ -577,23 +573,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 85.49
+            "value": 84.1
           },
           {
             "name": "Instagram",
-            "value": 5.37
+            "value": 6.0
           },
           {
             "name": "Twitter",
-            "value": 3.53
+            "value": 4.66
           },
           {
             "name": "YouTube",
-            "value": 3.01
+            "value": 2.82
           },
           {
             "name": "reddit",
-            "value": 1.32
+            "value": 1.24
           }
         ]
       },
@@ -602,23 +598,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 52.44
+            "value": 58.31
           },
           {
             "name": "Pinterest",
-            "value": 14.24
+            "value": 12.01
           },
           {
             "name": "Twitter",
-            "value": 10.06
+            "value": 11.24
           },
           {
             "name": "YouTube",
-            "value": 7.76
+            "value": 6.81
           },
           {
             "name": "reddit",
-            "value": 6.84
+            "value": 5.65
           }
         ]
       },
@@ -627,23 +623,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 74.02
+            "value": 74.27
           },
           {
             "name": "Pinterest",
-            "value": 11.25
+            "value": 11.56
           },
           {
             "name": "Twitter",
-            "value": 4.89
+            "value": 6.09
           },
           {
             "name": "YouTube",
-            "value": 4.38
+            "value": 3.89
           },
           {
             "name": "Instagram",
-            "value": 3.89
+            "value": 2.82
           }
         ]
       }
