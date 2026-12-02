@@ -1,0 +1,640 @@
+{
+  "country_code": "nz",
+  "country_name": "紐西蘭",
+  "update_time": "2026-12-03 02:11:41",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/new-zealand",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 54.64
+          },
+          {
+            "name": "Mobile",
+            "value": 42.23
+          },
+          {
+            "name": "Tablet",
+            "value": 3.13
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/new-zealand",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 36.4
+          },
+          {
+            "name": "Android",
+            "value": 23.04
+          },
+          {
+            "name": "iOS",
+            "value": 22.95
+          },
+          {
+            "name": "OS X",
+            "value": 8.26
+          },
+          {
+            "name": "macOS",
+            "value": 4.95
+          },
+          {
+            "name": "Chrome OS",
+            "value": 2.39
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/new-zealand",
+        "data": [
+          {
+            "name": "Android",
+            "value": 51.19
+          },
+          {
+            "name": "iOS",
+            "value": 48.81
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/new-zealand",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 67.49
+          },
+          {
+            "name": "OS X",
+            "value": 15.3
+          },
+          {
+            "name": "macOS",
+            "value": 9.17
+          },
+          {
+            "name": "Chrome OS",
+            "value": 4.43
+          },
+          {
+            "name": "Linux",
+            "value": 3.61
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/new-zealand",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 64.56
+          },
+          {
+            "name": "Android",
+            "value": 35.39
+          },
+          {
+            "name": "Linux",
+            "value": 0.06
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/new-zealand",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 56.96
+          },
+          {
+            "name": "Safari",
+            "value": 24.93
+          },
+          {
+            "name": "Edge",
+            "value": 8.74
+          },
+          {
+            "name": "Firefox",
+            "value": 3.47
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.03
+          },
+          {
+            "name": "Opera",
+            "value": 1.2
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/new-zealand",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 51.22
+          },
+          {
+            "name": "Safari",
+            "value": 39.36
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 6.06
+          },
+          {
+            "name": "Firefox",
+            "value": 1.68
+          },
+          {
+            "name": "Edge",
+            "value": 0.63
+          },
+          {
+            "name": "Opera",
+            "value": 0.56
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/new-zealand",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 61.16
+          },
+          {
+            "name": "Edge",
+            "value": 15.38
+          },
+          {
+            "name": "Safari",
+            "value": 13.5
+          },
+          {
+            "name": "Firefox",
+            "value": 5.06
+          },
+          {
+            "name": "Opera",
+            "value": 1.72
+          },
+          {
+            "name": "Brave",
+            "value": 1.69
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/new-zealand",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 62.08
+          },
+          {
+            "name": "Safari",
+            "value": 30.18
+          },
+          {
+            "name": "Android",
+            "value": 2.88
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.72
+          },
+          {
+            "name": "Edge",
+            "value": 1.22
+          },
+          {
+            "name": "Opera",
+            "value": 0.77
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/new-zealand",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 12.88
+          },
+          {
+            "name": "414x896",
+            "value": 9.06
+          },
+          {
+            "name": "1536x864",
+            "value": 4.83
+          },
+          {
+            "name": "384x832",
+            "value": 4.7
+          },
+          {
+            "name": "390x844",
+            "value": 4.21
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/new-zealand",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 21.23
+          },
+          {
+            "name": "384x832",
+            "value": 10.93
+          },
+          {
+            "name": "390x844",
+            "value": 9.84
+          },
+          {
+            "name": "360x800",
+            "value": 6.0
+          },
+          {
+            "name": "360x780",
+            "value": 5.08
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/new-zealand",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 23.71
+          },
+          {
+            "name": "1536x864",
+            "value": 8.92
+          },
+          {
+            "name": "1366x768",
+            "value": 7.53
+          },
+          {
+            "name": "2560x1440",
+            "value": 5.09
+          },
+          {
+            "name": "1280x720",
+            "value": 4.58
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/new-zealand",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 10.49
+          },
+          {
+            "name": "1280x800",
+            "value": 8.66
+          },
+          {
+            "name": "820x1180",
+            "value": 8.22
+          },
+          {
+            "name": "810x1080",
+            "value": 6.5
+          },
+          {
+            "name": "800x1280",
+            "value": 5.67
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/new-zealand",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 48.81
+          },
+          {
+            "name": "Samsung",
+            "value": 36.76
+          },
+          {
+            "name": "Oppo",
+            "value": 5.39
+          },
+          {
+            "name": "Unknown",
+            "value": 2.94
+          },
+          {
+            "name": "Xiaomi",
+            "value": 1.49
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/new-zealand",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 48.81
+          },
+          {
+            "name": "Samsung",
+            "value": 36.76
+          },
+          {
+            "name": "Oppo",
+            "value": 5.39
+          },
+          {
+            "name": "Unknown",
+            "value": 2.94
+          },
+          {
+            "name": "Xiaomi",
+            "value": 1.49
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/new-zealand",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 64.56
+          },
+          {
+            "name": "Samsung",
+            "value": 29.13
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.93
+          },
+          {
+            "name": "Huawei",
+            "value": 0.75
+          },
+          {
+            "name": "Unknown",
+            "value": 0.68
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/new-zealand",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 64.56
+          },
+          {
+            "name": "Samsung",
+            "value": 29.13
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.93
+          },
+          {
+            "name": "Huawei",
+            "value": 0.75
+          },
+          {
+            "name": "Unknown",
+            "value": 0.68
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/new-zealand",
+        "data": [
+          {
+            "name": "Google",
+            "value": 88.82
+          },
+          {
+            "name": "bing",
+            "value": 7.9
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.27
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.24
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.26
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/new-zealand",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.33
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.17
+          },
+          {
+            "name": "bing",
+            "value": 0.47
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.37
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.33
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/new-zealand",
+        "data": [
+          {
+            "name": "Google",
+            "value": 80.23
+          },
+          {
+            "name": "bing",
+            "value": 15.31
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.24
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.36
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.31
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/new-zealand",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.74
+          },
+          {
+            "name": "bing",
+            "value": 1.2
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.58
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.28
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.16
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/new-zealand",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 67.56
+          },
+          {
+            "name": "Twitter",
+            "value": 10.15
+          },
+          {
+            "name": "reddit",
+            "value": 6.87
+          },
+          {
+            "name": "Pinterest",
+            "value": 5.99
+          },
+          {
+            "name": "YouTube",
+            "value": 4.82
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/new-zealand",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 71.74
+          },
+          {
+            "name": "Twitter",
+            "value": 10.27
+          },
+          {
+            "name": "reddit",
+            "value": 6.19
+          },
+          {
+            "name": "Instagram",
+            "value": 5.01
+          },
+          {
+            "name": "YouTube",
+            "value": 4.99
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/new-zealand",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 38.62
+          },
+          {
+            "name": "Pinterest",
+            "value": 27.81
+          },
+          {
+            "name": "reddit",
+            "value": 13.02
+          },
+          {
+            "name": "Twitter",
+            "value": 11.78
+          },
+          {
+            "name": "YouTube",
+            "value": 5.88
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/new-zealand",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 79.32
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.97
+          },
+          {
+            "name": "Twitter",
+            "value": 5.53
+          },
+          {
+            "name": "reddit",
+            "value": 1.86
+          },
+          {
+            "name": "Instagram",
+            "value": 0.97
+          }
+        ]
+      }
+    }
+  }
+}
