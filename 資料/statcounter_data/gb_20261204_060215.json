@@ -1,0 +1,644 @@
+{
+  "country_code": "gb",
+  "country_name": "英國",
+  "update_time": "2026-12-04 05:58:34",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 51.97
+          },
+          {
+            "name": "Desktop",
+            "value": 43.6
+          },
+          {
+            "name": "Tablet",
+            "value": 4.42
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/united-kingdom",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 30.85
+          },
+          {
+            "name": "iOS",
+            "value": 29.04
+          },
+          {
+            "name": "Android",
+            "value": 27.58
+          },
+          {
+            "name": "OS X",
+            "value": 7.25
+          },
+          {
+            "name": "macOS",
+            "value": 2.76
+          },
+          {
+            "name": "Linux",
+            "value": 1.34
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 51.43
+          },
+          {
+            "name": "Android",
+            "value": 48.56
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/united-kingdom",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 71.35
+          },
+          {
+            "name": "OS X",
+            "value": 16.78
+          },
+          {
+            "name": "macOS",
+            "value": 6.39
+          },
+          {
+            "name": "Linux",
+            "value": 3.1
+          },
+          {
+            "name": "Chrome OS",
+            "value": 2.38
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Android",
+            "value": 50.44
+          },
+          {
+            "name": "iOS",
+            "value": 49.54
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/united-kingdom",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 52.0
+          },
+          {
+            "name": "Safari",
+            "value": 28.26
+          },
+          {
+            "name": "Edge",
+            "value": 11.55
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.38
+          },
+          {
+            "name": "Firefox",
+            "value": 1.74
+          },
+          {
+            "name": "Android",
+            "value": 0.92
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 51.92
+          },
+          {
+            "name": "Safari",
+            "value": 40.24
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 5.88
+          },
+          {
+            "name": "Firefox",
+            "value": 0.6
+          },
+          {
+            "name": "Edge",
+            "value": 0.45
+          },
+          {
+            "name": "Opera",
+            "value": 0.33
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/united-kingdom",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 53.18
+          },
+          {
+            "name": "Edge",
+            "value": 25.67
+          },
+          {
+            "name": "Safari",
+            "value": 13.51
+          },
+          {
+            "name": "Firefox",
+            "value": 3.27
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.86
+          },
+          {
+            "name": "Opera",
+            "value": 1.21
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 43.03
+          },
+          {
+            "name": "Safari",
+            "value": 33.74
+          },
+          {
+            "name": "Android",
+            "value": 20.59
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.48
+          },
+          {
+            "name": "Edge",
+            "value": 0.5
+          },
+          {
+            "name": "Opera",
+            "value": 0.41
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/united-kingdom",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 17.25
+          },
+          {
+            "name": "414x896",
+            "value": 11.28
+          },
+          {
+            "name": "390x844",
+            "value": 5.4
+          },
+          {
+            "name": "384x832",
+            "value": 5.07
+          },
+          {
+            "name": "375x812",
+            "value": 4.02
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 21.57
+          },
+          {
+            "name": "390x844",
+            "value": 10.32
+          },
+          {
+            "name": "384x832",
+            "value": 9.54
+          },
+          {
+            "name": "375x812",
+            "value": 7.39
+          },
+          {
+            "name": "360x780",
+            "value": 5.61
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/united-kingdom",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 39.8
+          },
+          {
+            "name": "1536x864",
+            "value": 9.04
+          },
+          {
+            "name": "1280x720",
+            "value": 4.22
+          },
+          {
+            "name": "1366x768",
+            "value": 3.48
+          },
+          {
+            "name": "2560x1440",
+            "value": 3.07
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 11.61
+          },
+          {
+            "name": "800x1280",
+            "value": 10.04
+          },
+          {
+            "name": "1280x800",
+            "value": 9.73
+          },
+          {
+            "name": "810x1080",
+            "value": 5.12
+          },
+          {
+            "name": "601x962",
+            "value": 4.62
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 51.43
+          },
+          {
+            "name": "Samsung",
+            "value": 32.38
+          },
+          {
+            "name": "Google",
+            "value": 4.12
+          },
+          {
+            "name": "Motorola",
+            "value": 3.16
+          },
+          {
+            "name": "Xiaomi",
+            "value": 2.22
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 51.43
+          },
+          {
+            "name": "Samsung",
+            "value": 32.38
+          },
+          {
+            "name": "Google",
+            "value": 4.12
+          },
+          {
+            "name": "Motorola",
+            "value": 3.16
+          },
+          {
+            "name": "Xiaomi",
+            "value": 2.22
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 49.54
+          },
+          {
+            "name": "Samsung",
+            "value": 22.36
+          },
+          {
+            "name": "Amazon",
+            "value": 18.02
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.41
+          },
+          {
+            "name": "Unknown",
+            "value": 3.25
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 49.54
+          },
+          {
+            "name": "Samsung",
+            "value": 22.36
+          },
+          {
+            "name": "Amazon",
+            "value": 18.02
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.41
+          },
+          {
+            "name": "Unknown",
+            "value": 3.25
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/united-kingdom",
+        "data": [
+          {
+            "name": "Google",
+            "value": 89.96
+          },
+          {
+            "name": "bing",
+            "value": 7.01
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.6
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.77
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.34
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.62
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.6
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.58
+          },
+          {
+            "name": "bing",
+            "value": 0.54
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.33
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/united-kingdom",
+        "data": [
+          {
+            "name": "Google",
+            "value": 72.24
+          },
+          {
+            "name": "bing",
+            "value": 20.83
+          },
+          {
+            "name": "Yahoo!",
+            "value": 4.94
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.22
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.48
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Google",
+            "value": 76.93
+          },
+          {
+            "name": "bing",
+            "value": 21.59
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.86
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.43
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.11
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/united-kingdom",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 69.25
+          },
+          {
+            "name": "Twitter",
+            "value": 13.01
+          },
+          {
+            "name": "Instagram",
+            "value": 6.2
+          },
+          {
+            "name": "reddit",
+            "value": 4.73
+          },
+          {
+            "name": "Pinterest",
+            "value": 3.3
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/united-kingdom",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 70.29
+          },
+          {
+            "name": "Twitter",
+            "value": 13.39
+          },
+          {
+            "name": "Instagram",
+            "value": 7.9
+          },
+          {
+            "name": "reddit",
+            "value": 4.61
+          },
+          {
+            "name": "YouTube",
+            "value": 1.8
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/united-kingdom",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 64.2
+          },
+          {
+            "name": "Twitter",
+            "value": 12.28
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.56
+          },
+          {
+            "name": "reddit",
+            "value": 6.21
+          },
+          {
+            "name": "YouTube",
+            "value": 3.98
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/united-kingdom",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 73.99
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.79
+          },
+          {
+            "name": "Twitter",
+            "value": 8.87
+          },
+          {
+            "name": "YouTube",
+            "value": 3.11
+          },
+          {
+            "name": "Instagram",
+            "value": 1.53
+          }
+        ]
+      }
+    }
+  }
+}
