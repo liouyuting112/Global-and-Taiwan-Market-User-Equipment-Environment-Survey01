@@ -1,0 +1,648 @@
+{
+  "country_code": "vn",
+  "country_name": "越南",
+  "update_time": "2026-12-04 19:30:09",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/viet-nam",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 77.64
+          },
+          {
+            "name": "Desktop",
+            "value": 21.23
+          },
+          {
+            "name": "Tablet",
+            "value": 1.12
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/viet-nam",
+        "data": [
+          {
+            "name": "Android",
+            "value": 48.64
+          },
+          {
+            "name": "iOS",
+            "value": 31.0
+          },
+          {
+            "name": "Windows",
+            "value": 17.76
+          },
+          {
+            "name": "Linux",
+            "value": 1.1
+          },
+          {
+            "name": "macOS",
+            "value": 0.78
+          },
+          {
+            "name": "OS X",
+            "value": 0.71
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/viet-nam",
+        "data": [
+          {
+            "name": "Android",
+            "value": 61.24
+          },
+          {
+            "name": "iOS",
+            "value": 38.74
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/viet-nam",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 87.29
+          },
+          {
+            "name": "Linux",
+            "value": 5.37
+          },
+          {
+            "name": "macOS",
+            "value": 3.81
+          },
+          {
+            "name": "OS X",
+            "value": 3.48
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.05
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/viet-nam",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 51.27
+          },
+          {
+            "name": "Android",
+            "value": 48.71
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/viet-nam",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 66.74
+          },
+          {
+            "name": "Safari",
+            "value": 22.62
+          },
+          {
+            "name": "Coc Coc",
+            "value": 3.89
+          },
+          {
+            "name": "UC Browser",
+            "value": 2.32
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.05
+          },
+          {
+            "name": "Edge",
+            "value": 1.01
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/viet-nam",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 62.93
+          },
+          {
+            "name": "Safari",
+            "value": 27.96
+          },
+          {
+            "name": "Coc Coc",
+            "value": 3.07
+          },
+          {
+            "name": "UC Browser",
+            "value": 2.96
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.46
+          },
+          {
+            "name": "Opera",
+            "value": 0.33
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/viet-nam",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 80.81
+          },
+          {
+            "name": "Coc Coc",
+            "value": 6.95
+          },
+          {
+            "name": "Edge",
+            "value": 4.53
+          },
+          {
+            "name": "Firefox",
+            "value": 3.11
+          },
+          {
+            "name": "Safari",
+            "value": 2.8
+          },
+          {
+            "name": "Opera",
+            "value": 0.64
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/viet-nam",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 63.93
+          },
+          {
+            "name": "Safari",
+            "value": 27.64
+          },
+          {
+            "name": "Coc Coc",
+            "value": 3.14
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.96
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.74
+          },
+          {
+            "name": "Android",
+            "value": 0.75
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/viet-nam",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 17.25
+          },
+          {
+            "name": "360x800",
+            "value": 8.33
+          },
+          {
+            "name": "1920x1080",
+            "value": 7.33
+          },
+          {
+            "name": "384x832",
+            "value": 4.1
+          },
+          {
+            "name": "390x844",
+            "value": 3.62
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/viet-nam",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 22.08
+          },
+          {
+            "name": "360x800",
+            "value": 10.38
+          },
+          {
+            "name": "384x832",
+            "value": 5.22
+          },
+          {
+            "name": "390x844",
+            "value": 4.64
+          },
+          {
+            "name": "385x854",
+            "value": 4.28
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/viet-nam",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 34.61
+          },
+          {
+            "name": "2560x1600",
+            "value": 12.63
+          },
+          {
+            "name": "1280x1200",
+            "value": 10.41
+          },
+          {
+            "name": "1536x864",
+            "value": 8.13
+          },
+          {
+            "name": "1366x768",
+            "value": 6.0
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/viet-nam",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 18.77
+          },
+          {
+            "name": "601x1007",
+            "value": 8.13
+          },
+          {
+            "name": "800x1280",
+            "value": 4.32
+          },
+          {
+            "name": "810x1080",
+            "value": 4.02
+          },
+          {
+            "name": "1280x800",
+            "value": 3.82
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/viet-nam",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 38.73
+          },
+          {
+            "name": "Samsung",
+            "value": 21.4
+          },
+          {
+            "name": "Oppo",
+            "value": 16.06
+          },
+          {
+            "name": "Xiaomi",
+            "value": 12.62
+          },
+          {
+            "name": "Vivo",
+            "value": 5.16
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/viet-nam",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 38.73
+          },
+          {
+            "name": "Samsung",
+            "value": 21.4
+          },
+          {
+            "name": "Oppo",
+            "value": 16.06
+          },
+          {
+            "name": "Xiaomi",
+            "value": 12.62
+          },
+          {
+            "name": "Vivo",
+            "value": 5.16
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/viet-nam",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 51.26
+          },
+          {
+            "name": "Samsung",
+            "value": 32.36
+          },
+          {
+            "name": "Xiaomi",
+            "value": 10.16
+          },
+          {
+            "name": "Huawei",
+            "value": 1.8
+          },
+          {
+            "name": "Oppo",
+            "value": 1.37
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/viet-nam",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 51.26
+          },
+          {
+            "name": "Samsung",
+            "value": 32.36
+          },
+          {
+            "name": "Xiaomi",
+            "value": 10.16
+          },
+          {
+            "name": "Huawei",
+            "value": 1.8
+          },
+          {
+            "name": "Oppo",
+            "value": 1.37
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/viet-nam",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.06
+          },
+          {
+            "name": "CocCoc",
+            "value": 4.37
+          },
+          {
+            "name": "bing",
+            "value": 0.35
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.17
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.02
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/viet-nam",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.28
+          },
+          {
+            "name": "CocCoc",
+            "value": 3.64
+          },
+          {
+            "name": "bing",
+            "value": 0.02
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.02
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/viet-nam",
+        "data": [
+          {
+            "name": "Google",
+            "value": 84.61
+          },
+          {
+            "name": "CocCoc",
+            "value": 10.56
+          },
+          {
+            "name": "bing",
+            "value": 3.2
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.47
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.08
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/viet-nam",
+        "data": [
+          {
+            "name": "Google",
+            "value": 94.82
+          },
+          {
+            "name": "CocCoc",
+            "value": 4.96
+          },
+          {
+            "name": "bing",
+            "value": 0.13
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.04
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.03
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/viet-nam",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 58.59
+          },
+          {
+            "name": "Facebook",
+            "value": 26.97
+          },
+          {
+            "name": "Twitter",
+            "value": 8.34
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.94
+          },
+          {
+            "name": "reddit",
+            "value": 1.37
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/viet-nam",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 64.5
+          },
+          {
+            "name": "Facebook",
+            "value": 26.42
+          },
+          {
+            "name": "Twitter",
+            "value": 6.27
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.9
+          },
+          {
+            "name": "Instagram",
+            "value": 0.81
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/viet-nam",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 34.11
+          },
+          {
+            "name": "YouTube",
+            "value": 26.9
+          },
+          {
+            "name": "Twitter",
+            "value": 18.59
+          },
+          {
+            "name": "Pinterest",
+            "value": 11.67
+          },
+          {
+            "name": "reddit",
+            "value": 4.17
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/viet-nam",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 84.75
+          },
+          {
+            "name": "Facebook",
+            "value": 8.87
+          },
+          {
+            "name": "Twitter",
+            "value": 2.36
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.11
+          },
+          {
+            "name": "Tumblr",
+            "value": 1.48
+          }
+        ]
+      }
+    }
+  }
+}
