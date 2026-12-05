@@ -2,7 +2,7 @@
   "global": {
     "country_code": "global",
     "country_name": "全球",
-    "update_time": "2026-12-04 19:22:28",
+    "update_time": "2026-12-05 11:59:50",
     "data": {
       "platform": {
         "all": {
@@ -658,7 +658,7 @@
   "tw": {
     "country_code": "tw",
     "country_name": "台灣",
-    "update_time": "2026-12-04 19:26:12",
+    "update_time": "2026-12-05 12:03:33",
     "data": {
       "platform": {
         "all": {
@@ -1298,7 +1298,7 @@
   "cn": {
     "country_code": "cn",
     "country_name": "中國",
-    "update_time": "2026-12-04 19:29:54",
+    "update_time": "2026-12-05 12:07:15",
     "data": {
       "platform": {
         "all": {
@@ -1950,7 +1950,7 @@
   "hk": {
     "country_code": "hk",
     "country_name": "香港",
-    "update_time": "2026-12-04 19:33:38",
+    "update_time": "2026-12-05 12:10:56",
     "data": {
       "platform": {
         "all": {
@@ -2598,7 +2598,7 @@
   "mo": {
     "country_code": "mo",
     "country_name": "澳門",
-    "update_time": "2026-12-04 19:37:20",
+    "update_time": "2026-12-05 12:14:38",
     "data": {
       "platform": {
         "all": {
@@ -3234,7 +3234,7 @@
   "kr": {
     "country_code": "kr",
     "country_name": "韓國",
-    "update_time": "2026-12-04 19:41:02",
+    "update_time": "2026-12-05 12:18:19",
     "data": {
       "platform": {
         "all": {
@@ -3878,7 +3878,7 @@
   "jp": {
     "country_code": "jp",
     "country_name": "日本",
-    "update_time": "2026-12-04 19:44:45",
+    "update_time": "2026-12-05 12:22:00",
     "data": {
       "platform": {
         "all": {
@@ -4523,34 +4523,32 @@
       }
     }
   }
-}platform-market-share/desktop-mobile-tablet/netherlands",
-          "data": [
-            {
-              "name": "Mobile",
-              "value": 64.07
+}{
+              "name": "Facebook",
+              "value": 63.75
             },
             {
-              "name": "Desktop",
-              "value": 34.29
+              "name": "Twitter",
+              "value": 10.23
             },
             {
-              "name": "Tablet",
-              "value": 1.65
+              "name": "YouTube",
+              "value": 9.41
+            },
+            {
+              "name": "Pinterest",
+              "value": 7.69
+            },
+            {
+              "name": "Instagram",
+              "value": 4.3
             }
           ]
         }
-      },
-      "os_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/os-market-share/all/netherlands",
-          "data": [
-            {
-              "name": "Android",
-              "value": 45.74
-            },
-            {
-              "name": "Windows",
-              "value": 23.07
+      }
+    }
+  }
+} 23.07
             },
             {
               "name": "iOS",
@@ -5163,7 +5161,7 @@
   "gr": {
     "country_code": "gr",
     "country_name": "希臘",
-    "update_time": "2026-12-04 19:52:24",
+    "update_time": "2026-12-05 12:30:11",
     "data": {
       "platform": {
         "all": {
@@ -5807,7 +5805,7 @@
   "fr": {
     "country_code": "fr",
     "country_name": "法國",
-    "update_time": "2026-12-04 19:56:07",
+    "update_time": "2026-12-05 12:33:52",
     "data": {
       "platform": {
         "all": {
