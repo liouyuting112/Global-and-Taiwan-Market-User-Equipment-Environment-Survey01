@@ -1,7 +1,7 @@
 {
   "country_code": "tr",
   "country_name": "土耳其",
-  "update_time": "2026-12-05 12:14:58",
+  "update_time": "2026-12-06 11:53:00",
   "data": {
     "platform": {
       "all": {
@@ -92,7 +92,20 @@
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/turkey",
-        "data": []
+        "data": [
+          {
+            "name": "Android",
+            "value": 74.88
+          },
+          {
+            "name": "iOS",
+            "value": 25.06
+          },
+          {
+            "name": "Linux",
+            "value": 0.05
+          }
+        ]
       }
     },
     "browser_all": {

@@ -1,7 +1,7 @@
 {
   "country_code": "au",
   "country_name": "澳洲",
-  "update_time": "2026-12-05 12:10:58",
+  "update_time": "2026-12-06 11:49:23",
   "data": {
     "platform": {
       "all": {
@@ -67,7 +67,28 @@
       },
       "desktop": {
         "url": "https://gs.statcounter.com/os-market-share/desktop/australia",
-        "data": []
+        "data": [
+          {
+            "name": "Windows",
+            "value": 63.16
+          },
+          {
+            "name": "OS X",
+            "value": 20.66
+          },
+          {
+            "name": "macOS",
+            "value": 10.89
+          },
+          {
+            "name": "Linux",
+            "value": 3.17
+          },
+          {
+            "name": "Chrome OS",
+            "value": 2.13
+          }
+        ]
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/australia",

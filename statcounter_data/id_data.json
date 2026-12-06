@@ -1,7 +1,7 @@
 {
   "country_code": "id",
   "country_name": "印尼",
-  "update_time": "2026-12-05 12:10:52",
+  "update_time": "2026-12-06 11:49:21",
   "data": {
     "platform": {
       "all": {
@@ -96,7 +96,24 @@
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/indonesia",
-        "data": []
+        "data": [
+          {
+            "name": "Android",
+            "value": 60.6
+          },
+          {
+            "name": "iOS",
+            "value": 39.36
+          },
+          {
+            "name": "Linux",
+            "value": 0.03
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
+          }
+        ]
       }
     },
     "browser_all": {

@@ -1,0 +1,644 @@
+{
+  "country_code": "br",
+  "country_name": "巴西",
+  "update_time": "2026-12-06 12:00:26",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/brazil",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 50.24
+          },
+          {
+            "name": "Desktop",
+            "value": 49.37
+          },
+          {
+            "name": "Tablet",
+            "value": 0.39
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/brazil",
+        "data": [
+          {
+            "name": "Android",
+            "value": 44.87
+          },
+          {
+            "name": "Windows",
+            "value": 43.21
+          },
+          {
+            "name": "iOS",
+            "value": 5.88
+          },
+          {
+            "name": "Linux",
+            "value": 3.28
+          },
+          {
+            "name": "OS X",
+            "value": 1.22
+          },
+          {
+            "name": "macOS",
+            "value": 1.17
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/brazil",
+        "data": [
+          {
+            "name": "Android",
+            "value": 88.48
+          },
+          {
+            "name": "iOS",
+            "value": 11.52
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/brazil",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 87.83
+          },
+          {
+            "name": "Linux",
+            "value": 6.67
+          },
+          {
+            "name": "OS X",
+            "value": 2.49
+          },
+          {
+            "name": "macOS",
+            "value": 2.38
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.62
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/brazil",
+        "data": [
+          {
+            "name": "Android",
+            "value": 79.1
+          },
+          {
+            "name": "iOS",
+            "value": 20.83
+          },
+          {
+            "name": "Linux",
+            "value": 0.05
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.03
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/brazil",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 84.41
+          },
+          {
+            "name": "Safari",
+            "value": 4.64
+          },
+          {
+            "name": "Edge",
+            "value": 4.64
+          },
+          {
+            "name": "Opera",
+            "value": 2.01
+          },
+          {
+            "name": "Firefox",
+            "value": 1.94
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.5
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/brazil",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 87.81
+          },
+          {
+            "name": "Safari",
+            "value": 8.18
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.86
+          },
+          {
+            "name": "Opera",
+            "value": 0.54
+          },
+          {
+            "name": "Firefox",
+            "value": 0.33
+          },
+          {
+            "name": "Edge",
+            "value": 0.13
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/brazil",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 81.06
+          },
+          {
+            "name": "Edge",
+            "value": 9.21
+          },
+          {
+            "name": "Firefox",
+            "value": 3.59
+          },
+          {
+            "name": "Opera",
+            "value": 3.53
+          },
+          {
+            "name": "Safari",
+            "value": 1.0
+          },
+          {
+            "name": "Mozilla",
+            "value": 0.81
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/brazil",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 81.05
+          },
+          {
+            "name": "Safari",
+            "value": 9.8
+          },
+          {
+            "name": "Android",
+            "value": 6.14
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.14
+          },
+          {
+            "name": "Opera",
+            "value": 1.0
+          },
+          {
+            "name": "Edge",
+            "value": 0.48
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/brazil",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 15.15
+          },
+          {
+            "name": "1280x1200",
+            "value": 7.33
+          },
+          {
+            "name": "2560x1600",
+            "value": 5.28
+          },
+          {
+            "name": "1366x768",
+            "value": 4.42
+          },
+          {
+            "name": "1536x864",
+            "value": 3.63
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/brazil",
+        "data": [
+          {
+            "name": "384x832",
+            "value": 4.55
+          },
+          {
+            "name": "414x896",
+            "value": 4.43
+          },
+          {
+            "name": "360x800",
+            "value": 2.74
+          },
+          {
+            "name": "412x915",
+            "value": 2.56
+          },
+          {
+            "name": "393x873",
+            "value": 2.21
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/brazil",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 32.95
+          },
+          {
+            "name": "1280x1200",
+            "value": 15.98
+          },
+          {
+            "name": "2560x1600",
+            "value": 11.52
+          },
+          {
+            "name": "1366x768",
+            "value": 9.64
+          },
+          {
+            "name": "1536x864",
+            "value": 7.91
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/brazil",
+        "data": [
+          {
+            "name": "1280x800",
+            "value": 18.22
+          },
+          {
+            "name": "800x1280",
+            "value": 9.6
+          },
+          {
+            "name": "1334x800",
+            "value": 7.84
+          },
+          {
+            "name": "601x1007",
+            "value": 4.99
+          },
+          {
+            "name": "800x1334",
+            "value": 4.71
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/brazil",
+        "data": [
+          {
+            "name": "Unknown",
+            "value": 58.09
+          },
+          {
+            "name": "Samsung",
+            "value": 13.85
+          },
+          {
+            "name": "Apple",
+            "value": 11.52
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.54
+          },
+          {
+            "name": "Motorola",
+            "value": 7.14
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/brazil",
+        "data": [
+          {
+            "name": "Unknown",
+            "value": 58.09
+          },
+          {
+            "name": "Samsung",
+            "value": 13.85
+          },
+          {
+            "name": "Apple",
+            "value": 11.52
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.54
+          },
+          {
+            "name": "Motorola",
+            "value": 7.14
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/brazil",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 62.5
+          },
+          {
+            "name": "Apple",
+            "value": 20.83
+          },
+          {
+            "name": "Xiaomi",
+            "value": 4.29
+          },
+          {
+            "name": "Unknown",
+            "value": 3.64
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.28
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/brazil",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 62.5
+          },
+          {
+            "name": "Apple",
+            "value": 20.83
+          },
+          {
+            "name": "Xiaomi",
+            "value": 4.29
+          },
+          {
+            "name": "Unknown",
+            "value": 3.64
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.28
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/brazil",
+        "data": [
+          {
+            "name": "Google",
+            "value": 89.25
+          },
+          {
+            "name": "bing",
+            "value": 8.97
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.4
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.2
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.14
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/brazil",
+        "data": [
+          {
+            "name": "Google",
+            "value": 99.29
+          },
+          {
+            "name": "bing",
+            "value": 0.23
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.17
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.16
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.12
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/brazil",
+        "data": [
+          {
+            "name": "Google",
+            "value": 76.12
+          },
+          {
+            "name": "bing",
+            "value": 20.37
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.11
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.24
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.12
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/brazil",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.91
+          },
+          {
+            "name": "bing",
+            "value": 1.57
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.19
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.19
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.09
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/brazil",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 56.89
+          },
+          {
+            "name": "Instagram",
+            "value": 20.46
+          },
+          {
+            "name": "YouTube",
+            "value": 11.81
+          },
+          {
+            "name": "Twitter",
+            "value": 5.49
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.23
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/brazil",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 61.81
+          },
+          {
+            "name": "Instagram",
+            "value": 23.81
+          },
+          {
+            "name": "YouTube",
+            "value": 8.64
+          },
+          {
+            "name": "Twitter",
+            "value": 4.06
+          },
+          {
+            "name": "reddit",
+            "value": 0.72
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/brazil",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 29.7
+          },
+          {
+            "name": "Facebook",
+            "value": 29.02
+          },
+          {
+            "name": "Twitter",
+            "value": 13.28
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.98
+          },
+          {
+            "name": "LinkedIn",
+            "value": 7.49
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/brazil",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 63.75
+          },
+          {
+            "name": "Twitter",
+            "value": 10.23
+          },
+          {
+            "name": "YouTube",
+            "value": 9.41
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.69
+          },
+          {
+            "name": "Instagram",
+            "value": 4.3
+          }
+        ]
+      }
+    }
+  }
+}

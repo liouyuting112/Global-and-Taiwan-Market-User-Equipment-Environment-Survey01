@@ -1,7 +1,7 @@
 {
   "country_code": "nz",
   "country_name": "紐西蘭",
-  "update_time": "2026-12-05 12:15:07",
+  "update_time": "2026-12-06 11:53:05",
   "data": {
     "platform": {
       "all": {
@@ -67,7 +67,28 @@
       },
       "desktop": {
         "url": "https://gs.statcounter.com/os-market-share/desktop/new-zealand",
-        "data": []
+        "data": [
+          {
+            "name": "Windows",
+            "value": 67.49
+          },
+          {
+            "name": "OS X",
+            "value": 15.3
+          },
+          {
+            "name": "macOS",
+            "value": 9.17
+          },
+          {
+            "name": "Chrome OS",
+            "value": 4.43
+          },
+          {
+            "name": "Linux",
+            "value": 3.61
+          }
+        ]
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/new-zealand",

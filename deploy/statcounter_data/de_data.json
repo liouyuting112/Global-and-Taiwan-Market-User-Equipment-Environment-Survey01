@@ -1,7 +1,7 @@
 {
   "country_code": "de",
   "country_name": "德國",
-  "update_time": "2026-12-05 12:15:04",
+  "update_time": "2026-12-06 11:53:23",
   "data": {
     "platform": {
       "all": {
@@ -54,7 +54,16 @@
       },
       "mobile": {
         "url": "https://gs.statcounter.com/os-market-share/mobile/germany",
-        "data": []
+        "data": [
+          {
+            "name": "Android",
+            "value": 69.06
+          },
+          {
+            "name": "iOS",
+            "value": 30.93
+          }
+        ]
       },
       "desktop": {
         "url": "https://gs.statcounter.com/os-market-share/desktop/germany",
