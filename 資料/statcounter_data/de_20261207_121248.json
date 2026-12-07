@@ -1,0 +1,652 @@
+{
+  "country_code": "de",
+  "country_name": "德國",
+  "update_time": "2026-12-07 12:09:07",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/germany",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 60.0
+          },
+          {
+            "name": "Desktop",
+            "value": 38.1
+          },
+          {
+            "name": "Tablet",
+            "value": 1.9
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/germany",
+        "data": [
+          {
+            "name": "Android",
+            "value": 42.96
+          },
+          {
+            "name": "Windows",
+            "value": 27.78
+          },
+          {
+            "name": "iOS",
+            "value": 19.38
+          },
+          {
+            "name": "OS X",
+            "value": 4.96
+          },
+          {
+            "name": "Linux",
+            "value": 3.1
+          },
+          {
+            "name": "macOS",
+            "value": 1.56
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/germany",
+        "data": [
+          {
+            "name": "Android",
+            "value": 69.06
+          },
+          {
+            "name": "iOS",
+            "value": 30.93
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/germany",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 73.91
+          },
+          {
+            "name": "OS X",
+            "value": 13.21
+          },
+          {
+            "name": "Linux",
+            "value": 8.25
+          },
+          {
+            "name": "macOS",
+            "value": 4.16
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.47
+          },
+          {
+            "name": "SunOS",
+            "value": 0.01
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/germany",
+        "data": [
+          {
+            "name": "Android",
+            "value": 64.15
+          },
+          {
+            "name": "iOS",
+            "value": 35.78
+          },
+          {
+            "name": "Linux",
+            "value": 0.05
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/germany",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 58.07
+          },
+          {
+            "name": "Safari",
+            "value": 16.56
+          },
+          {
+            "name": "Firefox",
+            "value": 8.32
+          },
+          {
+            "name": "Edge",
+            "value": 7.01
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.49
+          },
+          {
+            "name": "Opera",
+            "value": 2.77
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/germany",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 67.72
+          },
+          {
+            "name": "Safari",
+            "value": 20.74
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 6.69
+          },
+          {
+            "name": "Firefox",
+            "value": 1.94
+          },
+          {
+            "name": "Opera",
+            "value": 1.39
+          },
+          {
+            "name": "Yandex Browser",
+            "value": 0.57
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/germany",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 42.83
+          },
+          {
+            "name": "Firefox",
+            "value": 18.8
+          },
+          {
+            "name": "Edge",
+            "value": 17.93
+          },
+          {
+            "name": "Safari",
+            "value": 9.79
+          },
+          {
+            "name": "Opera",
+            "value": 4.96
+          },
+          {
+            "name": "Mozilla",
+            "value": 2.75
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/germany",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 60.91
+          },
+          {
+            "name": "Safari",
+            "value": 20.68
+          },
+          {
+            "name": "Android",
+            "value": 9.14
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.2
+          },
+          {
+            "name": "Opera",
+            "value": 2.43
+          },
+          {
+            "name": "Edge",
+            "value": 0.91
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/germany",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 12.45
+          },
+          {
+            "name": "414x896",
+            "value": 8.22
+          },
+          {
+            "name": "384x832",
+            "value": 6.89
+          },
+          {
+            "name": "393x873",
+            "value": 5.29
+          },
+          {
+            "name": "375x812",
+            "value": 4.2
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/germany",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 13.6
+          },
+          {
+            "name": "384x832",
+            "value": 11.29
+          },
+          {
+            "name": "393x873",
+            "value": 8.64
+          },
+          {
+            "name": "375x812",
+            "value": 6.62
+          },
+          {
+            "name": "360x800",
+            "value": 5.76
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/germany",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 32.77
+          },
+          {
+            "name": "1536x864",
+            "value": 8.38
+          },
+          {
+            "name": "2560x1440",
+            "value": 6.88
+          },
+          {
+            "name": "1280x720",
+            "value": 3.17
+          },
+          {
+            "name": "1366x768",
+            "value": 2.96
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/germany",
+        "data": [
+          {
+            "name": "1280x800",
+            "value": 15.33
+          },
+          {
+            "name": "800x1280",
+            "value": 10.35
+          },
+          {
+            "name": "768x1024",
+            "value": 4.71
+          },
+          {
+            "name": "1334x800",
+            "value": 4.19
+          },
+          {
+            "name": "1920x1080",
+            "value": 2.64
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/germany",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 37.66
+          },
+          {
+            "name": "Apple",
+            "value": 30.93
+          },
+          {
+            "name": "Xiaomi",
+            "value": 19.28
+          },
+          {
+            "name": "Unknown",
+            "value": 3.76
+          },
+          {
+            "name": "Google",
+            "value": 1.84
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/germany",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 37.66
+          },
+          {
+            "name": "Apple",
+            "value": 30.93
+          },
+          {
+            "name": "Xiaomi",
+            "value": 19.28
+          },
+          {
+            "name": "Unknown",
+            "value": 3.76
+          },
+          {
+            "name": "Google",
+            "value": 1.84
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/germany",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 45.04
+          },
+          {
+            "name": "Apple",
+            "value": 35.78
+          },
+          {
+            "name": "Amazon",
+            "value": 5.26
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.7
+          },
+          {
+            "name": "Unknown",
+            "value": 3.63
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/germany",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 45.04
+          },
+          {
+            "name": "Apple",
+            "value": 35.78
+          },
+          {
+            "name": "Amazon",
+            "value": 5.26
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.7
+          },
+          {
+            "name": "Unknown",
+            "value": 3.63
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/germany",
+        "data": [
+          {
+            "name": "Google",
+            "value": 87.87
+          },
+          {
+            "name": "bing",
+            "value": 6.55
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.93
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.35
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.07
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/germany",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.44
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.43
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.78
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.68
+          },
+          {
+            "name": "bing",
+            "value": 0.43
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/germany",
+        "data": [
+          {
+            "name": "Google",
+            "value": 70.34
+          },
+          {
+            "name": "bing",
+            "value": 18.97
+          },
+          {
+            "name": "Yahoo!",
+            "value": 5.74
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.88
+          },
+          {
+            "name": "Ecosia",
+            "value": 1.2
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/germany",
+        "data": [
+          {
+            "name": "Google",
+            "value": 88.52
+          },
+          {
+            "name": "bing",
+            "value": 7.23
+          },
+          {
+            "name": "Ecosia",
+            "value": 1.24
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.21
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.2
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/germany",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 65.07
+          },
+          {
+            "name": "Twitter",
+            "value": 11.31
+          },
+          {
+            "name": "Instagram",
+            "value": 7.65
+          },
+          {
+            "name": "Pinterest",
+            "value": 6.33
+          },
+          {
+            "name": "reddit",
+            "value": 4.79
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/germany",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 65.77
+          },
+          {
+            "name": "Twitter",
+            "value": 11.94
+          },
+          {
+            "name": "Instagram",
+            "value": 10.67
+          },
+          {
+            "name": "reddit",
+            "value": 4.59
+          },
+          {
+            "name": "Pinterest",
+            "value": 3.76
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/germany",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 66.13
+          },
+          {
+            "name": "Pinterest",
+            "value": 9.53
+          },
+          {
+            "name": "Twitter",
+            "value": 9.41
+          },
+          {
+            "name": "reddit",
+            "value": 5.57
+          },
+          {
+            "name": "YouTube",
+            "value": 5.13
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/germany",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 37.85
+          },
+          {
+            "name": "Pinterest",
+            "value": 37.01
+          },
+          {
+            "name": "Twitter",
+            "value": 14.8
+          },
+          {
+            "name": "YouTube",
+            "value": 4.82
+          },
+          {
+            "name": "Instagram",
+            "value": 2.33
+          }
+        ]
+      }
+    }
+  }
+}

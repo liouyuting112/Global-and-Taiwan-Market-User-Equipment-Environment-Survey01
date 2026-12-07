@@ -1,0 +1,656 @@
+{
+  "country_code": "africa",
+  "country_name": "非洲",
+  "update_time": "2026-12-07 12:01:47",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/africa",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 67.39
+          },
+          {
+            "name": "Desktop",
+            "value": 31.62
+          },
+          {
+            "name": "Tablet",
+            "value": 0.99
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/africa",
+        "data": [
+          {
+            "name": "Android",
+            "value": 58.76
+          },
+          {
+            "name": "Windows",
+            "value": 24.83
+          },
+          {
+            "name": "iOS",
+            "value": 11.15
+          },
+          {
+            "name": "Linux",
+            "value": 2.42
+          },
+          {
+            "name": "macOS",
+            "value": 1.87
+          },
+          {
+            "name": "OS X",
+            "value": 0.86
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/africa",
+        "data": [
+          {
+            "name": "Android",
+            "value": 84.07
+          },
+          {
+            "name": "iOS",
+            "value": 15.89
+          },
+          {
+            "name": "Linux",
+            "value": 0.03
+          },
+          {
+            "name": "KaiOS",
+            "value": 0.01
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/africa",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 82.62
+          },
+          {
+            "name": "Linux",
+            "value": 8.0
+          },
+          {
+            "name": "macOS",
+            "value": 6.23
+          },
+          {
+            "name": "OS X",
+            "value": 2.85
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.29
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/africa",
+        "data": [
+          {
+            "name": "Android",
+            "value": 80.79
+          },
+          {
+            "name": "iOS",
+            "value": 19.17
+          },
+          {
+            "name": "Windows",
+            "value": 0.02
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 76.03
+          },
+          {
+            "name": "Safari",
+            "value": 8.45
+          },
+          {
+            "name": "Opera",
+            "value": 4.26
+          },
+          {
+            "name": "Edge",
+            "value": 3.68
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.45
+          },
+          {
+            "name": "Firefox",
+            "value": 2.98
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 76.67
+          },
+          {
+            "name": "Safari",
+            "value": 11.57
+          },
+          {
+            "name": "Opera",
+            "value": 5.47
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.81
+          },
+          {
+            "name": "Firefox",
+            "value": 0.54
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.46
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 74.74
+          },
+          {
+            "name": "Edge",
+            "value": 11.19
+          },
+          {
+            "name": "Firefox",
+            "value": 8.27
+          },
+          {
+            "name": "Safari",
+            "value": 1.74
+          },
+          {
+            "name": "Opera",
+            "value": 1.71
+          },
+          {
+            "name": "Brave",
+            "value": 1.41
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 74.79
+          },
+          {
+            "name": "Safari",
+            "value": 11.19
+          },
+          {
+            "name": "Android",
+            "value": 7.93
+          },
+          {
+            "name": "Opera",
+            "value": 3.33
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.85
+          },
+          {
+            "name": "Edge",
+            "value": 0.24
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/africa",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 9.8
+          },
+          {
+            "name": "1920x1080",
+            "value": 9.58
+          },
+          {
+            "name": "384x832",
+            "value": 6.94
+          },
+          {
+            "name": "414x896",
+            "value": 5.91
+          },
+          {
+            "name": "385x854",
+            "value": 4.3
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/africa",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 13.89
+          },
+          {
+            "name": "384x832",
+            "value": 10.09
+          },
+          {
+            "name": "414x896",
+            "value": 8.69
+          },
+          {
+            "name": "385x854",
+            "value": 6.28
+          },
+          {
+            "name": "360x806",
+            "value": 5.48
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/africa",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 30.57
+          },
+          {
+            "name": "1366x768",
+            "value": 10.84
+          },
+          {
+            "name": "1280x1200",
+            "value": 8.73
+          },
+          {
+            "name": "1536x864",
+            "value": 7.85
+          },
+          {
+            "name": "1280x720",
+            "value": 6.7
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/africa",
+        "data": [
+          {
+            "name": "1280x800",
+            "value": 12.1
+          },
+          {
+            "name": "800x1280",
+            "value": 10.94
+          },
+          {
+            "name": "1334x800",
+            "value": 8.17
+          },
+          {
+            "name": "601x1007",
+            "value": 8.07
+          },
+          {
+            "name": "800x1334",
+            "value": 7.34
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 36.09
+          },
+          {
+            "name": "Apple",
+            "value": 15.89
+          },
+          {
+            "name": "Xiaomi",
+            "value": 8.71
+          },
+          {
+            "name": "Tecno",
+            "value": 5.77
+          },
+          {
+            "name": "Oppo",
+            "value": 5.51
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 36.09
+          },
+          {
+            "name": "Apple",
+            "value": 15.89
+          },
+          {
+            "name": "Xiaomi",
+            "value": 8.71
+          },
+          {
+            "name": "Tecno",
+            "value": 5.77
+          },
+          {
+            "name": "Oppo",
+            "value": 5.51
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 59.94
+          },
+          {
+            "name": "Apple",
+            "value": 19.13
+          },
+          {
+            "name": "Unknown",
+            "value": 6.78
+          },
+          {
+            "name": "Honor",
+            "value": 3.12
+          },
+          {
+            "name": "Xiaomi",
+            "value": 2.34
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 59.94
+          },
+          {
+            "name": "Apple",
+            "value": 19.13
+          },
+          {
+            "name": "Unknown",
+            "value": 6.78
+          },
+          {
+            "name": "Honor",
+            "value": 3.12
+          },
+          {
+            "name": "Xiaomi",
+            "value": 2.34
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.66
+          },
+          {
+            "name": "bing",
+            "value": 2.64
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.25
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.19
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.12
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.7
+          },
+          {
+            "name": "bing",
+            "value": 0.75
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.25
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.1
+          },
+          {
+            "name": "Petal Search",
+            "value": 0.09
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 88.74
+          },
+          {
+            "name": "bing",
+            "value": 9.99
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.71
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.22
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.21
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.25
+          },
+          {
+            "name": "bing",
+            "value": 1.17
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.27
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.16
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.11
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/africa",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 49.03
+          },
+          {
+            "name": "YouTube",
+            "value": 39.78
+          },
+          {
+            "name": "Instagram",
+            "value": 4.45
+          },
+          {
+            "name": "Twitter",
+            "value": 4.35
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.19
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/africa",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 50.77
+          },
+          {
+            "name": "YouTube",
+            "value": 39.66
+          },
+          {
+            "name": "Instagram",
+            "value": 4.68
+          },
+          {
+            "name": "Twitter",
+            "value": 3.81
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.52
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/africa",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 37.05
+          },
+          {
+            "name": "Facebook",
+            "value": 29.19
+          },
+          {
+            "name": "Twitter",
+            "value": 11.87
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.06
+          },
+          {
+            "name": "LinkedIn",
+            "value": 6.96
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/africa",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 59.32
+          },
+          {
+            "name": "Facebook",
+            "value": 28.84
+          },
+          {
+            "name": "Twitter",
+            "value": 4.45
+          },
+          {
+            "name": "Pinterest",
+            "value": 3.65
+          },
+          {
+            "name": "Instagram",
+            "value": 3.05
+          }
+        ]
+      }
+    }
+  }
+}
