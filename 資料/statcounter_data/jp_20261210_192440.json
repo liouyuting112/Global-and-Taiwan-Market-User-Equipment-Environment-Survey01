@@ -1,0 +1,648 @@
+{
+  "country_code": "jp",
+  "country_name": "日本",
+  "update_time": "2026-12-10 19:20:58",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/japan",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 50.18
+          },
+          {
+            "name": "Desktop",
+            "value": 47.58
+          },
+          {
+            "name": "Tablet",
+            "value": 2.24
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/japan",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 34.11
+          },
+          {
+            "name": "iOS",
+            "value": 33.5
+          },
+          {
+            "name": "Android",
+            "value": 21.73
+          },
+          {
+            "name": "OS X",
+            "value": 5.03
+          },
+          {
+            "name": "Linux",
+            "value": 3.06
+          },
+          {
+            "name": "macOS",
+            "value": 2.12
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/japan",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 60.26
+          },
+          {
+            "name": "Android",
+            "value": 39.72
+          },
+          {
+            "name": "Windows",
+            "value": 0.02
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/japan",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 76.31
+          },
+          {
+            "name": "OS X",
+            "value": 11.27
+          },
+          {
+            "name": "Linux",
+            "value": 6.85
+          },
+          {
+            "name": "macOS",
+            "value": 4.74
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.84
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/japan",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 69.15
+          },
+          {
+            "name": "Android",
+            "value": 30.79
+          },
+          {
+            "name": "Linux",
+            "value": 0.04
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/japan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.36
+          },
+          {
+            "name": "Safari",
+            "value": 23.98
+          },
+          {
+            "name": "Edge",
+            "value": 13.15
+          },
+          {
+            "name": "Firefox",
+            "value": 2.98
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.54
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.75
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/japan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.33
+          },
+          {
+            "name": "Safari",
+            "value": 40.73
+          },
+          {
+            "name": "Edge",
+            "value": 1.16
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.99
+          },
+          {
+            "name": "Firefox",
+            "value": 0.77
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.27
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/japan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.96
+          },
+          {
+            "name": "Edge",
+            "value": 26.36
+          },
+          {
+            "name": "Safari",
+            "value": 5.58
+          },
+          {
+            "name": "Firefox",
+            "value": 5.46
+          },
+          {
+            "name": "Mozilla",
+            "value": 3.23
+          },
+          {
+            "name": "Brave",
+            "value": 1.36
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/japan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 45.08
+          },
+          {
+            "name": "Safari",
+            "value": 40.22
+          },
+          {
+            "name": "Android",
+            "value": 12.53
+          },
+          {
+            "name": "Edge",
+            "value": 1.17
+          },
+          {
+            "name": "Opera",
+            "value": 0.36
+          },
+          {
+            "name": "Sleipnir",
+            "value": 0.27
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/japan",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 14.27
+          },
+          {
+            "name": "414x896",
+            "value": 12.89
+          },
+          {
+            "name": "375x812",
+            "value": 5.73
+          },
+          {
+            "name": "390x844",
+            "value": 5.72
+          },
+          {
+            "name": "1536x864",
+            "value": 4.12
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/japan",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 25.49
+          },
+          {
+            "name": "390x844",
+            "value": 11.33
+          },
+          {
+            "name": "375x812",
+            "value": 10.52
+          },
+          {
+            "name": "375x667",
+            "value": 4.77
+          },
+          {
+            "name": "412x915",
+            "value": 3.37
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/japan",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 30.03
+          },
+          {
+            "name": "1536x864",
+            "value": 8.72
+          },
+          {
+            "name": "2560x1440",
+            "value": 7.22
+          },
+          {
+            "name": "1366x768",
+            "value": 4.73
+          },
+          {
+            "name": "1280x720",
+            "value": 3.81
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/japan",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 11.73
+          },
+          {
+            "name": "800x1280",
+            "value": 6.19
+          },
+          {
+            "name": "1280x800",
+            "value": 5.18
+          },
+          {
+            "name": "810x1080",
+            "value": 4.85
+          },
+          {
+            "name": "820x1180",
+            "value": 4.57
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/japan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 60.26
+          },
+          {
+            "name": "Samsung",
+            "value": 7.98
+          },
+          {
+            "name": "Google",
+            "value": 7.6
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.19
+          },
+          {
+            "name": "Sony",
+            "value": 4.45
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/japan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 60.26
+          },
+          {
+            "name": "Samsung",
+            "value": 7.98
+          },
+          {
+            "name": "Google",
+            "value": 7.6
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.19
+          },
+          {
+            "name": "Sony",
+            "value": 4.45
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/japan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 69.11
+          },
+          {
+            "name": "Amazon",
+            "value": 8.91
+          },
+          {
+            "name": "Unknown",
+            "value": 4.7
+          },
+          {
+            "name": "Xiaomi",
+            "value": 3.93
+          },
+          {
+            "name": "Sharp",
+            "value": 3.42
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/japan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 69.11
+          },
+          {
+            "name": "Amazon",
+            "value": 8.91
+          },
+          {
+            "name": "Unknown",
+            "value": 4.7
+          },
+          {
+            "name": "Xiaomi",
+            "value": 3.93
+          },
+          {
+            "name": "Sharp",
+            "value": 3.42
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/japan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 61.04
+          },
+          {
+            "name": "bing",
+            "value": 30.89
+          },
+          {
+            "name": "Yahoo!",
+            "value": 6.39
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.66
+          },
+          {
+            "name": "CocCoc",
+            "value": 0.41
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/japan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 88.34
+          },
+          {
+            "name": "Yahoo!",
+            "value": 8.71
+          },
+          {
+            "name": "bing",
+            "value": 0.76
+          },
+          {
+            "name": "CocCoc",
+            "value": 0.73
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.63
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/japan",
+        "data": [
+          {
+            "name": "bing",
+            "value": 51.99
+          },
+          {
+            "name": "Google",
+            "value": 42.12
+          },
+          {
+            "name": "Yahoo!",
+            "value": 4.58
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.67
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.27
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/japan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 73.52
+          },
+          {
+            "name": "Yahoo!",
+            "value": 15.47
+          },
+          {
+            "name": "bing",
+            "value": 8.33
+          },
+          {
+            "name": "CocCoc",
+            "value": 1.17
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.96
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/japan",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 52.59
+          },
+          {
+            "name": "Instagram",
+            "value": 20.0
+          },
+          {
+            "name": "Facebook",
+            "value": 17.79
+          },
+          {
+            "name": "YouTube",
+            "value": 3.73
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.39
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/japan",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 49.48
+          },
+          {
+            "name": "Instagram",
+            "value": 25.22
+          },
+          {
+            "name": "Facebook",
+            "value": 19.72
+          },
+          {
+            "name": "YouTube",
+            "value": 2.05
+          },
+          {
+            "name": "reddit",
+            "value": 1.79
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/japan",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 63.39
+          },
+          {
+            "name": "Facebook",
+            "value": 10.9
+          },
+          {
+            "name": "YouTube",
+            "value": 9.52
+          },
+          {
+            "name": "Pinterest",
+            "value": 6.97
+          },
+          {
+            "name": "reddit",
+            "value": 3.61
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/japan",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 56.54
+          },
+          {
+            "name": "Facebook",
+            "value": 17.62
+          },
+          {
+            "name": "Instagram",
+            "value": 10.15
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.3
+          },
+          {
+            "name": "YouTube",
+            "value": 6.34
+          }
+        ]
+      }
+    }
+  }
+}
