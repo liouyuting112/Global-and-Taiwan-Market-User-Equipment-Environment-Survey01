@@ -1,1848 +1,1196 @@
 {
-  "asia": {
-    "country_code": "asia",
-    "country_name": "亞洲",
-    "update_time": "2026-12-10 18:58:16",
+  "in": {
+    "country_code": "in",
+    "country_name": "印度",
+    "update_time": "2026-12-11 19:52:18",
     "data": {
       "platform": {
         "all": {
-          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/asia",
+          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/india",
           "data": [
             {
               "name": "Mobile",
-              "value": 71.97
+              "value": 83.81
             },
             {
               "name": "Desktop",
-              "value": 26.82
+              "value": 15.58
             },
             {
               "name": "Tablet",
-              "value": 1.2
+              "value": 0.62
             }
           ]
         }
       },
       "os_all": {
         "all": {
-          "url": "https://gs.statcounter.com/os-market-share/all/asia",
+          "url": "https://gs.statcounter.com/os-market-share/all/india",
           "data": [
             {
               "name": "Android",
-              "value": 60.52
+              "value": 80.78
             },
             {
               "name": "Windows",
-              "value": 21.42
+              "value": 11.67
             },
             {
               "name": "iOS",
-              "value": 13.65
+              "value": 4.52
             },
             {
               "name": "Linux",
-              "value": 1.98
-            },
-            {
-              "name": "OS X",
-              "value": 1.33
+              "value": 2.09
             },
             {
               "name": "macOS",
-              "value": 0.95
+              "value": 0.48
+            },
+            {
+              "name": "OS X",
+              "value": 0.36
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/os-market-share/mobile/asia",
+          "url": "https://gs.statcounter.com/os-market-share/mobile/india",
           "data": [
             {
               "name": "Android",
-              "value": 82.01
+              "value": 94.75
             },
             {
               "name": "iOS",
-              "value": 17.95
+              "value": 5.2
+            },
+            {
+              "name": "KaiOS",
+              "value": 0.03
             },
             {
               "name": "Linux",
               "value": 0.02
-            },
-            {
-              "name": "KaiOS",
-              "value": 0.01
-            },
-            {
-              "name": "Windows",
-              "value": 0.01
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/os-market-share/desktop/asia",
+          "url": "https://gs.statcounter.com/os-market-share/desktop/india",
           "data": [
             {
               "name": "Windows",
-              "value": 83.07
+              "value": 79.65
             },
             {
               "name": "Linux",
-              "value": 7.64
-            },
-            {
-              "name": "OS X",
-              "value": 5.14
+              "value": 14.16
             },
             {
               "name": "macOS",
-              "value": 3.67
+              "value": 3.29
+            },
+            {
+              "name": "OS X",
+              "value": 2.47
             },
             {
               "name": "Chrome OS",
-              "value": 0.48
+              "value": 0.43
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/os-market-share/tablet/asia",
+          "url": "https://gs.statcounter.com/os-market-share/tablet/india",
           "data": [
             {
               "name": "Android",
-              "value": 54.68
+              "value": 80.45
             },
             {
               "name": "iOS",
-              "value": 45.16
+              "value": 19.52
             },
             {
               "name": "Linux",
-              "value": 0.13
-            },
-            {
-              "name": "Windows",
-              "value": 0.02
-            },
-            {
-              "name": "BlackBerry OS",
-              "value": 0.01
+              "value": 0.03
             }
           ]
         }
       },
       "browser_all": {
         "all": {
-          "url": "https://gs.statcounter.com/browser-market-share/all/asia",
+          "url": "https://gs.statcounter.com/browser-market-share/all/india",
           "data": [
             {
               "name": "Chrome",
-              "value": 78.23
-            },
-            {
-              "name": "Safari",
-              "value": 10.36
-            },
-            {
-              "name": "Edge",
-              "value": 3.56
+              "value": 89.69
             },
             {
               "name": "Opera",
-              "value": 1.89
+              "value": 3.74
             },
             {
-              "name": "Samsung Internet",
-              "value": 1.65
+              "name": "Safari",
+              "value": 2.7
+            },
+            {
+              "name": "Edge",
+              "value": 1.14
+            },
+            {
+              "name": "UC Browser",
+              "value": 0.93
             },
             {
               "name": "Firefox",
-              "value": 1.35
+              "value": 0.83
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/browser-market-share/mobile/asia",
+          "url": "https://gs.statcounter.com/browser-market-share/mobile/india",
           "data": [
             {
               "name": "Chrome",
-              "value": 79.75
-            },
-            {
-              "name": "Safari",
-              "value": 12.77
+              "value": 90.71
             },
             {
               "name": "Opera",
-              "value": 2.19
+              "value": 4.22
             },
             {
-              "name": "Samsung Internet",
-              "value": 2.12
+              "name": "Safari",
+              "value": 2.9
             },
             {
               "name": "UC Browser",
-              "value": 1.64
+              "value": 1.1
             },
             {
-              "name": "Edge",
-              "value": 0.41
+              "name": "Samsung Internet",
+              "value": 0.65
+            },
+            {
+              "name": "Firefox",
+              "value": 0.24
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/browser-market-share/desktop/asia",
+          "url": "https://gs.statcounter.com/browser-market-share/desktop/india",
           "data": [
             {
               "name": "Chrome",
-              "value": 74.89
+              "value": 84.41
             },
             {
               "name": "Edge",
-              "value": 12.1
+              "value": 7.14
             },
             {
               "name": "Firefox",
-              "value": 4.3
+              "value": 4.0
             },
             {
               "name": "Safari",
-              "value": 3.27
+              "value": 1.43
             },
             {
               "name": "Opera",
-              "value": 1.12
+              "value": 1.19
             },
             {
-              "name": "360 Safe",
+              "name": "Brave",
               "value": 1.09
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/browser-market-share/tablet/asia",
+          "url": "https://gs.statcounter.com/browser-market-share/tablet/india",
           "data": [
             {
               "name": "Chrome",
-              "value": 62.61
+              "value": 83.32
             },
             {
               "name": "Safari",
-              "value": 24.28
+              "value": 6.58
             },
             {
               "name": "Android",
-              "value": 8.27
-            },
-            {
-              "name": "Opera",
-              "value": 1.41
-            },
-            {
-              "name": "Samsung Internet",
-              "value": 1.4
-            },
-            {
-              "name": "Edge",
-              "value": 0.85
-            }
-          ]
-        }
-      },
-      "resolution_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/all/asia",
-          "data": [
-            {
-              "name": "360x800",
-              "value": 9.37
-            },
-            {
-              "name": "1920x1080",
-              "value": 7.25
-            },
-            {
-              "name": "414x896",
-              "value": 6.63
-            },
-            {
-              "name": "384x832",
-              "value": 3.53
-            },
-            {
-              "name": "393x873",
-              "value": 3.46
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/asia",
-          "data": [
-            {
-              "name": "360x800",
-              "value": 12.3
-            },
-            {
-              "name": "414x896",
-              "value": 8.93
-            },
-            {
-              "name": "384x832",
-              "value": 4.7
-            },
-            {
-              "name": "393x873",
-              "value": 4.58
-            },
-            {
-              "name": "385x854",
-              "value": 3.29
-            }
-          ]
-        },
-        "desktop": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/asia",
-          "data": [
-            {
-              "name": "1920x1080",
-              "value": 29.05
-            },
-            {
-              "name": "1536x864",
-              "value": 10.37
-            },
-            {
-              "name": "1366x768",
-              "value": 9.47
-            },
-            {
-              "name": "1280x720",
-              "value": 6.12
-            },
-            {
-              "name": "1280x1200",
-              "value": 5.26
-            }
-          ]
-        },
-        "tablet": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/asia",
-          "data": [
-            {
-              "name": "601x1007",
-              "value": 7.52
-            },
-            {
-              "name": "768x1024",
-              "value": 5.52
-            },
-            {
-              "name": "820x1180",
-              "value": 4.24
-            },
-            {
-              "name": "800x1280",
-              "value": 4.06
-            },
-            {
-              "name": "1280x800",
-              "value": 4.05
-            }
-          ]
-        }
-      },
-      "vendor_mobile": {
-        "all": {
-          "url": "https://gs.statcounter.com/vendor-market-share/mobile/asia",
-          "data": [
-            {
-              "name": "Apple",
-              "value": 17.94
-            },
-            {
-              "name": "Samsung",
-              "value": 15.24
-            },
-            {
-              "name": "Vivo",
-              "value": 12.64
-            },
-            {
-              "name": "Xiaomi",
-              "value": 12.42
-            },
-            {
-              "name": "Oppo",
-              "value": 12.0
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/vendor-market-share/mobile/asia",
-          "data": [
-            {
-              "name": "Apple",
-              "value": 17.94
-            },
-            {
-              "name": "Samsung",
-              "value": 15.24
-            },
-            {
-              "name": "Vivo",
-              "value": 12.64
-            },
-            {
-              "name": "Xiaomi",
-              "value": 12.42
-            },
-            {
-              "name": "Oppo",
-              "value": 12.0
-            }
-          ]
-        }
-      },
-      "vendor_tablet": {
-        "all": {
-          "url": "https://gs.statcounter.com/vendor-market-share/tablet/asia",
-          "data": [
-            {
-              "name": "Apple",
-              "value": 45.15
-            },
-            {
-              "name": "Samsung",
-              "value": 26.33
-            },
-            {
-              "name": "Xiaomi",
-              "value": 7.17
-            },
-            {
-              "name": "Unknown",
-              "value": 5.67
-            },
-            {
-              "name": "Honor",
-              "value": 4.35
-            }
-          ]
-        },
-        "tablet": {
-          "url": "https://gs.statcounter.com/vendor-market-share/tablet/asia",
-          "data": [
-            {
-              "name": "Apple",
-              "value": 45.15
-            },
-            {
-              "name": "Samsung",
-              "value": 26.33
-            },
-            {
-              "name": "Xiaomi",
-              "value": 7.17
-            },
-            {
-              "name": "Unknown",
-              "value": 5.67
-            },
-            {
-              "name": "Honor",
-              "value": 4.35
-            }
-          ]
-        }
-      },
-      "search_engine_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/all/asia",
-          "data": [
-            {
-              "name": "Google",
-              "value": 93.96
-            },
-            {
-              "name": "bing",
-              "value": 2.23
-            },
-            {
-              "name": "YANDEX",
-              "value": 0.9
-            },
-            {
-              "name": "Baidu",
-              "value": 0.88
-            },
-            {
-              "name": "Yahoo!",
-              "value": 0.53
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/asia",
-          "data": [
-            {
-              "name": "Google",
-              "value": 96.54
-            },
-            {
-              "name": "YANDEX",
-              "value": 0.84
-            },
-            {
-              "name": "Baidu",
-              "value": 0.82
-            },
-            {
-              "name": "CocCoc",
-              "value": 0.43
-            },
-            {
-              "name": "Naver",
-              "value": 0.41
-            }
-          ]
-        },
-        "desktop": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/asia",
-          "data": [
-            {
-              "name": "Google",
-              "value": 82.85
-            },
-            {
-              "name": "bing",
-              "value": 10.76
-            },
-            {
-              "name": "Yahoo!",
-              "value": 2.13
-            },
-            {
-              "name": "YANDEX",
-              "value": 1.15
-            },
-            {
-              "name": "Baidu",
-              "value": 1.08
-            }
-          ]
-        },
-        "tablet": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/asia",
-          "data": [
-            {
-              "name": "Google",
-              "value": 94.07
-            },
-            {
-              "name": "YANDEX",
-              "value": 1.41
-            },
-            {
-              "name": "Baidu",
-              "value": 1.38
-            },
-            {
-              "name": "bing",
-              "value": 1.14
-            },
-            {
-              "name": "Naver",
-              "value": 0.63
-            }
-          ]
-        }
-      },
-      "social_media_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/social-media-stats/all/asia",
-          "data": [
-            {
-              "name": "Facebook",
-              "value": 68.26
-            },
-            {
-              "name": "YouTube",
-              "value": 17.98
-            },
-            {
-              "name": "Instagram",
-              "value": 6.77
-            },
-            {
-              "name": "Twitter",
-              "value": 5.21
-            },
-            {
-              "name": "Pinterest",
-              "value": 0.73
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/social-media-stats/mobile/asia",
-          "data": [
-            {
-              "name": "Facebook",
-              "value": 70.67
-            },
-            {
-              "name": "YouTube",
-              "value": 17.02
-            },
-            {
-              "name": "Instagram",
-              "value": 7.1
-            },
-            {
-              "name": "Twitter",
-              "value": 4.55
-            },
-            {
-              "name": "reddit",
-              "value": 0.29
-            }
-          ]
-        },
-        "desktop": {
-          "url": "https://gs.statcounter.com/social-media-stats/desktop/asia",
-          "data": [
-            {
-              "name": "Facebook",
-              "value": 30.73
-            },
-            {
-              "name": "YouTube",
-              "value": 30.65
-            },
-            {
-              "name": "Twitter",
-              "value": 16.27
-            },
-            {
-              "name": "Pinterest",
-              "value": 8.98
-            },
-            {
-              "name": "LinkedIn",
-              "value": 5.74
-            }
-          ]
-        },
-        "tablet": {
-          "url": "https://gs.statcounter.com/social-media-stats/tablet/asia",
-          "data": [
-            {
-              "name": "Facebook",
-              "value": 48.76
-            },
-            {
-              "name": "YouTube",
-              "value": 36.39
-            },
-            {
-              "name": "Twitter",
-              "value": 6.55
-            },
-            {
-              "name": "Pinterest",
-              "value": 3.53
-            },
-            {
-              "name": "Instagram",
-              "value": 3.39
-            }
-          ]
-        }
-      }
-    }
-  },
-  "europe": {
-    "country_code": "europe",
-    "country_name": "歐洲",
-    "update_time": "2026-12-10 19:02:02",
-    "data": {
-      "platform": {
-        "all": {
-          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/europe",
-          "data": [
-            {
-              "name": "Mobile",
-              "value": 53.52
-            },
-            {
-              "name": "Desktop",
-              "value": 44.25
-            },
-            {
-              "name": "Tablet",
-              "value": 2.23
-            }
-          ]
-        }
-      },
-      "os_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/os-market-share/all/europe",
-          "data": [
-            {
-              "name": "Android",
-              "value": 35.06
-            },
-            {
-              "name": "Windows",
-              "value": 33.54
-            },
-            {
-              "name": "iOS",
-              "value": 21.08
-            },
-            {
-              "name": "OS X",
-              "value": 4.98
-            },
-            {
-              "name": "Linux",
-              "value": 2.36
-            },
-            {
-              "name": "macOS",
-              "value": 2.33
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/os-market-share/mobile/europe",
-          "data": [
-            {
-              "name": "Android",
-              "value": 62.71
-            },
-            {
-              "name": "iOS",
-              "value": 37.27
-            }
-          ]
-        },
-        "desktop": {
-          "url": "https://gs.statcounter.com/os-market-share/desktop/europe",
-          "data": [
-            {
-              "name": "Windows",
-              "value": 76.59
-            },
-            {
-              "name": "OS X",
-              "value": 11.37
-            },
-            {
-              "name": "Linux",
-              "value": 5.38
-            },
-            {
-              "name": "macOS",
-              "value": 5.32
-            },
-            {
-              "name": "Chrome OS",
-              "value": 1.33
-            },
-            {
-              "name": "FreeBSD",
-              "value": 0.01
-            }
-          ]
-        },
-        "tablet": {
-          "url": "https://gs.statcounter.com/os-market-share/tablet/europe",
-          "data": [
-            {
-              "name": "Android",
-              "value": 55.83
-            },
-            {
-              "name": "iOS",
-              "value": 44.09
-            },
-            {
-              "name": "Linux",
-              "value": 0.06
-            },
-            {
-              "name": "BlackBerry OS",
-              "value": 0.01
-            }
-          ]
-        }
-      },
-      "browser_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/browser-market-share/all/europe",
-          "data": [
-            {
-              "name": "Chrome",
-              "value": 60.36
-            },
-            {
-              "name": "Safari",
-              "value": 19.21
-            },
-            {
-              "name": "Edge",
-              "value": 7.04
-            },
-            {
-              "name": "Firefox",
-              "value": 4.46
-            },
-            {
-              "name": "Samsung Internet",
-              "value": 3.18
-            },
-            {
-              "name": "Opera",
-              "value": 2.28
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/browser-market-share/mobile/europe",
-          "data": [
-            {
-              "name": "Chrome",
-              "value": 62.69
-            },
-            {
-              "name": "Safari",
-              "value": 27.97
-            },
-            {
-              "name": "Samsung Internet",
-              "value": 5.4
-            },
-            {
-              "name": "Opera",
-              "value": 1.13
-            },
-            {
-              "name": "Firefox",
-              "value": 1.1
-            },
-            {
-              "name": "Yandex Browser",
-              "value": 0.83
-            }
-          ]
-        },
-        "desktop": {
-          "url": "https://gs.statcounter.com/browser-market-share/desktop/europe",
-          "data": [
-            {
-              "name": "Chrome",
-              "value": 58.01
-            },
-            {
-              "name": "Edge",
-              "value": 15.42
-            },
-            {
-              "name": "Firefox",
-              "value": 8.75
-            },
-            {
-              "name": "Safari",
-              "value": 8.2
-            },
-            {
-              "name": "Opera",
-              "value": 3.71
-            },
-            {
-              "name": "Mozilla",
-              "value": 2.07
-            }
-          ]
-        },
-        "tablet": {
-          "url": "https://gs.statcounter.com/browser-market-share/tablet/europe",
-          "data": [
-            {
-              "name": "Chrome",
-              "value": 52.75
-            },
-            {
-              "name": "Safari",
-              "value": 27.86
-            },
-            {
-              "name": "Android",
-              "value": 13.98
-            },
-            {
-              "name": "Samsung Internet",
-              "value": 2.02
-            },
-            {
-              "name": "Opera",
-              "value": 1.52
-            },
-            {
-              "name": "Yandex Browser",
-              "value": 0.75
-            }
-          ]
-        }
-      },
-      "resolution_all": {
-        "all": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/all/europe",
-          "data": [
-            {
-              "name": "1920x1080",
-              "value": 14.25
-            },
-            {
-              "name": "414x896",
-              "value": 9.08
-            },
-            {
-              "name": "384x832",
-              "value": 5.83
-            },
-            {
-              "name": "1536x864",
-              "value": 5.03
-            },
-            {
-              "name": "390x844",
-              "value": 4.23
-            }
-          ]
-        },
-        "mobile": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/europe",
-          "data": [
-            {
-              "name": "414x896",
-              "value": 16.81
-            },
-            {
-              "name": "384x832",
-              "value": 10.68
-            },
-            {
-              "name": "390x844",
-              "value": 7.85
-            },
-            {
-              "name": "360x800",
-              "value": 6.33
-            },
-            {
-              "name": "393x873",
-              "value": 5.19
-            }
-          ]
-        },
-        "desktop": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/europe",
-          "data": [
-            {
-              "name": "1920x1080",
-              "value": 32.44
-            },
-            {
-              "name": "1536x864",
-              "value": 11.47
-            },
-            {
-              "name": "1366x768",
-              "value": 4.98
-            },
-            {
-              "name": "2560x1440",
               "value": 4.87
             },
             {
+              "name": "Opera",
+              "value": 3.76
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 0.79
+            },
+            {
+              "name": "UC Browser",
+              "value": 0.49
+            }
+          ]
+        }
+      },
+      "resolution_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/all/india",
+          "data": [
+            {
+              "name": "360x800",
+              "value": 13.42
+            },
+            {
+              "name": "393x873",
+              "value": 5.71
+            },
+            {
+              "name": "384x832",
+              "value": 3.77
+            },
+            {
+              "name": "385x854",
+              "value": 3.4
+            },
+            {
+              "name": "393x876",
+              "value": 3.21
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/india",
+          "data": [
+            {
+              "name": "360x800",
+              "value": 15.36
+            },
+            {
+              "name": "393x873",
+              "value": 6.57
+            },
+            {
+              "name": "384x832",
+              "value": 4.36
+            },
+            {
+              "name": "385x854",
+              "value": 3.9
+            },
+            {
+              "name": "393x876",
+              "value": 3.75
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/india",
+          "data": [
+            {
+              "name": "1920x1080",
+              "value": 18.36
+            },
+            {
+              "name": "1366x768",
+              "value": 15.68
+            },
+            {
+              "name": "1536x864",
+              "value": 15.07
+            },
+            {
               "name": "1280x720",
-              "value": 4.53
+              "value": 6.8
+            },
+            {
+              "name": "2560x1600",
+              "value": 5.6
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/europe",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/india",
           "data": [
             {
-              "name": "1280x800",
-              "value": 11.2
+              "name": "601x1007",
+              "value": 22.54
             },
             {
               "name": "800x1280",
-              "value": 10.09
+              "value": 5.89
             },
             {
-              "name": "768x1024",
-              "value": 9.15
+              "name": "1280x800",
+              "value": 4.54
             },
             {
-              "name": "810x1080",
-              "value": 4.27
+              "name": "686x1143",
+              "value": 4.41
             },
             {
-              "name": "820x1180",
-              "value": 2.6
+              "name": "534x854",
+              "value": 4.4
             }
           ]
         }
       },
       "vendor_mobile": {
         "all": {
-          "url": "https://gs.statcounter.com/vendor-market-share/mobile/europe",
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/india",
           "data": [
             {
-              "name": "Apple",
-              "value": 37.27
+              "name": "Vivo",
+              "value": 21.7
             },
             {
-              "name": "Samsung",
-              "value": 32.97
+              "name": "Oppo",
+              "value": 15.97
             },
             {
               "name": "Xiaomi",
-              "value": 13.49
+              "value": 14.62
             },
             {
-              "name": "Unknown",
-              "value": 3.25
+              "name": "Samsung",
+              "value": 12.12
             },
             {
-              "name": "Motorola",
-              "value": 2.21
+              "name": "Realme",
+              "value": 8.77
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/vendor-market-share/mobile/europe",
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/india",
           "data": [
             {
-              "name": "Apple",
-              "value": 37.27
+              "name": "Vivo",
+              "value": 21.7
             },
             {
-              "name": "Samsung",
-              "value": 32.97
+              "name": "Oppo",
+              "value": 15.97
             },
             {
               "name": "Xiaomi",
-              "value": 13.49
+              "value": 14.62
             },
             {
-              "name": "Unknown",
-              "value": 3.25
+              "name": "Samsung",
+              "value": 12.12
             },
             {
-              "name": "Motorola",
-              "value": 2.21
+              "name": "Realme",
+              "value": 8.77
             }
           ]
         }
       },
       "vendor_tablet": {
         "all": {
-          "url": "https://gs.statcounter.com/vendor-market-share/tablet/europe",
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/india",
           "data": [
             {
-              "name": "Apple",
-              "value": 44.08
-            },
-            {
               "name": "Samsung",
-              "value": 32.0
+              "value": 46.53
             },
             {
-              "name": "Amazon",
-              "value": 8.45
+              "name": "Apple",
+              "value": 19.52
             },
             {
-              "name": "Lenovo",
-              "value": 4.1
+              "name": "Xiaomi",
+              "value": 8.89
             },
             {
-              "name": "Unknown",
-              "value": 3.27
+              "name": "Realme",
+              "value": 8.29
+            },
+            {
+              "name": "Acer",
+              "value": 4.81
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/vendor-market-share/tablet/europe",
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/india",
           "data": [
             {
-              "name": "Apple",
-              "value": 44.08
-            },
-            {
               "name": "Samsung",
-              "value": 32.0
+              "value": 46.53
             },
             {
-              "name": "Amazon",
-              "value": 8.45
+              "name": "Apple",
+              "value": 19.52
             },
             {
-              "name": "Lenovo",
-              "value": 4.1
+              "name": "Xiaomi",
+              "value": 8.89
             },
             {
-              "name": "Unknown",
-              "value": 3.27
+              "name": "Realme",
+              "value": 8.29
+            },
+            {
+              "name": "Acer",
+              "value": 4.81
             }
           ]
         }
       },
       "search_engine_all": {
         "all": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/all/europe",
+          "url": "https://gs.statcounter.com/search-engine-market-share/all/india",
           "data": [
             {
               "name": "Google",
-              "value": 88.28
+              "value": 98.26
             },
             {
               "name": "bing",
-              "value": 5.62
-            },
-            {
-              "name": "YANDEX",
-              "value": 2.61
-            },
-            {
-              "name": "Yahoo!",
-              "value": 1.74
+              "value": 0.96
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.82
+              "value": 0.34
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.3
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.08
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/europe",
+          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/india",
           "data": [
             {
               "name": "Google",
-              "value": 95.87
-            },
-            {
-              "name": "YANDEX",
-              "value": 2.03
+              "value": 99.3
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.57
+              "value": 0.36
             },
             {
               "name": "bing",
-              "value": 0.49
+              "value": 0.16
             },
             {
-              "name": "Ecosia",
-              "value": 0.47
+              "name": "YANDEX",
+              "value": 0.08
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.03
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/europe",
+          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/india",
           "data": [
             {
               "name": "Google",
-              "value": 73.23
+              "value": 90.51
             },
             {
               "name": "bing",
-              "value": 15.23
+              "value": 6.96
             },
             {
               "name": "Yahoo!",
-              "value": 4.92
-            },
-            {
-              "name": "YANDEX",
-              "value": 3.98
+              "value": 2.26
             },
             {
               "name": "DuckDuckGo",
-              "value": 1.32
+              "value": 0.18
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.06
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/europe",
+          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/india",
           "data": [
             {
               "name": "Google",
-              "value": 83.41
+              "value": 98.93
             },
             {
               "name": "bing",
-              "value": 13.79
-            },
-            {
-              "name": "YANDEX",
-              "value": 1.04
+              "value": 0.64
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.81
+              "value": 0.24
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.12
             },
             {
               "name": "Yahoo!",
-              "value": 0.39
+              "value": 0.04
             }
           ]
         }
       },
       "social_media_all": {
         "all": {
-          "url": "https://gs.statcounter.com/social-media-stats/all/europe",
+          "url": "https://gs.statcounter.com/social-media-stats/all/india",
           "data": [
             {
+              "name": "YouTube",
+              "value": 42.85
+            },
+            {
               "name": "Facebook",
-              "value": 81.2
+              "value": 33.08
             },
             {
               "name": "Instagram",
-              "value": 5.48
+              "value": 15.05
             },
             {
               "name": "Twitter",
-              "value": 5.38
+              "value": 5.82
             },
             {
-              "name": "YouTube",
-              "value": 3.26
-            },
-            {
-              "name": "Pinterest",
-              "value": 2.4
+              "name": "LinkedIn",
+              "value": 1.48
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/social-media-stats/mobile/europe",
+          "url": "https://gs.statcounter.com/social-media-stats/mobile/india",
           "data": [
             {
+              "name": "YouTube",
+              "value": 43.23
+            },
+            {
               "name": "Facebook",
-              "value": 84.1
+              "value": 34.1
             },
             {
               "name": "Instagram",
-              "value": 6.0
+              "value": 15.91
             },
             {
               "name": "Twitter",
-              "value": 4.66
-            },
-            {
-              "name": "YouTube",
-              "value": 2.82
+              "value": 5.54
             },
             {
               "name": "reddit",
-              "value": 1.24
+              "value": 0.49
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/social-media-stats/desktop/europe",
+          "url": "https://gs.statcounter.com/social-media-stats/desktop/india",
           "data": [
             {
-              "name": "Facebook",
-              "value": 58.31
+              "name": "YouTube",
+              "value": 37.53
             },
             {
-              "name": "Pinterest",
-              "value": 12.01
+              "name": "LinkedIn",
+              "value": 17.85
+            },
+            {
+              "name": "Facebook",
+              "value": 17.79
             },
             {
               "name": "Twitter",
-              "value": 11.24
+              "value": 9.53
             },
             {
-              "name": "YouTube",
-              "value": 6.81
-            },
-            {
-              "name": "reddit",
-              "value": 5.65
+              "name": "Pinterest",
+              "value": 8.83
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/social-media-stats/tablet/europe",
+          "url": "https://gs.statcounter.com/social-media-stats/tablet/india",
           "data": [
             {
-              "name": "Facebook",
-              "value": 74.27
+              "name": "YouTube",
+              "value": 34.66
             },
             {
-              "name": "Pinterest",
-              "value": 11.56
+              "name": "Facebook",
+              "value": 28.13
             },
             {
               "name": "Twitter",
-              "value": 6.09
-            },
-            {
-              "name": "YouTube",
-              "value": 3.89
+              "value": 14.33
             },
             {
               "name": "Instagram",
-              "value": 2.82
+              "value": 12.09
+            },
+            {
+              "name": "Pinterest",
+              "value": 8.05
             }
           ]
         }
       }
     }
   },
-  "africa": {
-    "country_code": "africa",
-    "country_name": "非洲",
-    "update_time": "2026-12-10 19:05:45",
+  "bd": {
+    "country_code": "bd",
+    "country_name": "孟加拉國",
+    "update_time": "2026-12-11 19:56:03",
     "data": {
       "platform": {
         "all": {
-          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/africa",
+          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/bangladesh",
           "data": [
             {
-              "name": "Mobile",
-              "value": 67.39
+              "name": "Desktop",
+              "value": 59.03
             },
             {
-              "name": "Desktop",
-              "value": 31.62
+              "name": "Mobile",
+              "value": 40.62
             },
             {
               "name": "Tablet",
-              "value": 0.99
+              "value": 0.35
             }
           ]
         }
       },
       "os_all": {
         "all": {
-          "url": "https://gs.statcounter.com/os-market-share/all/africa",
+          "url": "https://gs.statcounter.com/os-market-share/all/bangladesh",
           "data": [
             {
-              "name": "Android",
-              "value": 58.76
-            },
-            {
               "name": "Windows",
-              "value": 24.83
+              "value": 47.64
             },
             {
-              "name": "iOS",
-              "value": 11.15
+              "name": "Android",
+              "value": 38.44
             },
             {
               "name": "Linux",
-              "value": 2.42
+              "value": 5.45
             },
             {
               "name": "macOS",
-              "value": 1.87
+              "value": 4.15
+            },
+            {
+              "name": "iOS",
+              "value": 3.31
             },
             {
               "name": "OS X",
-              "value": 0.86
+              "value": 0.95
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/os-market-share/mobile/africa",
+          "url": "https://gs.statcounter.com/os-market-share/mobile/bangladesh",
           "data": [
             {
               "name": "Android",
-              "value": 84.07
+              "value": 92.25
             },
             {
               "name": "iOS",
-              "value": 15.89
+              "value": 7.69
             },
             {
               "name": "Linux",
-              "value": 0.03
+              "value": 0.02
+            },
+            {
+              "name": "Windows",
+              "value": 0.02
             },
             {
               "name": "KaiOS",
               "value": 0.01
             },
             {
-              "name": "Windows",
+              "name": "BlackBerry OS",
               "value": 0.01
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/os-market-share/desktop/africa",
+          "url": "https://gs.statcounter.com/os-market-share/desktop/bangladesh",
           "data": [
             {
               "name": "Windows",
-              "value": 82.62
+              "value": 81.83
             },
             {
               "name": "Linux",
-              "value": 8.0
+              "value": 9.33
             },
             {
               "name": "macOS",
-              "value": 6.23
+              "value": 7.13
             },
             {
               "name": "OS X",
-              "value": 2.85
+              "value": 1.64
             },
             {
               "name": "Chrome OS",
-              "value": 0.29
+              "value": 0.08
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/os-market-share/tablet/africa",
+          "url": "https://gs.statcounter.com/os-market-share/tablet/bangladesh",
           "data": [
             {
               "name": "Android",
-              "value": 80.79
+              "value": 62.92
             },
             {
               "name": "iOS",
-              "value": 19.17
-            },
-            {
-              "name": "Windows",
-              "value": 0.02
+              "value": 35.15
             },
             {
               "name": "Linux",
-              "value": 0.02
+              "value": 0.99
+            },
+            {
+              "name": "BlackBerry OS",
+              "value": 0.93
+            },
+            {
+              "name": "Windows",
+              "value": 0.01
             }
           ]
         }
       },
       "browser_all": {
         "all": {
-          "url": "https://gs.statcounter.com/browser-market-share/all/africa",
+          "url": "https://gs.statcounter.com/browser-market-share/all/bangladesh",
           "data": [
             {
               "name": "Chrome",
-              "value": 76.03
-            },
-            {
-              "name": "Safari",
-              "value": 8.45
-            },
-            {
-              "name": "Opera",
-              "value": 4.26
-            },
-            {
-              "name": "Edge",
-              "value": 3.68
-            },
-            {
-              "name": "Samsung Internet",
-              "value": 3.45
+              "value": 82.02
             },
             {
               "name": "Firefox",
-              "value": 2.98
+              "value": 6.69
+            },
+            {
+              "name": "Edge",
+              "value": 4.39
+            },
+            {
+              "name": "Safari",
+              "value": 2.46
+            },
+            {
+              "name": "Opera",
+              "value": 2.01
+            },
+            {
+              "name": "UC Browser",
+              "value": 1.37
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/browser-market-share/mobile/africa",
+          "url": "https://gs.statcounter.com/browser-market-share/mobile/bangladesh",
           "data": [
             {
               "name": "Chrome",
-              "value": 76.67
+              "value": 85.66
             },
             {
               "name": "Safari",
-              "value": 11.57
+              "value": 5.28
             },
             {
               "name": "Opera",
-              "value": 5.47
-            },
-            {
-              "name": "Samsung Internet",
-              "value": 4.81
-            },
-            {
-              "name": "Firefox",
-              "value": 0.54
+              "value": 4.14
             },
             {
               "name": "UC Browser",
-              "value": 0.46
+              "value": 3.36
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 0.92
+            },
+            {
+              "name": "Firefox",
+              "value": 0.34
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/browser-market-share/desktop/africa",
+          "url": "https://gs.statcounter.com/browser-market-share/desktop/bangladesh",
           "data": [
             {
               "name": "Chrome",
-              "value": 74.74
-            },
-            {
-              "name": "Edge",
-              "value": 11.19
+              "value": 79.67
             },
             {
               "name": "Firefox",
-              "value": 8.27
+              "value": 11.1
             },
             {
-              "name": "Safari",
-              "value": 1.74
-            },
-            {
-              "name": "Opera",
-              "value": 1.71
+              "name": "Edge",
+              "value": 7.38
             },
             {
               "name": "Brave",
-              "value": 1.41
+              "value": 0.58
+            },
+            {
+              "name": "Opera",
+              "value": 0.53
+            },
+            {
+              "name": "Safari",
+              "value": 0.38
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/browser-market-share/tablet/africa",
+          "url": "https://gs.statcounter.com/browser-market-share/tablet/bangladesh",
           "data": [
             {
               "name": "Chrome",
-              "value": 74.79
+              "value": 55.4
             },
             {
               "name": "Safari",
-              "value": 11.19
+              "value": 24.24
             },
             {
               "name": "Android",
-              "value": 7.93
+              "value": 12.32
             },
             {
               "name": "Opera",
-              "value": 3.33
+              "value": 3.37
             },
             {
-              "name": "Samsung Internet",
-              "value": 1.85
+              "name": "UC Browser",
+              "value": 1.5
             },
             {
-              "name": "Edge",
-              "value": 0.24
+              "name": "Silk",
+              "value": 0.98
             }
           ]
         }
       },
       "resolution_all": {
         "all": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/all/africa",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/all/bangladesh",
           "data": [
             {
-              "name": "360x800",
-              "value": 9.8
-            },
-            {
               "name": "1920x1080",
-              "value": 9.58
+              "value": 32.15
             },
             {
-              "name": "384x832",
+              "name": "360x800",
+              "value": 7.89
+            },
+            {
+              "name": "1280x1200",
               "value": 6.94
             },
             {
-              "name": "414x896",
-              "value": 5.91
+              "name": "2560x1600",
+              "value": 3.26
             },
             {
-              "name": "385x854",
-              "value": 4.3
+              "name": "1366x768",
+              "value": 2.92
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/africa",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/bangladesh",
           "data": [
             {
               "name": "360x800",
-              "value": 13.89
+              "value": 16.87
             },
             {
-              "name": "384x832",
-              "value": 10.09
-            },
-            {
-              "name": "414x896",
-              "value": 8.69
+              "name": "393x873",
+              "value": 5.62
             },
             {
               "name": "385x854",
-              "value": 6.28
+              "value": 5.45
             },
             {
               "name": "360x806",
-              "value": 5.48
+              "value": 4.51
+            },
+            {
+              "name": "412x915",
+              "value": 4.07
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/africa",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/bangladesh",
           "data": [
             {
               "name": "1920x1080",
-              "value": 30.57
-            },
-            {
-              "name": "1366x768",
-              "value": 10.84
+              "value": 56.6
             },
             {
               "name": "1280x1200",
-              "value": 8.73
+              "value": 12.22
+            },
+            {
+              "name": "2560x1600",
+              "value": 5.75
+            },
+            {
+              "name": "1366x768",
+              "value": 5.15
             },
             {
               "name": "1536x864",
-              "value": 7.85
-            },
-            {
-              "name": "1280x720",
-              "value": 6.7
+              "value": 3.57
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/africa",
+          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/bangladesh",
           "data": [
             {
-              "name": "1280x800",
-              "value": 12.1
+              "name": "1280x720",
+              "value": 19.1
             },
             {
-              "name": "800x1280",
-              "value": 10.94
-            },
-            {
-              "name": "1334x800",
-              "value": 8.17
+              "name": "601x962",
+              "value": 9.31
             },
             {
               "name": "601x1007",
-              "value": 8.07
+              "value": 5.89
             },
             {
-              "name": "800x1334",
-              "value": 7.34
+              "name": "800x1280",
+              "value": 4.84
+            },
+            {
+              "name": "534x854",
+              "value": 4.39
             }
           ]
         }
       },
       "vendor_mobile": {
         "all": {
-          "url": "https://gs.statcounter.com/vendor-market-share/mobile/africa",
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/bangladesh",
           "data": [
             {
-              "name": "Samsung",
-              "value": 36.09
-            },
-            {
-              "name": "Apple",
-              "value": 15.89
-            },
-            {
               "name": "Xiaomi",
-              "value": 8.71
+              "value": 18.76
             },
             {
-              "name": "Tecno",
-              "value": 5.77
+              "name": "Samsung",
+              "value": 14.59
+            },
+            {
+              "name": "Vivo",
+              "value": 12.21
             },
             {
               "name": "Oppo",
-              "value": 5.51
+              "value": 10.44
+            },
+            {
+              "name": "Apple",
+              "value": 7.69
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/vendor-market-share/mobile/africa",
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/bangladesh",
           "data": [
             {
-              "name": "Samsung",
-              "value": 36.09
-            },
-            {
-              "name": "Apple",
-              "value": 15.89
-            },
-            {
               "name": "Xiaomi",
-              "value": 8.71
+              "value": 18.76
             },
             {
-              "name": "Tecno",
-              "value": 5.77
+              "name": "Samsung",
+              "value": 14.59
+            },
+            {
+              "name": "Vivo",
+              "value": 12.21
             },
             {
               "name": "Oppo",
-              "value": 5.51
+              "value": 10.44
+            },
+            {
+              "name": "Apple",
+              "value": 7.69
             }
           ]
         }
       },
       "vendor_tablet": {
         "all": {
-          "url": "https://gs.statcounter.com/vendor-market-share/tablet/africa",
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/bangladesh",
           "data": [
             {
-              "name": "Samsung",
-              "value": 59.94
+              "name": "Apple",
+              "value": 35.15
             },
             {
-              "name": "Apple",
-              "value": 19.13
+              "name": "Samsung",
+              "value": 31.7
             },
             {
               "name": "Unknown",
-              "value": 6.78
+              "value": 11.88
             },
             {
               "name": "Honor",
-              "value": 3.12
+              "value": 5.08
             },
             {
               "name": "Xiaomi",
-              "value": 2.34
+              "value": 4.13
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/vendor-market-share/tablet/africa",
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/bangladesh",
           "data": [
             {
-              "name": "Samsung",
-              "value": 59.94
+              "name": "Apple",
+              "value": 35.15
             },
             {
-              "name": "Apple",
-              "value": 19.13
+              "name": "Samsung",
+              "value": 31.7
             },
             {
               "name": "Unknown",
-              "value": 6.78
+              "value": 11.88
             },
             {
               "name": "Honor",
-              "value": 3.12
+              "value": 5.08
             },
             {
               "name": "Xiaomi",
-              "value": 2.34
+              "value": 4.13
             }
           ]
         }
       },
       "search_engine_all": {
         "all": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/all/africa",
+          "url": "https://gs.statcounter.com/search-engine-market-share/all/bangladesh",
           "data": [
             {
               "name": "Google",
-              "value": 96.66
+              "value": 98.46
             },
             {
               "name": "bing",
-              "value": 2.64
+              "value": 1.02
             },
             {
               "name": "YANDEX",
-              "value": 0.25
-            },
-            {
-              "name": "Yahoo!",
-              "value": 0.19
+              "value": 0.2
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.12
+              "value": 0.18
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.11
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/africa",
+          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/bangladesh",
           "data": [
             {
               "name": "Google",
-              "value": 98.7
-            },
-            {
-              "name": "bing",
-              "value": 0.75
+              "value": 99.37
             },
             {
               "name": "YANDEX",
-              "value": 0.25
+              "value": 0.2
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.1
+              "value": 0.19
             },
             {
-              "name": "Petal Search",
-              "value": 0.09
+              "name": "bing",
+              "value": 0.17
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.04
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/africa",
+          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/bangladesh",
           "data": [
             {
               "name": "Google",
-              "value": 88.74
+              "value": 94.68
             },
             {
               "name": "bing",
-              "value": 9.99
+              "value": 4.54
             },
             {
               "name": "Yahoo!",
-              "value": 0.71
+              "value": 0.4
             },
             {
               "name": "YANDEX",
-              "value": 0.22
+              "value": 0.17
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.21
+              "value": 0.16
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/africa",
+          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/bangladesh",
           "data": [
             {
               "name": "Google",
-              "value": 98.25
+              "value": 98.12
             },
             {
               "name": "bing",
-              "value": 1.17
+              "value": 1.28
             },
             {
               "name": "YANDEX",
@@ -1850,232 +1198,236 @@
             },
             {
               "name": "DuckDuckGo",
-              "value": 0.16
+              "value": 0.17
             },
             {
               "name": "Yahoo!",
-              "value": 0.11
+              "value": 0.15
             }
           ]
         }
       },
       "social_media_all": {
         "all": {
-          "url": "https://gs.statcounter.com/social-media-stats/all/africa",
+          "url": "https://gs.statcounter.com/social-media-stats/all/bangladesh",
           "data": [
             {
               "name": "Facebook",
-              "value": 49.03
+              "value": 60.3
             },
             {
               "name": "YouTube",
-              "value": 39.78
+              "value": 31.62
             },
             {
-              "name": "Instagram",
-              "value": 4.45
-            },
-            {
-              "name": "Twitter",
-              "value": 4.35
+              "name": "Tumblr",
+              "value": 2.7
             },
             {
               "name": "Pinterest",
-              "value": 1.19
+              "value": 1.81
+            },
+            {
+              "name": "Twitter",
+              "value": 1.78
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/social-media-stats/mobile/africa",
+          "url": "https://gs.statcounter.com/social-media-stats/mobile/bangladesh",
           "data": [
             {
               "name": "Facebook",
-              "value": 50.77
+              "value": 63.99
             },
             {
               "name": "YouTube",
-              "value": 39.66
+              "value": 32.38
             },
             {
               "name": "Instagram",
-              "value": 4.68
-            },
-            {
-              "name": "Twitter",
-              "value": 3.81
+              "value": 1.01
             },
             {
               "name": "Pinterest",
-              "value": 0.52
+              "value": 0.84
+            },
+            {
+              "name": "Twitter",
+              "value": 0.75
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/social-media-stats/desktop/africa",
+          "url": "https://gs.statcounter.com/social-media-stats/desktop/bangladesh",
           "data": [
             {
-              "name": "YouTube",
-              "value": 37.05
+              "name": "Facebook",
+              "value": 29.7
             },
             {
-              "name": "Facebook",
-              "value": 29.19
+              "name": "YouTube",
+              "value": 26.94
+            },
+            {
+              "name": "Tumblr",
+              "value": 17.35
             },
             {
               "name": "Twitter",
-              "value": 11.87
+              "value": 10.34
             },
             {
               "name": "Pinterest",
-              "value": 10.06
-            },
-            {
-              "name": "LinkedIn",
-              "value": 6.96
+              "value": 9.46
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/social-media-stats/tablet/africa",
+          "url": "https://gs.statcounter.com/social-media-stats/tablet/bangladesh",
           "data": [
             {
-              "name": "YouTube",
-              "value": 59.32
-            },
-            {
               "name": "Facebook",
-              "value": 28.84
+              "value": 41.31
             },
             {
-              "name": "Twitter",
-              "value": 4.45
+              "name": "Tumblr",
+              "value": 33.2
             },
             {
               "name": "Pinterest",
-              "value": 3.65
+              "value": 13.21
             },
             {
-              "name": "Instagram",
-              "value": 3.05
+              "name": "Twitter",
+              "value": 6.84
+            },
+            {
+              "name": "YouTube",
+              "value": 5.21
             }
           ]
         }
       }
     }
   },
-  "north-america": {
-    "country_code": "north-america",
-    "country_name": "北美洲",
-    "update_time": "2026-12-10 19:09:29",
+  "pk": {
+    "country_code": "pk",
+    "country_name": "巴基斯坦",
+    "update_time": "2026-12-11 19:59:57",
     "data": {
       "platform": {
         "all": {
-          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/north-america",
+          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/pakistan",
           "data": [
             {
-              "name": "Desktop",
-              "value": 50.54
+              "name": "Mobile",
+              "value": 50.58
             },
             {
-              "name": "Mobile",
-              "value": 47.31
+              "name": "Desktop",
+              "value": 48.59
             },
             {
               "name": "Tablet",
-              "value": 2.15
+              "value": 0.83
             }
           ]
         }
       },
       "os_all": {
         "all": {
-          "url": "https://gs.statcounter.com/os-market-share/all/north-america",
+          "url": "https://gs.statcounter.com/os-market-share/all/pakistan",
           "data": [
             {
+              "name": "Android",
+              "value": 47.36
+            },
+            {
               "name": "Windows",
-              "value": 32.76
+              "value": 41.16
             },
             {
               "name": "iOS",
-              "value": 27.42
-            },
-            {
-              "name": "Android",
-              "value": 22.27
-            },
-            {
-              "name": "OS X",
-              "value": 9.54
+              "value": 5.15
             },
             {
               "name": "macOS",
-              "value": 3.51
+              "value": 2.19
             },
             {
               "name": "Linux",
-              "value": 2.44
+              "value": 1.94
+            },
+            {
+              "name": "Chrome OS",
+              "value": 1.19
             }
           ]
         },
         "mobile": {
-          "url": "https://gs.statcounter.com/os-market-share/mobile/north-america",
+          "url": "https://gs.statcounter.com/os-market-share/mobile/pakistan",
           "data": [
             {
-              "name": "iOS",
-              "value": 55.26
+              "name": "Android",
+              "value": 90.38
             },
             {
-              "name": "Android",
-              "value": 44.72
+              "name": "iOS",
+              "value": 9.58
             },
             {
               "name": "KaiOS",
+              "value": 0.02
+            },
+            {
+              "name": "Linux",
               "value": 0.01
             }
           ]
         },
         "desktop": {
-          "url": "https://gs.statcounter.com/os-market-share/desktop/north-america",
+          "url": "https://gs.statcounter.com/os-market-share/desktop/pakistan",
           "data": [
             {
               "name": "Windows",
-              "value": 65.21
-            },
-            {
-              "name": "OS X",
-              "value": 19.0
+              "value": 86.72
             },
             {
               "name": "macOS",
-              "value": 6.99
+              "value": 4.62
             },
             {
               "name": "Linux",
-              "value": 4.85
+              "value": 4.08
             },
             {
               "name": "Chrome OS",
-              "value": 3.95
+              "value": 2.51
+            },
+            {
+              "name": "OS X",
+              "value": 2.08
             }
           ]
         },
         "tablet": {
-          "url": "https://gs.statcounter.com/os-market-share/tablet/north-america",
+          "url": "https://gs.statcounter.com/os-market-share/tablet/pakistan",
           "data": [
             {
-              "name": "iOS",
-              "value": 53.33
+              "name": "Android",
+              "value": 77.08
             },
             {
-              "name": "Android",
-              "value": 46.58
+              "name": "iOS",
+              "value": 22.88
             },
             {
               "name": "Linux",
-              "value": 0.08
+              "value": 0.03
             },
             {
-              "name": "Windows",
+              "name": "BlackBerry OS",
               "value": 0.01
             }
           ]
@@ -2083,10 +1435,535 @@
       },
       "browser_all": {
         "all": {
-          "url": "https://gs.statcounter.com/browser-market-share/all/north-america",
+          "url": "https://gs.statcounter.com/browser-market-share/all/pakistan",
           "data": [
             {
               "name": "Chrome",
+              "value": 81.88
+            },
+            {
+              "name": "Safari",
+              "value": 4.88
+            },
+            {
+              "name": "Edge",
+              "value": 4.55
+            },
+            {
+              "name": "UC Browser",
+              "value": 2.55
+            },
+            {
+              "name": "Firefox",
+              "value": 2.33
+            },
+            {
+              "name": "Opera",
+              "value": 1.93
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/browser-market-share/mobile/pakistan",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 81.8
+            },
+            {
+              "name": "Safari",
+              "value": 7.95
+            },
+            {
+              "name": "UC Browser",
+              "value": 5.02
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 2.56
+            },
+            {
+              "name": "Opera",
+              "value": 2.4
+            },
+            {
+              "name": "Firefox",
+              "value": 0.11
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/browser-market-share/desktop/pakistan",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 82.45
+            },
+            {
+              "name": "Edge",
+              "value": 9.3
+            },
+            {
+              "name": "Firefox",
+              "value": 4.68
+            },
+            {
+              "name": "Safari",
+              "value": 1.53
+            },
+            {
+              "name": "Opera",
+              "value": 1.46
+            },
+            {
+              "name": "Brave",
+              "value": 0.28
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/browser-market-share/tablet/pakistan",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 54.53
+            },
+            {
+              "name": "Android",
+              "value": 27.54
+            },
+            {
+              "name": "Safari",
+              "value": 13.9
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 2.35
+            },
+            {
+              "name": "Opera",
+              "value": 0.83
+            },
+            {
+              "name": "UC Browser",
+              "value": 0.73
+            }
+          ]
+        }
+      },
+      "resolution_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/all/pakistan",
+          "data": [
+            {
+              "name": "360x800",
+              "value": 10.43
+            },
+            {
+              "name": "1920x1080",
+              "value": 10.21
+            },
+            {
+              "name": "1366x768",
+              "value": 9.66
+            },
+            {
+              "name": "1280x720",
+              "value": 8.03
+            },
+            {
+              "name": "1536x864",
+              "value": 5.11
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/pakistan",
+          "data": [
+            {
+              "name": "360x800",
+              "value": 19.84
+            },
+            {
+              "name": "360x820",
+              "value": 7.12
+            },
+            {
+              "name": "385x854",
+              "value": 6.33
+            },
+            {
+              "name": "360x806",
+              "value": 6.07
+            },
+            {
+              "name": "412x915",
+              "value": 5.53
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/pakistan",
+          "data": [
+            {
+              "name": "1920x1080",
+              "value": 21.04
+            },
+            {
+              "name": "1366x768",
+              "value": 19.92
+            },
+            {
+              "name": "1280x720",
+              "value": 16.27
+            },
+            {
+              "name": "1536x864",
+              "value": 10.53
+            },
+            {
+              "name": "1280x1200",
+              "value": 3.88
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/pakistan",
+          "data": [
+            {
+              "name": "1280x720",
+              "value": 14.67
+            },
+            {
+              "name": "601x962",
+              "value": 9.66
+            },
+            {
+              "name": "800x1280",
+              "value": 7.43
+            },
+            {
+              "name": "768x1024",
+              "value": 7.21
+            },
+            {
+              "name": "1280x800",
+              "value": 7.12
+            }
+          ]
+        }
+      },
+      "vendor_mobile": {
+        "all": {
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/pakistan",
+          "data": [
+            {
+              "name": "Samsung",
+              "value": 16.35
+            },
+            {
+              "name": "Infinix",
+              "value": 16.21
+            },
+            {
+              "name": "Vivo",
+              "value": 12.2
+            },
+            {
+              "name": "Oppo",
+              "value": 10.55
+            },
+            {
+              "name": "Xiaomi",
+              "value": 10.16
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/pakistan",
+          "data": [
+            {
+              "name": "Samsung",
+              "value": 16.35
+            },
+            {
+              "name": "Infinix",
+              "value": 16.21
+            },
+            {
+              "name": "Vivo",
+              "value": 12.2
+            },
+            {
+              "name": "Oppo",
+              "value": 10.55
+            },
+            {
+              "name": "Xiaomi",
+              "value": 10.16
+            }
+          ]
+        }
+      },
+      "vendor_tablet": {
+        "all": {
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/pakistan",
+          "data": [
+            {
+              "name": "Samsung",
+              "value": 35.6
+            },
+            {
+              "name": "Apple",
+              "value": 22.88
+            },
+            {
+              "name": "Unknown",
+              "value": 20.54
+            },
+            {
+              "name": "Amazon",
+              "value": 7.51
+            },
+            {
+              "name": "Lenovo",
+              "value": 4.8
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/pakistan",
+          "data": [
+            {
+              "name": "Samsung",
+              "value": 35.6
+            },
+            {
+              "name": "Apple",
+              "value": 22.88
+            },
+            {
+              "name": "Unknown",
+              "value": 20.54
+            },
+            {
+              "name": "Amazon",
+              "value": 7.51
+            },
+            {
+              "name": "Lenovo",
+              "value": 4.8
+            }
+          ]
+        }
+      },
+      "search_engine_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/all/pakistan",
+          "data": [
+            {
+              "name": "Google",
+              "value": 94.77
+            },
+            {
+              "name": "bing",
+              "value": 4.5
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.53
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.1
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.07
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/pakistan",
+          "data": [
+            {
+              "name": "Google",
+              "value": 99.48
+            },
+            {
+              "name": "bing",
+              "value": 0.2
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.15
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.11
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.03
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/pakistan",
+          "data": [
+            {
+              "name": "Google",
+              "value": 89.67
+            },
+            {
+              "name": "bing",
+              "value": 9.13
+            },
+            {
+              "name": "Yahoo!",
+              "value": 1.11
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.04
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.03
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/pakistan",
+          "data": [
+            {
+              "name": "Google",
+              "value": 92.21
+            },
+            {
+              "name": "bing",
+              "value": 7.55
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.08
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.08
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.04
+            }
+          ]
+        }
+      },
+      "social_media_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/social-media-stats/all/pakistan",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 85.73
+            },
+            {
+              "name": "Instagram",
+              "value": 8.06
+            },
+            {
+              "name": "Twitter",
+              "value": 3.69
+            },
+            {
+              "name": "YouTube",
+              "value": 2.18
+            },
+            {
+              "name": "Pinterest",
+              "value": 0.12
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/social-media-stats/mobile/pakistan",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 86.65
+            },
+            {
+              "name": "Instagram",
+              "value": 8.23
+            },
+            {
+              "name": "Twitter",
+              "value": 3.54
+            },
+            {
+              "name": "YouTube",
+              "value": 1.46
+            },
+            {
+              "name": "reddit",
+              "value": 0.06
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/social-media-stats/desktop/pakistan",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 41.36
+            },
+            {
+              "name": "YouTube",
+              "value": 35.16
+            },
+            {
+              "name": "Twitter",
+              "value": 11.32
+            },
+            {
+              "name": "Pinterest",
+              "value": 3.85
+            },
+            {
+              "name": "LinkedIn",
+              "value": 3.7
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/social-media-stats/tablet/pakistan",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 87.67
+            },
+            {
+              "name": "YouTube",
+              "value": 6.8
+            },
+            {
+              "name": "Twitter",
+              "value": 1.73
+            },
+            {
+              "name": "Instagram",
+              "value": 1.64
+            },
+            {
+              "name": "Pinterest",
+              "value": 0.97
+            }
+          ]
+        }
+      }
+    }
+  }
+}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          me",
               "value": 56.04
             },
             {
@@ -2614,7 +2491,7 @@
   "tr": {
     "country_code": "tr",
     "country_name": "土耳其",
-    "update_time": "2026-12-10 19:13:12",
+    "update_time": "2026-12-11 20:07:08",
     "data": {
       "platform": {
         "all": {
@@ -3254,7 +3131,7 @@
   "ru": {
     "country_code": "ru",
     "country_name": "俄羅斯",
-    "update_time": "2026-12-10 19:16:55",
+    "update_time": "2026-12-11 20:10:51",
     "data": {
       "platform": {
         "all": {
@@ -3898,7 +3775,7 @@
   "br": {
     "country_code": "br",
     "country_name": "巴西",
-    "update_time": "2026-12-10 19:20:38",
+    "update_time": "2026-12-11 20:14:34",
     "data": {
       "platform": {
         "all": {
@@ -4533,6 +4410,908 @@
             {
               "name": "Instagram",
               "value": 4.3
+            }
+          ]
+        }
+      }
+    }
+  }
+}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              {
+              "name": "Apple",
+              "value": 16.7
+            },
+            {
+              "name": "Prestigio",
+              "value": 10.14
+            },
+            {
+              "name": "Xiaomi",
+              "value": 9.93
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/greece",
+          "data": [
+            {
+              "name": "Google",
+              "value": 22.87
+            },
+            {
+              "name": "Samsung",
+              "value": 22.33
+            },
+            {
+              "name": "Apple",
+              "value": 16.7
+            },
+            {
+              "name": "Prestigio",
+              "value": 10.14
+            },
+            {
+              "name": "Xiaomi",
+              "value": 9.93
+            }
+          ]
+        }
+      },
+      "search_engine_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/all/greece",
+          "data": [
+            {
+              "name": "Google",
+              "value": 95.82
+            },
+            {
+              "name": "bing",
+              "value": 2.93
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.49
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.35
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.24
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/greece",
+          "data": [
+            {
+              "name": "Google",
+              "value": 98.82
+            },
+            {
+              "name": "bing",
+              "value": 0.48
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.27
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.18
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.12
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/greece",
+          "data": [
+            {
+              "name": "Google",
+              "value": 90.85
+            },
+            {
+              "name": "bing",
+              "value": 7.0
+            },
+            {
+              "name": "Yahoo!",
+              "value": 1.13
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.49
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.33
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/greece",
+          "data": [
+            {
+              "name": "Google",
+              "value": 98.17
+            },
+            {
+              "name": "bing",
+              "value": 0.9
+            },
+            {
+              "name": "Qwant",
+              "value": 0.33
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.25
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.2
+            }
+          ]
+        }
+      },
+      "social_media_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/social-media-stats/all/greece",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 84.49
+            },
+            {
+              "name": "Twitter",
+              "value": 4.48
+            },
+            {
+              "name": "YouTube",
+              "value": 3.43
+            },
+            {
+              "name": "Instagram",
+              "value": 3.26
+            },
+            {
+              "name": "Pinterest",
+              "value": 3.22
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/social-media-stats/mobile/greece",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 88.43
+            },
+            {
+              "name": "Instagram",
+              "value": 3.65
+            },
+            {
+              "name": "YouTube",
+              "value": 3.24
+            },
+            {
+              "name": "Twitter",
+              "value": 3.22
+            },
+            {
+              "name": "Pinterest",
+              "value": 0.94
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/social-media-stats/desktop/greece",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 56.01
+            },
+            {
+              "name": "Pinterest",
+              "value": 18.87
+            },
+            {
+              "name": "Twitter",
+              "value": 13.86
+            },
+            {
+              "name": "YouTube",
+              "value": 4.73
+            },
+            {
+              "name": "reddit",
+              "value": 2.75
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/social-media-stats/tablet/greece",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 82.93
+            },
+            {
+              "name": "Pinterest",
+              "value": 8.42
+            },
+            {
+              "name": "YouTube",
+              "value": 3.88
+            },
+            {
+              "name": "Twitter",
+              "value": 3.62
+            },
+            {
+              "name": "Instagram",
+              "value": 0.61
+            }
+          ]
+        }
+      }
+    }
+  },
+  "fr": {
+    "country_code": "fr",
+    "country_name": "法國",
+    "update_time": "2026-12-11 20:25:32",
+    "data": {
+      "platform": {
+        "all": {
+          "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/france",
+          "data": [
+            {
+              "name": "Mobile",
+              "value": 52.54
+            },
+            {
+              "name": "Desktop",
+              "value": 44.66
+            },
+            {
+              "name": "Tablet",
+              "value": 2.8
+            }
+          ]
+        }
+      },
+      "os_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/os-market-share/all/france",
+          "data": [
+            {
+              "name": "Android",
+              "value": 36.39
+            },
+            {
+              "name": "Windows",
+              "value": 33.75
+            },
+            {
+              "name": "iOS",
+              "value": 19.39
+            },
+            {
+              "name": "OS X",
+              "value": 5.76
+            },
+            {
+              "name": "macOS",
+              "value": 2.16
+            },
+            {
+              "name": "Linux",
+              "value": 2.16
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/os-market-share/mobile/france",
+          "data": [
+            {
+              "name": "Android",
+              "value": 65.37
+            },
+            {
+              "name": "iOS",
+              "value": 34.61
+            },
+            {
+              "name": "Windows",
+              "value": 0.01
+            },
+            {
+              "name": "Linux",
+              "value": 0.01
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/os-market-share/desktop/france",
+          "data": [
+            {
+              "name": "Windows",
+              "value": 76.41
+            },
+            {
+              "name": "OS X",
+              "value": 13.04
+            },
+            {
+              "name": "macOS",
+              "value": 4.89
+            },
+            {
+              "name": "Linux",
+              "value": 4.88
+            },
+            {
+              "name": "Chrome OS",
+              "value": 0.77
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/os-market-share/tablet/france",
+          "data": [
+            {
+              "name": "Android",
+              "value": 62.43
+            },
+            {
+              "name": "iOS",
+              "value": 37.5
+            },
+            {
+              "name": "Linux",
+              "value": 0.05
+            },
+            {
+              "name": "BlackBerry OS",
+              "value": 0.01
+            },
+            {
+              "name": "Windows",
+              "value": 0.01
+            }
+          ]
+        }
+      },
+      "browser_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/browser-market-share/all/france",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 60.39
+            },
+            {
+              "name": "Safari",
+              "value": 19.09
+            },
+            {
+              "name": "Firefox",
+              "value": 6.51
+            },
+            {
+              "name": "Edge",
+              "value": 6.32
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 2.79
+            },
+            {
+              "name": "Opera",
+              "value": 1.49
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/browser-market-share/mobile/france",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 63.11
+            },
+            {
+              "name": "Safari",
+              "value": 27.98
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 4.7
+            },
+            {
+              "name": "Firefox",
+              "value": 1.7
+            },
+            {
+              "name": "Opera",
+              "value": 0.82
+            },
+            {
+              "name": "Ecosia",
+              "value": 0.63
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/browser-market-share/desktop/france",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 57.84
+            },
+            {
+              "name": "Edge",
+              "value": 13.84
+            },
+            {
+              "name": "Firefox",
+              "value": 12.58
+            },
+            {
+              "name": "Safari",
+              "value": 8.14
+            },
+            {
+              "name": "Mozilla",
+              "value": 3.11
+            },
+            {
+              "name": "Opera",
+              "value": 2.33
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/browser-market-share/tablet/france",
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 51.18
+            },
+            {
+              "name": "Safari",
+              "value": 27.31
+            },
+            {
+              "name": "Android",
+              "value": 18.14
+            },
+            {
+              "name": "Samsung Internet",
+              "value": 1.56
+            },
+            {
+              "name": "Opera",
+              "value": 0.74
+            },
+            {
+              "name": "Ecosia",
+              "value": 0.3
+            }
+          ]
+        }
+      },
+      "resolution_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/all/france",
+          "data": [
+            {
+              "name": "1920x1080",
+              "value": 12.47
+            },
+            {
+              "name": "414x896",
+              "value": 8.3
+            },
+            {
+              "name": "384x832",
+              "value": 5.91
+            },
+            {
+              "name": "390x844",
+              "value": 5.03
+            },
+            {
+              "name": "1536x864",
+              "value": 4.57
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/france",
+          "data": [
+            {
+              "name": "414x896",
+              "value": 15.71
+            },
+            {
+              "name": "384x832",
+              "value": 11.09
+            },
+            {
+              "name": "390x844",
+              "value": 9.52
+            },
+            {
+              "name": "360x800",
+              "value": 6.94
+            },
+            {
+              "name": "360x780",
+              "value": 6.15
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/france",
+          "data": [
+            {
+              "name": "1920x1080",
+              "value": 27.99
+            },
+            {
+              "name": "1536x864",
+              "value": 10.3
+            },
+            {
+              "name": "1600x900",
+              "value": 5.53
+            },
+            {
+              "name": "1366x768",
+              "value": 5.39
+            },
+            {
+              "name": "1280x720",
+              "value": 4.4
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/france",
+          "data": [
+            {
+              "name": "800x1280",
+              "value": 13.81
+            },
+            {
+              "name": "1280x800",
+              "value": 12.31
+            },
+            {
+              "name": "768x1024",
+              "value": 8.27
+            },
+            {
+              "name": "810x1080",
+              "value": 3.68
+            },
+            {
+              "name": "1334x800",
+              "value": 3.65
+            }
+          ]
+        }
+      },
+      "vendor_mobile": {
+        "all": {
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/france",
+          "data": [
+            {
+              "name": "Apple",
+              "value": 34.61
+            },
+            {
+              "name": "Samsung",
+              "value": 34.06
+            },
+            {
+              "name": "Xiaomi",
+              "value": 13.88
+            },
+            {
+              "name": "Unknown",
+              "value": 4.51
+            },
+            {
+              "name": "Honor",
+              "value": 2.56
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/vendor-market-share/mobile/france",
+          "data": [
+            {
+              "name": "Apple",
+              "value": 34.61
+            },
+            {
+              "name": "Samsung",
+              "value": 34.06
+            },
+            {
+              "name": "Xiaomi",
+              "value": 13.88
+            },
+            {
+              "name": "Unknown",
+              "value": 4.51
+            },
+            {
+              "name": "Honor",
+              "value": 2.56
+            }
+          ]
+        }
+      },
+      "vendor_tablet": {
+        "all": {
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/france",
+          "data": [
+            {
+              "name": "Samsung",
+              "value": 44.94
+            },
+            {
+              "name": "Apple",
+              "value": 37.49
+            },
+            {
+              "name": "Xiaomi",
+              "value": 6.27
+            },
+            {
+              "name": "Unknown",
+              "value": 3.8
+            },
+            {
+              "name": "Lenovo",
+              "value": 3.38
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/vendor-market-share/tablet/france",
+          "data": [
+            {
+              "name": "Samsung",
+              "value": 44.94
+            },
+            {
+              "name": "Apple",
+              "value": 37.49
+            },
+            {
+              "name": "Xiaomi",
+              "value": 6.27
+            },
+            {
+              "name": "Unknown",
+              "value": 3.8
+            },
+            {
+              "name": "Lenovo",
+              "value": 3.38
+            }
+          ]
+        }
+      },
+      "search_engine_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/all/france",
+          "data": [
+            {
+              "name": "Google",
+              "value": 88.95
+            },
+            {
+              "name": "bing",
+              "value": 5.03
+            },
+            {
+              "name": "Yahoo!",
+              "value": 2.65
+            },
+            {
+              "name": "Ecosia",
+              "value": 1.26
+            },
+            {
+              "name": "Qwant",
+              "value": 0.82
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/mobile/france",
+          "data": [
+            {
+              "name": "Google",
+              "value": 96.76
+            },
+            {
+              "name": "Ecosia",
+              "value": 1.19
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.53
+            },
+            {
+              "name": "Qwant",
+              "value": 0.48
+            },
+            {
+              "name": "YANDEX",
+              "value": 0.39
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/desktop/france",
+          "data": [
+            {
+              "name": "Google",
+              "value": 71.1
+            },
+            {
+              "name": "bing",
+              "value": 15.56
+            },
+            {
+              "name": "Yahoo!",
+              "value": 8.27
+            },
+            {
+              "name": "Qwant",
+              "value": 1.61
+            },
+            {
+              "name": "Ecosia",
+              "value": 1.46
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/search-engine-market-share/tablet/france",
+          "data": [
+            {
+              "name": "Google",
+              "value": 96.69
+            },
+            {
+              "name": "bing",
+              "value": 1.13
+            },
+            {
+              "name": "Ecosia",
+              "value": 0.69
+            },
+            {
+              "name": "DuckDuckGo",
+              "value": 0.44
+            },
+            {
+              "name": "Yahoo!",
+              "value": 0.35
+            }
+          ]
+        }
+      },
+      "social_media_all": {
+        "all": {
+          "url": "https://gs.statcounter.com/social-media-stats/all/france",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 73.5
+            },
+            {
+              "name": "Twitter",
+              "value": 10.22
+            },
+            {
+              "name": "Pinterest",
+              "value": 6.13
+            },
+            {
+              "name": "Instagram",
+              "value": 4.29
+            },
+            {
+              "name": "YouTube",
+              "value": 2.95
+            }
+          ]
+        },
+        "mobile": {
+          "url": "https://gs.statcounter.com/social-media-stats/mobile/france",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 78.05
+            },
+            {
+              "name": "Twitter",
+              "value": 9.73
+            },
+            {
+              "name": "Instagram",
+              "value": 5.08
+            },
+            {
+              "name": "Pinterest",
+              "value": 2.98
+            },
+            {
+              "name": "YouTube",
+              "value": 2.53
+            }
+          ]
+        },
+        "desktop": {
+          "url": "https://gs.statcounter.com/social-media-stats/desktop/france",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 47.54
+            },
+            {
+              "name": "Pinterest",
+              "value": 19.5
+            },
+            {
+              "name": "Twitter",
+              "value": 15.03
+            },
+            {
+              "name": "YouTube",
+              "value": 6.11
+            },
+            {
+              "name": "reddit",
+              "value": 5.15
+            }
+          ]
+        },
+        "tablet": {
+          "url": "https://gs.statcounter.com/social-media-stats/tablet/france",
+          "data": [
+            {
+              "name": "Facebook",
+              "value": 74.17
+            },
+            {
+              "name": "Pinterest",
+              "value": 17.43
+            },
+            {
+              "name": "Twitter",
+              "value": 5.03
+            },
+            {
+              "name": "YouTube",
+              "value": 1.04
+            },
+            {
+              "name": "Tumblr",
+              "value": 1.02
             }
           ]
         }
