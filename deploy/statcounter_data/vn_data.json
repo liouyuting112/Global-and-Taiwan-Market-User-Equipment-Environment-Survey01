@@ -1,7 +1,7 @@
 {
   "country_code": "vn",
   "country_name": "越南",
-  "update_time": "2026-12-14 18:29:31",
+  "update_time": "2026-12-16 00:28:00",
   "data": {
     "platform": {
       "all": {
@@ -25,32 +25,7 @@
     "os_all": {
       "all": {
         "url": "https://gs.statcounter.com/os-market-share/all/viet-nam",
-        "data": [
-          {
-            "name": "Android",
-            "value": 48.64
-          },
-          {
-            "name": "iOS",
-            "value": 31.0
-          },
-          {
-            "name": "Windows",
-            "value": 17.76
-          },
-          {
-            "name": "Linux",
-            "value": 1.1
-          },
-          {
-            "name": "macOS",
-            "value": 0.78
-          },
-          {
-            "name": "OS X",
-            "value": 0.71
-          }
-        ]
+        "data": []
       },
       "mobile": {
         "url": "https://gs.statcounter.com/os-market-share/mobile/viet-nam",

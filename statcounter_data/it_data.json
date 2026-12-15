@@ -1,7 +1,7 @@
 {
   "country_code": "it",
   "country_name": "義大利",
-  "update_time": "2026-12-14 18:29:12",
+  "update_time": "2026-12-16 00:27:42",
   "data": {
     "platform": {
       "all": {
@@ -96,20 +96,7 @@
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/italy",
-        "data": [
-          {
-            "name": "Android",
-            "value": 56.58
-          },
-          {
-            "name": "iOS",
-            "value": 43.33
-          },
-          {
-            "name": "Linux",
-            "value": 0.09
-          }
-        ]
+        "data": []
       }
     },
     "browser_all": {
