@@ -1,7 +1,7 @@
 {
   "country_code": "africa",
   "country_name": "非洲",
-  "update_time": "2026-12-16 00:27:40",
+  "update_time": "2026-12-16 18:08:56",
   "data": {
     "platform": {
       "all": {
@@ -104,7 +104,24 @@
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/africa",
-        "data": []
+        "data": [
+          {
+            "name": "Android",
+            "value": 80.79
+          },
+          {
+            "name": "iOS",
+            "value": 19.17
+          },
+          {
+            "name": "Windows",
+            "value": 0.02
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
       }
     },
     "browser_all": {

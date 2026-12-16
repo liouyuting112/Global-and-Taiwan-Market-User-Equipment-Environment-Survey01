@@ -2,7 +2,7 @@
   "us": {
     "country_code": "us",
     "country_name": "美國",
-    "update_time": "2026-12-16 00:20:05",
+    "update_time": "2026-12-16 18:01:33",
     "data": {
       "platform": {
         "all": {
@@ -650,7 +650,7 @@
   "gb": {
     "country_code": "gb",
     "country_name": "英國",
-    "update_time": "2026-12-16 00:23:50",
+    "update_time": "2026-12-16 18:05:19",
     "data": {
       "platform": {
         "all": {
@@ -1294,7 +1294,7 @@
   "ca": {
     "country_code": "ca",
     "country_name": "加拿大",
-    "update_time": "2026-12-16 00:27:31",
+    "update_time": "2026-12-16 18:09:03",
     "data": {
       "platform": {
         "all": {
@@ -1462,7 +1462,32 @@
         },
         "desktop": {
           "url": "https://gs.statcounter.com/browser-market-share/desktop/canada",
-          "data": []
+          "data": [
+            {
+              "name": "Chrome",
+              "value": 54.36
+            },
+            {
+              "name": "Safari",
+              "value": 18.56
+            },
+            {
+              "name": "Edge",
+              "value": 16.12
+            },
+            {
+              "name": "Firefox",
+              "value": 6.14
+            },
+            {
+              "name": "Mozilla",
+              "value": 1.56
+            },
+            {
+              "name": "Brave",
+              "value": 1.38
+            }
+          ]
         },
         "tablet": {
           "url": "https://gs.statcounter.com/browser-market-share/tablet/canada",
@@ -1909,7 +1934,7 @@
   "au": {
     "country_code": "au",
     "country_name": "澳洲",
-    "update_time": "2026-12-16 00:31:34",
+    "update_time": "2026-12-16 18:12:46",
     "data": {
       "platform": {
         "all": {
@@ -2553,7 +2578,7 @@
   "nz": {
     "country_code": "nz",
     "country_name": "紐西蘭",
-    "update_time": "2026-12-16 00:35:16",
+    "update_time": "2026-12-16 18:16:29",
     "data": {
       "platform": {
         "all": {
@@ -3193,7 +3218,7 @@
   "ie": {
     "country_code": "ie",
     "country_name": "愛爾蘭",
-    "update_time": "2026-12-16 00:38:57",
+    "update_time": "2026-12-16 18:20:13",
     "data": {
       "platform": {
         "all": {
@@ -3841,7 +3866,7 @@
   "za": {
     "country_code": "za",
     "country_name": "南非",
-    "update_time": "2026-12-16 00:42:39",
+    "update_time": "2026-12-16 18:23:56",
     "data": {
       "platform": {
         "all": {
@@ -4480,22 +4505,6 @@
             {
               "name": "YouTube",
               "value": 4.63
-            }
-          ]
-        }
-      }
-    }
-  }
-}": "YouTube",
-              "value": 9.41
-            },
-            {
-              "name": "Pinterest",
-              "value": 7.69
-            },
-            {
-              "name": "Instagram",
-              "value": 4.3
             }
           ]
         }

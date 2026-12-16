@@ -1,7 +1,7 @@
 {
   "country_code": "ca",
   "country_name": "加拿大",
-  "update_time": "2026-12-16 00:27:31",
+  "update_time": "2026-12-16 18:09:03",
   "data": {
     "platform": {
       "all": {
@@ -169,7 +169,32 @@
       },
       "desktop": {
         "url": "https://gs.statcounter.com/browser-market-share/desktop/canada",
-        "data": []
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 54.36
+          },
+          {
+            "name": "Safari",
+            "value": 18.56
+          },
+          {
+            "name": "Edge",
+            "value": 16.12
+          },
+          {
+            "name": "Firefox",
+            "value": 6.14
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.56
+          },
+          {
+            "name": "Brave",
+            "value": 1.38
+          }
+        ]
       },
       "tablet": {
         "url": "https://gs.statcounter.com/browser-market-share/tablet/canada",

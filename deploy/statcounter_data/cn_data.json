@@ -1,7 +1,7 @@
 {
   "country_code": "cn",
   "country_name": "中國",
-  "update_time": "2026-12-16 00:27:34",
+  "update_time": "2026-12-16 18:08:58",
   "data": {
     "platform": {
       "all": {
@@ -123,11 +123,61 @@
     "browser_all": {
       "all": {
         "url": "https://gs.statcounter.com/browser-market-share/all/china",
-        "data": []
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 52.03
+          },
+          {
+            "name": "Safari",
+            "value": 15.43
+          },
+          {
+            "name": "Edge",
+            "value": 14.78
+          },
+          {
+            "name": "UC Browser",
+            "value": 5.44
+          },
+          {
+            "name": "QQ Browser",
+            "value": 4.45
+          },
+          {
+            "name": "360 Safe",
+            "value": 4.2
+          }
+        ]
       },
       "mobile": {
         "url": "https://gs.statcounter.com/browser-market-share/mobile/china",
-        "data": []
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 52.53
+          },
+          {
+            "name": "Safari",
+            "value": 24.29
+          },
+          {
+            "name": "UC Browser",
+            "value": 9.86
+          },
+          {
+            "name": "Edge",
+            "value": 5.85
+          },
+          {
+            "name": "QQ Browser",
+            "value": 5.76
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.7
+          }
+        ]
       },
       "desktop": {
         "url": "https://gs.statcounter.com/browser-market-share/desktop/china",
