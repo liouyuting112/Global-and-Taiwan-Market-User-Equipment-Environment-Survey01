@@ -1,0 +1,664 @@
+{
+  "country_code": "bd",
+  "country_name": "孟加拉國",
+  "update_time": "2026-12-31 11:20:43",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/bangladesh",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 58.97
+          },
+          {
+            "name": "Mobile",
+            "value": 40.68
+          },
+          {
+            "name": "Tablet",
+            "value": 0.35
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/bangladesh",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 47.57
+          },
+          {
+            "name": "Android",
+            "value": 38.51
+          },
+          {
+            "name": "Linux",
+            "value": 5.49
+          },
+          {
+            "name": "macOS",
+            "value": 4.11
+          },
+          {
+            "name": "iOS",
+            "value": 3.31
+          },
+          {
+            "name": "OS X",
+            "value": 0.95
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/bangladesh",
+        "data": [
+          {
+            "name": "Android",
+            "value": 92.27
+          },
+          {
+            "name": "iOS",
+            "value": 7.67
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          },
+          {
+            "name": "Windows",
+            "value": 0.02
+          },
+          {
+            "name": "KaiOS",
+            "value": 0.01
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/bangladesh",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 81.81
+          },
+          {
+            "name": "Linux",
+            "value": 9.42
+          },
+          {
+            "name": "macOS",
+            "value": 7.06
+          },
+          {
+            "name": "OS X",
+            "value": 1.63
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.08
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/bangladesh",
+        "data": [
+          {
+            "name": "Android",
+            "value": 63.19
+          },
+          {
+            "name": "iOS",
+            "value": 34.9
+          },
+          {
+            "name": "Linux",
+            "value": 0.99
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.91
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/bangladesh",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 82.06
+          },
+          {
+            "name": "Firefox",
+            "value": 6.65
+          },
+          {
+            "name": "Edge",
+            "value": 4.41
+          },
+          {
+            "name": "Safari",
+            "value": 2.45
+          },
+          {
+            "name": "Opera",
+            "value": 2.0
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.37
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/bangladesh",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 85.72
+          },
+          {
+            "name": "Safari",
+            "value": 5.27
+          },
+          {
+            "name": "Opera",
+            "value": 4.12
+          },
+          {
+            "name": "UC Browser",
+            "value": 3.34
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.92
+          },
+          {
+            "name": "Firefox",
+            "value": 0.34
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/bangladesh",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 79.7
+          },
+          {
+            "name": "Firefox",
+            "value": 11.03
+          },
+          {
+            "name": "Edge",
+            "value": 7.42
+          },
+          {
+            "name": "Brave",
+            "value": 0.58
+          },
+          {
+            "name": "Opera",
+            "value": 0.54
+          },
+          {
+            "name": "Safari",
+            "value": 0.38
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/bangladesh",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.27
+          },
+          {
+            "name": "Safari",
+            "value": 24.18
+          },
+          {
+            "name": "Android",
+            "value": 12.52
+          },
+          {
+            "name": "Opera",
+            "value": 3.43
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.47
+          },
+          {
+            "name": "Silk",
+            "value": 0.98
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/bangladesh",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 32.32
+          },
+          {
+            "name": "360x800",
+            "value": 7.91
+          },
+          {
+            "name": "1280x1200",
+            "value": 6.74
+          },
+          {
+            "name": "2560x1600",
+            "value": 3.19
+          },
+          {
+            "name": "1366x768",
+            "value": 2.95
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/bangladesh",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 16.89
+          },
+          {
+            "name": "393x873",
+            "value": 5.61
+          },
+          {
+            "name": "385x854",
+            "value": 5.45
+          },
+          {
+            "name": "360x806",
+            "value": 4.51
+          },
+          {
+            "name": "412x915",
+            "value": 4.06
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/bangladesh",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 56.98
+          },
+          {
+            "name": "1280x1200",
+            "value": 11.89
+          },
+          {
+            "name": "2560x1600",
+            "value": 5.62
+          },
+          {
+            "name": "1366x768",
+            "value": 5.2
+          },
+          {
+            "name": "1536x864",
+            "value": 3.57
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/bangladesh",
+        "data": [
+          {
+            "name": "1280x720",
+            "value": 19.22
+          },
+          {
+            "name": "601x962",
+            "value": 9.29
+          },
+          {
+            "name": "601x1007",
+            "value": 5.86
+          },
+          {
+            "name": "800x1280",
+            "value": 4.84
+          },
+          {
+            "name": "534x854",
+            "value": 4.49
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/bangladesh",
+        "data": [
+          {
+            "name": "Xiaomi",
+            "value": 18.75
+          },
+          {
+            "name": "Samsung",
+            "value": 14.58
+          },
+          {
+            "name": "Vivo",
+            "value": 12.22
+          },
+          {
+            "name": "Oppo",
+            "value": 10.45
+          },
+          {
+            "name": "Apple",
+            "value": 7.67
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/bangladesh",
+        "data": [
+          {
+            "name": "Xiaomi",
+            "value": 18.75
+          },
+          {
+            "name": "Samsung",
+            "value": 14.58
+          },
+          {
+            "name": "Vivo",
+            "value": 12.22
+          },
+          {
+            "name": "Oppo",
+            "value": 10.45
+          },
+          {
+            "name": "Apple",
+            "value": 7.67
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/bangladesh",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 34.9
+          },
+          {
+            "name": "Samsung",
+            "value": 31.74
+          },
+          {
+            "name": "Unknown",
+            "value": 12.12
+          },
+          {
+            "name": "Honor",
+            "value": 5.07
+          },
+          {
+            "name": "Xiaomi",
+            "value": 4.25
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/bangladesh",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 34.9
+          },
+          {
+            "name": "Samsung",
+            "value": 31.74
+          },
+          {
+            "name": "Unknown",
+            "value": 12.12
+          },
+          {
+            "name": "Honor",
+            "value": 5.07
+          },
+          {
+            "name": "Xiaomi",
+            "value": 4.25
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/bangladesh",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.46
+          },
+          {
+            "name": "bing",
+            "value": 1.01
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.19
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.18
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.11
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/bangladesh",
+        "data": [
+          {
+            "name": "Google",
+            "value": 99.37
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.2
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.19
+          },
+          {
+            "name": "bing",
+            "value": 0.17
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.04
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/bangladesh",
+        "data": [
+          {
+            "name": "Google",
+            "value": 94.7
+          },
+          {
+            "name": "bing",
+            "value": 4.51
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.41
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.17
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.16
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/bangladesh",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.17
+          },
+          {
+            "name": "bing",
+            "value": 1.26
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.26
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.16
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.14
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/bangladesh",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 60.24
+          },
+          {
+            "name": "YouTube",
+            "value": 31.82
+          },
+          {
+            "name": "Tumblr",
+            "value": 2.62
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.78
+          },
+          {
+            "name": "Twitter",
+            "value": 1.76
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/bangladesh",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 63.89
+          },
+          {
+            "name": "YouTube",
+            "value": 32.53
+          },
+          {
+            "name": "Instagram",
+            "value": 1.01
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.82
+          },
+          {
+            "name": "Twitter",
+            "value": 0.75
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/bangladesh",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 29.5
+          },
+          {
+            "name": "YouTube",
+            "value": 27.49
+          },
+          {
+            "name": "Tumblr",
+            "value": 17.08
+          },
+          {
+            "name": "Twitter",
+            "value": 10.28
+          },
+          {
+            "name": "Pinterest",
+            "value": 9.38
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/bangladesh",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 41.4
+          },
+          {
+            "name": "Tumblr",
+            "value": 33.08
+          },
+          {
+            "name": "Pinterest",
+            "value": 13.28
+          },
+          {
+            "name": "Twitter",
+            "value": 6.81
+          },
+          {
+            "name": "YouTube",
+            "value": 5.2
+          }
+        ]
+      }
+    }
+  }
+}

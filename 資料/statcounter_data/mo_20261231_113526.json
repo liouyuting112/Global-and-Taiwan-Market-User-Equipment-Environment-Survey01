@@ -1,0 +1,636 @@
+{
+  "country_code": "mo",
+  "country_name": "澳門",
+  "update_time": "2026-12-31 11:31:39",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/macao",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 64.92
+          },
+          {
+            "name": "Desktop",
+            "value": 33.09
+          },
+          {
+            "name": "Tablet",
+            "value": 1.98
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/macao",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 41.58
+          },
+          {
+            "name": "Android",
+            "value": 26.66
+          },
+          {
+            "name": "Windows",
+            "value": 24.2
+          },
+          {
+            "name": "OS X",
+            "value": 4.64
+          },
+          {
+            "name": "macOS",
+            "value": 1.67
+          },
+          {
+            "name": "Linux",
+            "value": 1.23
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/macao",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 60.41
+          },
+          {
+            "name": "Android",
+            "value": 39.59
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/macao",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 76.21
+          },
+          {
+            "name": "OS X",
+            "value": 14.61
+          },
+          {
+            "name": "macOS",
+            "value": 5.26
+          },
+          {
+            "name": "Linux",
+            "value": 3.86
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.05
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/macao",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 77.93
+          },
+          {
+            "name": "Android",
+            "value": 22.07
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/macao",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 56.73
+          },
+          {
+            "name": "Safari",
+            "value": 29.75
+          },
+          {
+            "name": "Edge",
+            "value": 5.99
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.67
+          },
+          {
+            "name": "Firefox",
+            "value": 1.89
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.5
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/macao",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 52.5
+          },
+          {
+            "name": "Safari",
+            "value": 39.13
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 5.01
+          },
+          {
+            "name": "Edge",
+            "value": 1.17
+          },
+          {
+            "name": "Firefox",
+            "value": 1.14
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.76
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/macao",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 63.93
+          },
+          {
+            "name": "Edge",
+            "value": 15.65
+          },
+          {
+            "name": "Safari",
+            "value": 12.09
+          },
+          {
+            "name": "Firefox",
+            "value": 3.5
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.26
+          },
+          {
+            "name": "360 Safe",
+            "value": 1.11
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/macao",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 75.03
+          },
+          {
+            "name": "Safari",
+            "value": 17.3
+          },
+          {
+            "name": "Android",
+            "value": 4.54
+          },
+          {
+            "name": "Edge",
+            "value": 2.64
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.29
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.15
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/macao",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 25.92
+          },
+          {
+            "name": "1920x1080",
+            "value": 8.86
+          },
+          {
+            "name": "390x844",
+            "value": 4.22
+          },
+          {
+            "name": "2560x1440",
+            "value": 3.44
+          },
+          {
+            "name": "360x800",
+            "value": 2.58
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/macao",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 39.05
+          },
+          {
+            "name": "390x844",
+            "value": 6.35
+          },
+          {
+            "name": "360x800",
+            "value": 3.52
+          },
+          {
+            "name": "384x832",
+            "value": 3.26
+          },
+          {
+            "name": "430x932",
+            "value": 2.13
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/macao",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 27.92
+          },
+          {
+            "name": "2560x1440",
+            "value": 10.88
+          },
+          {
+            "name": "1536x864",
+            "value": 7.23
+          },
+          {
+            "name": "1280x720",
+            "value": 4.31
+          },
+          {
+            "name": "1440x900",
+            "value": 2.94
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/macao",
+        "data": [
+          {
+            "name": "1180x688",
+            "value": 8.34
+          },
+          {
+            "name": "1280x800",
+            "value": 8.01
+          },
+          {
+            "name": "820x1180",
+            "value": 6.21
+          },
+          {
+            "name": "768x1024",
+            "value": 5.95
+          },
+          {
+            "name": "834x1194",
+            "value": 4.46
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/macao",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 60.38
+          },
+          {
+            "name": "Samsung",
+            "value": 10.79
+          },
+          {
+            "name": "Xiaomi",
+            "value": 9.88
+          },
+          {
+            "name": "Honor",
+            "value": 5.91
+          },
+          {
+            "name": "Unknown",
+            "value": 3.63
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/macao",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 60.38
+          },
+          {
+            "name": "Samsung",
+            "value": 10.79
+          },
+          {
+            "name": "Xiaomi",
+            "value": 9.88
+          },
+          {
+            "name": "Honor",
+            "value": 5.91
+          },
+          {
+            "name": "Unknown",
+            "value": 3.63
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/macao",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 77.93
+          },
+          {
+            "name": "Samsung",
+            "value": 8.14
+          },
+          {
+            "name": "Asus",
+            "value": 4.0
+          },
+          {
+            "name": "Xiaomi",
+            "value": 3.64
+          },
+          {
+            "name": "Lenovo",
+            "value": 2.36
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/macao",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 77.93
+          },
+          {
+            "name": "Samsung",
+            "value": 8.14
+          },
+          {
+            "name": "Asus",
+            "value": 4.0
+          },
+          {
+            "name": "Xiaomi",
+            "value": 3.64
+          },
+          {
+            "name": "Lenovo",
+            "value": 2.36
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/macao",
+        "data": [
+          {
+            "name": "Google",
+            "value": 86.88
+          },
+          {
+            "name": "bing",
+            "value": 7.91
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.14
+          },
+          {
+            "name": "Baidu",
+            "value": 1.33
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.24
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/macao",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.48
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.05
+          },
+          {
+            "name": "Baidu",
+            "value": 1.9
+          },
+          {
+            "name": "bing",
+            "value": 1.67
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.32
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/macao",
+        "data": [
+          {
+            "name": "Google",
+            "value": 76.72
+          },
+          {
+            "name": "bing",
+            "value": 17.53
+          },
+          {
+            "name": "Yahoo!",
+            "value": 4.82
+          },
+          {
+            "name": "Baidu",
+            "value": 0.43
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.18
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/macao",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.36
+          },
+          {
+            "name": "Baidu",
+            "value": 2.36
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.93
+          },
+          {
+            "name": "bing",
+            "value": 1.28
+          },
+          {
+            "name": "Sogou",
+            "value": 0.86
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/macao",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 60.5
+          },
+          {
+            "name": "Twitter",
+            "value": 32.28
+          },
+          {
+            "name": "Instagram",
+            "value": 2.48
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.96
+          },
+          {
+            "name": "YouTube",
+            "value": 1.31
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/macao",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 64.04
+          },
+          {
+            "name": "Twitter",
+            "value": 30.99
+          },
+          {
+            "name": "Instagram",
+            "value": 2.79
+          },
+          {
+            "name": "reddit",
+            "value": 0.89
+          },
+          {
+            "name": "YouTube",
+            "value": 0.73
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/macao",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 39.43
+          },
+          {
+            "name": "Twitter",
+            "value": 39.43
+          },
+          {
+            "name": "Pinterest",
+            "value": 11.34
+          },
+          {
+            "name": "YouTube",
+            "value": 4.64
+          },
+          {
+            "name": "reddit",
+            "value": 3.09
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/macao",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 48.98
+          },
+          {
+            "name": "Twitter",
+            "value": 40.82
+          },
+          {
+            "name": "YouTube",
+            "value": 4.08
+          },
+          {
+            "name": "Pinterest",
+            "value": 4.08
+          },
+          {
+            "name": "reddit",
+            "value": 2.04
+          }
+        ]
+      }
+    }
+  }
+}

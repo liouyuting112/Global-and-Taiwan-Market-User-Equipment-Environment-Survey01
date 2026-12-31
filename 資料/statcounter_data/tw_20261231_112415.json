@@ -1,0 +1,640 @@
+{
+  "country_code": "tw",
+  "country_name": "台灣",
+  "update_time": "2026-12-31 11:20:32",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/taiwan",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 57.82
+          },
+          {
+            "name": "Desktop",
+            "value": 39.32
+          },
+          {
+            "name": "Tablet",
+            "value": 2.86
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/taiwan",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 32.74
+          },
+          {
+            "name": "Windows",
+            "value": 30.49
+          },
+          {
+            "name": "Android",
+            "value": 28.52
+          },
+          {
+            "name": "OS X",
+            "value": 5.47
+          },
+          {
+            "name": "Linux",
+            "value": 1.48
+          },
+          {
+            "name": "macOS",
+            "value": 1.24
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/taiwan",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 52.75
+          },
+          {
+            "name": "Android",
+            "value": 47.25
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/taiwan",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 78.74
+          },
+          {
+            "name": "OS X",
+            "value": 14.11
+          },
+          {
+            "name": "Linux",
+            "value": 3.82
+          },
+          {
+            "name": "macOS",
+            "value": 3.21
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.12
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/taiwan",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 67.48
+          },
+          {
+            "name": "Android",
+            "value": 32.51
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/taiwan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 60.2
+          },
+          {
+            "name": "Safari",
+            "value": 27.29
+          },
+          {
+            "name": "Edge",
+            "value": 4.77
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.2
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.87
+          },
+          {
+            "name": "Firefox",
+            "value": 1.51
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/taiwan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 53.33
+          },
+          {
+            "name": "Safari",
+            "value": 39.87
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.8
+          },
+          {
+            "name": "Edge",
+            "value": 0.7
+          },
+          {
+            "name": "Firefox",
+            "value": 0.47
+          },
+          {
+            "name": "Opera",
+            "value": 0.38
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/taiwan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 70.02
+          },
+          {
+            "name": "Edge",
+            "value": 11.06
+          },
+          {
+            "name": "Safari",
+            "value": 8.53
+          },
+          {
+            "name": "Mozilla",
+            "value": 4.76
+          },
+          {
+            "name": "Firefox",
+            "value": 3.15
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.91
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/taiwan",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 64.05
+          },
+          {
+            "name": "Safari",
+            "value": 31.1
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.29
+          },
+          {
+            "name": "Android",
+            "value": 1.26
+          },
+          {
+            "name": "Edge",
+            "value": 0.69
+          },
+          {
+            "name": "Opera",
+            "value": 0.48
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/taiwan",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 17.2
+          },
+          {
+            "name": "1920x1080",
+            "value": 11.58
+          },
+          {
+            "name": "390x844",
+            "value": 5.03
+          },
+          {
+            "name": "384x832",
+            "value": 4.19
+          },
+          {
+            "name": "1536x864",
+            "value": 3.64
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/taiwan",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 28.42
+          },
+          {
+            "name": "390x844",
+            "value": 8.35
+          },
+          {
+            "name": "384x832",
+            "value": 6.8
+          },
+          {
+            "name": "360x800",
+            "value": 4.4
+          },
+          {
+            "name": "360x780",
+            "value": 2.17
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/taiwan",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 31.19
+          },
+          {
+            "name": "1536x864",
+            "value": 9.8
+          },
+          {
+            "name": "2560x1440",
+            "value": 6.17
+          },
+          {
+            "name": "1280x720",
+            "value": 5.06
+          },
+          {
+            "name": "1324x940",
+            "value": 4.35
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/taiwan",
+        "data": [
+          {
+            "name": "820x1180",
+            "value": 6.65
+          },
+          {
+            "name": "768x1024",
+            "value": 4.76
+          },
+          {
+            "name": "1280x800",
+            "value": 3.54
+          },
+          {
+            "name": "810x1080",
+            "value": 3.27
+          },
+          {
+            "name": "800x1280",
+            "value": 2.71
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/taiwan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 52.75
+          },
+          {
+            "name": "Samsung",
+            "value": 17.81
+          },
+          {
+            "name": "Oppo",
+            "value": 6.65
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.63
+          },
+          {
+            "name": "Unknown",
+            "value": 4.99
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/taiwan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 52.75
+          },
+          {
+            "name": "Samsung",
+            "value": 17.81
+          },
+          {
+            "name": "Oppo",
+            "value": 6.65
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.63
+          },
+          {
+            "name": "Unknown",
+            "value": 4.99
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/taiwan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 67.48
+          },
+          {
+            "name": "Samsung",
+            "value": 20.61
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.14
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.31
+          },
+          {
+            "name": "TCL",
+            "value": 0.93
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/taiwan",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 67.48
+          },
+          {
+            "name": "Samsung",
+            "value": 20.61
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.14
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.31
+          },
+          {
+            "name": "TCL",
+            "value": 0.93
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/taiwan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 81.17
+          },
+          {
+            "name": "Yahoo!",
+            "value": 9.91
+          },
+          {
+            "name": "bing",
+            "value": 7.95
+          },
+          {
+            "name": "CocCoc",
+            "value": 0.49
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.22
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/taiwan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 91.96
+          },
+          {
+            "name": "Yahoo!",
+            "value": 6.34
+          },
+          {
+            "name": "CocCoc",
+            "value": 0.84
+          },
+          {
+            "name": "bing",
+            "value": 0.37
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.27
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/taiwan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 67.9
+          },
+          {
+            "name": "bing",
+            "value": 17.2
+          },
+          {
+            "name": "Yahoo!",
+            "value": 14.36
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.16
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.15
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/taiwan",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.93
+          },
+          {
+            "name": "Yahoo!",
+            "value": 4.37
+          },
+          {
+            "name": "bing",
+            "value": 0.77
+          },
+          {
+            "name": "CocCoc",
+            "value": 0.58
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.24
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/taiwan",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 36.86
+          },
+          {
+            "name": "YouTube",
+            "value": 27.07
+          },
+          {
+            "name": "Twitter",
+            "value": 25.82
+          },
+          {
+            "name": "Instagram",
+            "value": 5.98
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.98
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/taiwan",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 37.54
+          },
+          {
+            "name": "YouTube",
+            "value": 29.0
+          },
+          {
+            "name": "Twitter",
+            "value": 25.31
+          },
+          {
+            "name": "Instagram",
+            "value": 6.57
+          },
+          {
+            "name": "reddit",
+            "value": 1.1
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/taiwan",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 33.31
+          },
+          {
+            "name": "Twitter",
+            "value": 28.71
+          },
+          {
+            "name": "YouTube",
+            "value": 17.35
+          },
+          {
+            "name": "Pinterest",
+            "value": 9.47
+          },
+          {
+            "name": "reddit",
+            "value": 5.98
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/taiwan",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 37.37
+          },
+          {
+            "name": "YouTube",
+            "value": 26.28
+          },
+          {
+            "name": "Twitter",
+            "value": 23.43
+          },
+          {
+            "name": "Pinterest",
+            "value": 6.33
+          },
+          {
+            "name": "Instagram",
+            "value": 3.67
+          }
+        ]
+      }
+    }
+  }
+}

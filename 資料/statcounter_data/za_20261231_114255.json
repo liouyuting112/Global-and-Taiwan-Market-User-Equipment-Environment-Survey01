@@ -1,0 +1,648 @@
+{
+  "country_code": "za",
+  "country_name": "南非",
+  "update_time": "2026-12-31 11:39:12",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/south-africa",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 78.03
+          },
+          {
+            "name": "Desktop",
+            "value": 21.27
+          },
+          {
+            "name": "Tablet",
+            "value": 0.7
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/south-africa",
+        "data": [
+          {
+            "name": "Android",
+            "value": 65.88
+          },
+          {
+            "name": "Windows",
+            "value": 15.14
+          },
+          {
+            "name": "iOS",
+            "value": 15.03
+          },
+          {
+            "name": "Linux",
+            "value": 1.55
+          },
+          {
+            "name": "macOS",
+            "value": 1.43
+          },
+          {
+            "name": "OS X",
+            "value": 0.92
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/south-africa",
+        "data": [
+          {
+            "name": "Android",
+            "value": 81.52
+          },
+          {
+            "name": "iOS",
+            "value": 18.47
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/south-africa",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 79.4
+          },
+          {
+            "name": "Linux",
+            "value": 8.06
+          },
+          {
+            "name": "macOS",
+            "value": 7.48
+          },
+          {
+            "name": "OS X",
+            "value": 4.8
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.26
+          },
+          {
+            "name": "FreeBSD",
+            "value": 0.01
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/south-africa",
+        "data": [
+          {
+            "name": "Android",
+            "value": 69.53
+          },
+          {
+            "name": "iOS",
+            "value": 30.45
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/south-africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 73.3
+          },
+          {
+            "name": "Safari",
+            "value": 10.73
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 6.75
+          },
+          {
+            "name": "Edge",
+            "value": 3.19
+          },
+          {
+            "name": "Opera",
+            "value": 3.17
+          },
+          {
+            "name": "Firefox",
+            "value": 2.2
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/south-africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 73.85
+          },
+          {
+            "name": "Safari",
+            "value": 12.75
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 8.24
+          },
+          {
+            "name": "Opera",
+            "value": 3.61
+          },
+          {
+            "name": "Firefox",
+            "value": 0.8
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.38
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/south-africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 71.42
+          },
+          {
+            "name": "Edge",
+            "value": 13.98
+          },
+          {
+            "name": "Firefox",
+            "value": 7.39
+          },
+          {
+            "name": "Safari",
+            "value": 3.15
+          },
+          {
+            "name": "Opera",
+            "value": 1.49
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.39
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/south-africa",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 70.48
+          },
+          {
+            "name": "Safari",
+            "value": 16.69
+          },
+          {
+            "name": "Opera",
+            "value": 4.49
+          },
+          {
+            "name": "Android",
+            "value": 4.25
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.2
+          },
+          {
+            "name": "Edge",
+            "value": 0.47
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/south-africa",
+        "data": [
+          {
+            "name": "384x832",
+            "value": 12.74
+          },
+          {
+            "name": "360x800",
+            "value": 9.17
+          },
+          {
+            "name": "414x896",
+            "value": 8.2
+          },
+          {
+            "name": "1920x1080",
+            "value": 6.35
+          },
+          {
+            "name": "385x854",
+            "value": 6.32
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/south-africa",
+        "data": [
+          {
+            "name": "384x832",
+            "value": 16.06
+          },
+          {
+            "name": "360x800",
+            "value": 11.02
+          },
+          {
+            "name": "414x896",
+            "value": 10.44
+          },
+          {
+            "name": "385x854",
+            "value": 8.02
+          },
+          {
+            "name": "390x844",
+            "value": 4.46
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/south-africa",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 30.06
+          },
+          {
+            "name": "1280x1200",
+            "value": 9.32
+          },
+          {
+            "name": "1366x768",
+            "value": 9.24
+          },
+          {
+            "name": "1536x864",
+            "value": 9.1
+          },
+          {
+            "name": "2560x1600",
+            "value": 3.84
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/south-africa",
+        "data": [
+          {
+            "name": "601x1007",
+            "value": 9.41
+          },
+          {
+            "name": "768x1024",
+            "value": 7.91
+          },
+          {
+            "name": "1280x800",
+            "value": 7.61
+          },
+          {
+            "name": "601x962",
+            "value": 6.25
+          },
+          {
+            "name": "800x1280",
+            "value": 6.21
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/south-africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 49.92
+          },
+          {
+            "name": "Apple",
+            "value": 18.47
+          },
+          {
+            "name": "Honor",
+            "value": 9.29
+          },
+          {
+            "name": "Huawei",
+            "value": 7.42
+          },
+          {
+            "name": "Xiaomi",
+            "value": 3.9
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/south-africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 49.92
+          },
+          {
+            "name": "Apple",
+            "value": 18.47
+          },
+          {
+            "name": "Honor",
+            "value": 9.29
+          },
+          {
+            "name": "Huawei",
+            "value": 7.42
+          },
+          {
+            "name": "Xiaomi",
+            "value": 3.9
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/south-africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 40.38
+          },
+          {
+            "name": "Apple",
+            "value": 30.21
+          },
+          {
+            "name": "Honor",
+            "value": 8.4
+          },
+          {
+            "name": "Vodacom",
+            "value": 5.55
+          },
+          {
+            "name": "Unknown",
+            "value": 4.61
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/south-africa",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 40.38
+          },
+          {
+            "name": "Apple",
+            "value": 30.21
+          },
+          {
+            "name": "Honor",
+            "value": 8.4
+          },
+          {
+            "name": "Vodacom",
+            "value": 5.55
+          },
+          {
+            "name": "Unknown",
+            "value": 4.61
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/south-africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.56
+          },
+          {
+            "name": "bing",
+            "value": 5.62
+          },
+          {
+            "name": "Petal Search",
+            "value": 0.31
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.21
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.18
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/south-africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.63
+          },
+          {
+            "name": "bing",
+            "value": 2.68
+          },
+          {
+            "name": "Petal Search",
+            "value": 0.39
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.13
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.07
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/south-africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 80.54
+          },
+          {
+            "name": "bing",
+            "value": 18.11
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.81
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.33
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.11
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/south-africa",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.2
+          },
+          {
+            "name": "bing",
+            "value": 1.78
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.74
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.16
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.1
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/south-africa",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 71.77
+          },
+          {
+            "name": "Twitter",
+            "value": 7.84
+          },
+          {
+            "name": "YouTube",
+            "value": 6.65
+          },
+          {
+            "name": "Pinterest",
+            "value": 5.72
+          },
+          {
+            "name": "Instagram",
+            "value": 3.66
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/south-africa",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 79.42
+          },
+          {
+            "name": "YouTube",
+            "value": 6.14
+          },
+          {
+            "name": "Twitter",
+            "value": 5.34
+          },
+          {
+            "name": "Instagram",
+            "value": 3.93
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.79
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/south-africa",
+        "data": [
+          {
+            "name": "Pinterest",
+            "value": 26.37
+          },
+          {
+            "name": "Twitter",
+            "value": 26.02
+          },
+          {
+            "name": "LinkedIn",
+            "value": 16.6
+          },
+          {
+            "name": "Facebook",
+            "value": 15.95
+          },
+          {
+            "name": "YouTube",
+            "value": 10.9
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/south-africa",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 54.93
+          },
+          {
+            "name": "Pinterest",
+            "value": 17.4
+          },
+          {
+            "name": "Twitter",
+            "value": 11.82
+          },
+          {
+            "name": "Instagram",
+            "value": 8.78
+          },
+          {
+            "name": "YouTube",
+            "value": 4.83
+          }
+        ]
+      }
+    }
+  }
+}
