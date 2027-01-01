@@ -1,0 +1,644 @@
+{
+  "country_code": "gr",
+  "country_name": "希臘",
+  "update_time": "2027-01-01 11:55:39",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/greece",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 62.93
+          },
+          {
+            "name": "Mobile",
+            "value": 35.0
+          },
+          {
+            "name": "Tablet",
+            "value": 2.07
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/greece",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 55.0
+          },
+          {
+            "name": "Android",
+            "value": 27.8
+          },
+          {
+            "name": "iOS",
+            "value": 9.87
+          },
+          {
+            "name": "Linux",
+            "value": 3.03
+          },
+          {
+            "name": "OS X",
+            "value": 2.32
+          },
+          {
+            "name": "macOS",
+            "value": 1.21
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/greece",
+        "data": [
+          {
+            "name": "Android",
+            "value": 73.1
+          },
+          {
+            "name": "iOS",
+            "value": 26.9
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/greece",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 88.27
+          },
+          {
+            "name": "Linux",
+            "value": 4.86
+          },
+          {
+            "name": "OS X",
+            "value": 3.72
+          },
+          {
+            "name": "macOS",
+            "value": 1.94
+          },
+          {
+            "name": "Chrome OS",
+            "value": 1.06
+          },
+          {
+            "name": "FreeBSD",
+            "value": 0.15
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/greece",
+        "data": [
+          {
+            "name": "Android",
+            "value": 85.58
+          },
+          {
+            "name": "iOS",
+            "value": 14.38
+          },
+          {
+            "name": "Linux",
+            "value": 0.04
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/greece",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 74.83
+          },
+          {
+            "name": "Safari",
+            "value": 8.27
+          },
+          {
+            "name": "Firefox",
+            "value": 6.83
+          },
+          {
+            "name": "Edge",
+            "value": 4.35
+          },
+          {
+            "name": "Opera",
+            "value": 2.7
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.26
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/greece",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 74.34
+          },
+          {
+            "name": "Safari",
+            "value": 19.91
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.36
+          },
+          {
+            "name": "Opera",
+            "value": 0.88
+          },
+          {
+            "name": "Firefox",
+            "value": 0.76
+          },
+          {
+            "name": "Unknown",
+            "value": 0.35
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/greece",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 74.78
+          },
+          {
+            "name": "Firefox",
+            "value": 10.43
+          },
+          {
+            "name": "Edge",
+            "value": 6.84
+          },
+          {
+            "name": "Opera",
+            "value": 3.74
+          },
+          {
+            "name": "Safari",
+            "value": 1.85
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.45
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/greece",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 85.54
+          },
+          {
+            "name": "Safari",
+            "value": 6.7
+          },
+          {
+            "name": "Android",
+            "value": 4.92
+          },
+          {
+            "name": "Opera",
+            "value": 1.7
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.74
+          },
+          {
+            "name": "Edge",
+            "value": 0.21
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/greece",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 19.26
+          },
+          {
+            "name": "1536x864",
+            "value": 7.99
+          },
+          {
+            "name": "1366x768",
+            "value": 6.75
+          },
+          {
+            "name": "414x896",
+            "value": 5.33
+          },
+          {
+            "name": "1280x720",
+            "value": 4.91
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/greece",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 15.14
+          },
+          {
+            "name": "384x832",
+            "value": 11.16
+          },
+          {
+            "name": "360x800",
+            "value": 10.08
+          },
+          {
+            "name": "393x873",
+            "value": 9.64
+          },
+          {
+            "name": "390x844",
+            "value": 5.96
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/greece",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 30.63
+          },
+          {
+            "name": "1536x864",
+            "value": 12.73
+          },
+          {
+            "name": "1366x768",
+            "value": 10.75
+          },
+          {
+            "name": "1280x720",
+            "value": 7.1
+          },
+          {
+            "name": "1600x900",
+            "value": 5.11
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/greece",
+        "data": [
+          {
+            "name": "1280x720",
+            "value": 21.32
+          },
+          {
+            "name": "1280x800",
+            "value": 19.36
+          },
+          {
+            "name": "962x601",
+            "value": 5.7
+          },
+          {
+            "name": "800x1280",
+            "value": 5.5
+          },
+          {
+            "name": "753x1205",
+            "value": 3.01
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/greece",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 26.81
+          },
+          {
+            "name": "Xiaomi",
+            "value": 25.17
+          },
+          {
+            "name": "Samsung",
+            "value": 23.31
+          },
+          {
+            "name": "Unknown",
+            "value": 14.65
+          },
+          {
+            "name": "Motorola",
+            "value": 1.92
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/greece",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 26.81
+          },
+          {
+            "name": "Xiaomi",
+            "value": 25.17
+          },
+          {
+            "name": "Samsung",
+            "value": 23.31
+          },
+          {
+            "name": "Unknown",
+            "value": 14.65
+          },
+          {
+            "name": "Motorola",
+            "value": 1.92
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/greece",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 26.98
+          },
+          {
+            "name": "Google",
+            "value": 20.27
+          },
+          {
+            "name": "Apple",
+            "value": 14.38
+          },
+          {
+            "name": "Prestigio",
+            "value": 11.99
+          },
+          {
+            "name": "Xiaomi",
+            "value": 9.6
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/greece",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 26.98
+          },
+          {
+            "name": "Google",
+            "value": 20.27
+          },
+          {
+            "name": "Apple",
+            "value": 14.38
+          },
+          {
+            "name": "Prestigio",
+            "value": 11.99
+          },
+          {
+            "name": "Xiaomi",
+            "value": 9.6
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/greece",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.06
+          },
+          {
+            "name": "bing",
+            "value": 2.81
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.39
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.36
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.22
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/greece",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.92
+          },
+          {
+            "name": "bing",
+            "value": 0.43
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.28
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.15
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.08
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/greece",
+        "data": [
+          {
+            "name": "Google",
+            "value": 91.31
+          },
+          {
+            "name": "bing",
+            "value": 6.76
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.92
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.48
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.34
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/greece",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.09
+          },
+          {
+            "name": "bing",
+            "value": 0.99
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.33
+          },
+          {
+            "name": "Qwant",
+            "value": 0.31
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.19
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/greece",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 81.95
+          },
+          {
+            "name": "Twitter",
+            "value": 7.8
+          },
+          {
+            "name": "Instagram",
+            "value": 4.09
+          },
+          {
+            "name": "YouTube",
+            "value": 2.58
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.45
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/greece",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 85.73
+          },
+          {
+            "name": "Twitter",
+            "value": 5.86
+          },
+          {
+            "name": "Instagram",
+            "value": 4.64
+          },
+          {
+            "name": "YouTube",
+            "value": 2.37
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.93
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/greece",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 56.23
+          },
+          {
+            "name": "Twitter",
+            "value": 20.78
+          },
+          {
+            "name": "Pinterest",
+            "value": 12.15
+          },
+          {
+            "name": "YouTube",
+            "value": 3.9
+          },
+          {
+            "name": "LinkedIn",
+            "value": 2.81
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/greece",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 76.16
+          },
+          {
+            "name": "Twitter",
+            "value": 11.79
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.82
+          },
+          {
+            "name": "YouTube",
+            "value": 3.18
+          },
+          {
+            "name": "Instagram",
+            "value": 0.77
+          }
+        ]
+      }
+    }
+  }
+}

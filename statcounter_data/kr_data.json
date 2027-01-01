@@ -1,7 +1,7 @@
 {
   "country_code": "kr",
   "country_name": "韓國",
-  "update_time": "2026-12-31 11:35:26",
+  "update_time": "2027-01-01 11:44:34",
   "data": {
     "platform": {
       "all": {
@@ -9,15 +9,15 @@
         "data": [
           {
             "name": "Desktop",
-            "value": 52.45
+            "value": 49.89
           },
           {
             "name": "Mobile",
-            "value": 46.57
+            "value": 49.23
           },
           {
             "name": "Tablet",
-            "value": 0.97
+            "value": 0.89
           }
         ]
       }
@@ -28,27 +28,27 @@
         "data": [
           {
             "name": "Windows",
-            "value": 44.51
-          },
-          {
-            "name": "Android",
-            "value": 26.39
+            "value": 41.43
           },
           {
             "name": "iOS",
-            "value": 21.51
+            "value": 26.44
+          },
+          {
+            "name": "Android",
+            "value": 24.05
           },
           {
             "name": "OS X",
-            "value": 4.21
+            "value": 5.25
           },
           {
             "name": "macOS",
-            "value": 1.65
+            "value": 1.52
           },
           {
             "name": "Linux",
-            "value": 1.61
+            "value": 1.21
           }
         ]
       },
@@ -56,12 +56,12 @@
         "url": "https://gs.statcounter.com/os-market-share/mobile/south-korea",
         "data": [
           {
-            "name": "Android",
-            "value": 55.44
+            "name": "iOS",
+            "value": 52.18
           },
           {
-            "name": "iOS",
-            "value": 44.55
+            "name": "Android",
+            "value": 47.81
           },
           {
             "name": "Windows",
@@ -74,23 +74,23 @@
         "data": [
           {
             "name": "Windows",
-            "value": 85.43
+            "value": 83.69
           },
           {
             "name": "OS X",
-            "value": 8.08
+            "value": 10.6
           },
           {
             "name": "macOS",
-            "value": 3.17
+            "value": 3.08
           },
           {
             "name": "Linux",
-            "value": 3.09
+            "value": 2.44
           },
           {
             "name": "Chrome OS",
-            "value": 0.23
+            "value": 0.2
           }
         ]
       },
@@ -99,15 +99,19 @@
         "data": [
           {
             "name": "iOS",
-            "value": 61.97
+            "value": 62.19
           },
           {
             "name": "Android",
-            "value": 38.01
+            "value": 37.79
           },
           {
-            "name": "Linux",
-            "value": 0.02
+            "name": "Windows",
+            "value": 0.01
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
           }
         ]
       }
@@ -118,27 +122,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 51.94
+            "value": 48.55
           },
           {
             "name": "Safari",
-            "value": 22.25
+            "value": 28.57
           },
           {
             "name": "Samsung Internet",
-            "value": 8.53
+            "value": 7.17
           },
           {
             "name": "Edge",
-            "value": 7.67
+            "value": 6.69
           },
           {
             "name": "Whale Browser",
-            "value": 7.02
+            "value": 6.19
           },
           {
-            "name": "Firefox",
-            "value": 0.68
+            "name": "Mozilla",
+            "value": 0.81
           }
         ]
       },
@@ -147,27 +151,27 @@
         "data": [
           {
             "name": "Safari",
-            "value": 39.21
+            "value": 48.41
           },
           {
             "name": "Chrome",
-            "value": 31.1
+            "value": 27.77
           },
           {
             "name": "Samsung Internet",
-            "value": 17.24
+            "value": 13.63
           },
           {
             "name": "Whale Browser",
-            "value": 10.76
+            "value": 8.81
           },
           {
             "name": "Coc Coc",
-            "value": 0.48
+            "value": 0.39
           },
           {
-            "name": "Android",
-            "value": 0.26
+            "name": "Edge",
+            "value": 0.21
           }
         ]
       },
@@ -176,27 +180,27 @@
         "data": [
           {
             "name": "Chrome",
-            "value": 70.69
+            "value": 69.26
           },
           {
             "name": "Edge",
-            "value": 14.42
+            "value": 13.2
           },
           {
             "name": "Safari",
-            "value": 6.77
+            "value": 8.7
           },
           {
             "name": "Whale Browser",
-            "value": 3.83
-          },
-          {
-            "name": "Firefox",
-            "value": 1.1
+            "value": 3.72
           },
           {
             "name": "Mozilla",
-            "value": 1.01
+            "value": 1.61
+          },
+          {
+            "name": "Firefox",
+            "value": 1.26
           }
         ]
       },
@@ -205,27 +209,27 @@
         "data": [
           {
             "name": "Safari",
-            "value": 44.65
+            "value": 45.49
           },
           {
             "name": "Chrome",
-            "value": 38.6
+            "value": 37.32
           },
           {
             "name": "Android",
-            "value": 12.11
+            "value": 11.91
           },
           {
             "name": "Samsung Internet",
-            "value": 3.43
+            "value": 3.78
           },
           {
             "name": "Opera",
-            "value": 0.37
+            "value": 0.32
           },
           {
-            "name": "Coc Coc",
-            "value": 0.21
+            "name": "UC Browser",
+            "value": 0.28
           }
         ]
       }
@@ -236,23 +240,23 @@
         "data": [
           {
             "name": "1920x1080",
-            "value": 21.5
+            "value": 19.98
           },
           {
             "name": "414x896",
-            "value": 10.96
+            "value": 14.41
           },
           {
             "name": "2560x1440",
-            "value": 7.54
-          },
-          {
-            "name": "384x832",
-            "value": 5.24
+            "value": 7.15
           },
           {
             "name": "360x800",
-            "value": 3.99
+            "value": 6.02
+          },
+          {
+            "name": "390x844",
+            "value": 4.71
           }
         ]
       },
@@ -261,23 +265,23 @@
         "data": [
           {
             "name": "414x896",
-            "value": 23.27
-          },
-          {
-            "name": "384x832",
-            "value": 10.88
+            "value": 29.02
           },
           {
             "name": "360x800",
-            "value": 8.25
+            "value": 11.74
           },
           {
             "name": "390x844",
-            "value": 7.63
+            "value": 9.52
+          },
+          {
+            "name": "384x832",
+            "value": 8.32
           },
           {
             "name": "360x780",
-            "value": 7.39
+            "value": 5.17
           }
         ]
       },
@@ -286,23 +290,23 @@
         "data": [
           {
             "name": "1920x1080",
-            "value": 41.1
+            "value": 40.11
           },
           {
             "name": "2560x1440",
-            "value": 14.43
+            "value": 14.39
           },
           {
             "name": "1536x864",
-            "value": 7.49
+            "value": 7.17
           },
           {
             "name": "1366x768",
-            "value": 2.67
+            "value": 3.1
           },
           {
             "name": "1280x720",
-            "value": 2.52
+            "value": 2.61
           }
         ]
       },
@@ -311,23 +315,23 @@
         "data": [
           {
             "name": "768x1024",
-            "value": 6.06
-          },
-          {
-            "name": "1205x753",
-            "value": 4.63
-          },
-          {
-            "name": "1280x800",
-            "value": 4.01
+            "value": 8.02
           },
           {
             "name": "1334x800",
-            "value": 3.67
+            "value": 4.92
+          },
+          {
+            "name": "1280x800",
+            "value": 3.97
           },
           {
             "name": "820x1180",
-            "value": 3.54
+            "value": 3.75
+          },
+          {
+            "name": "1205x753",
+            "value": 3.66
           }
         ]
       }
@@ -337,24 +341,24 @@
         "url": "https://gs.statcounter.com/vendor-market-share/mobile/south-korea",
         "data": [
           {
-            "name": "Samsung",
-            "value": 52.55
+            "name": "Apple",
+            "value": 52.17
           },
           {
-            "name": "Apple",
-            "value": 44.54
+            "name": "Samsung",
+            "value": 45.25
           },
           {
             "name": "Unknown",
-            "value": 1.21
+            "value": 1.15
           },
           {
             "name": "Xiaomi",
-            "value": 0.58
+            "value": 0.48
           },
           {
             "name": "LG",
-            "value": 0.23
+            "value": 0.25
           }
         ]
       },
@@ -362,24 +366,24 @@
         "url": "https://gs.statcounter.com/vendor-market-share/mobile/south-korea",
         "data": [
           {
-            "name": "Samsung",
-            "value": 52.55
+            "name": "Apple",
+            "value": 52.17
           },
           {
-            "name": "Apple",
-            "value": 44.54
+            "name": "Samsung",
+            "value": 45.25
           },
           {
             "name": "Unknown",
-            "value": 1.21
+            "value": 1.15
           },
           {
             "name": "Xiaomi",
-            "value": 0.58
+            "value": 0.48
           },
           {
             "name": "LG",
-            "value": 0.23
+            "value": 0.25
           }
         ]
       }
@@ -390,23 +394,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 61.97
+            "value": 62.19
           },
           {
             "name": "Samsung",
-            "value": 29.37
+            "value": 28.99
           },
           {
             "name": "Unknown",
-            "value": 5.99
+            "value": 5.96
           },
           {
             "name": "Lenovo",
-            "value": 1.26
+            "value": 1.39
           },
           {
             "name": "Xiaomi",
-            "value": 0.89
+            "value": 1.07
           }
         ]
       },
@@ -415,23 +419,23 @@
         "data": [
           {
             "name": "Apple",
-            "value": 61.97
+            "value": 62.19
           },
           {
             "name": "Samsung",
-            "value": 29.37
+            "value": 28.99
           },
           {
             "name": "Unknown",
-            "value": 5.99
+            "value": 5.96
           },
           {
             "name": "Lenovo",
-            "value": 1.26
+            "value": 1.39
           },
           {
             "name": "Xiaomi",
-            "value": 0.89
+            "value": 1.07
           }
         ]
       }
@@ -442,23 +446,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 54.86
+            "value": 57.64
           },
           {
             "name": "Naver",
-            "value": 36.26
+            "value": 34.2
           },
           {
             "name": "bing",
-            "value": 4.69
+            "value": 4.2
           },
           {
             "name": "YANDEX",
-            "value": 1.88
+            "value": 1.93
           },
           {
             "name": "CocCoc",
-            "value": 1.24
+            "value": 1.09
           }
         ]
       },
@@ -466,24 +470,24 @@
         "url": "https://gs.statcounter.com/search-engine-market-share/mobile/south-korea",
         "data": [
           {
-            "name": "Naver",
-            "value": 47.6
+            "name": "Google",
+            "value": 51.21
           },
           {
-            "name": "Google",
-            "value": 47.5
+            "name": "Naver",
+            "value": 44.42
           },
           {
             "name": "YANDEX",
-            "value": 2.32
+            "value": 2.3
           },
           {
             "name": "CocCoc",
-            "value": 1.98
+            "value": 1.67
           },
           {
-            "name": "Baidu",
-            "value": 0.22
+            "name": "bing",
+            "value": 0.12
           }
         ]
       },
@@ -492,23 +496,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 65.05
+            "value": 67.15
           },
           {
             "name": "Naver",
-            "value": 20.55
+            "value": 19.12
           },
           {
             "name": "bing",
-            "value": 11.02
+            "value": 10.27
           },
           {
             "name": "Daum",
-            "value": 1.35
+            "value": 1.4
           },
           {
             "name": "YANDEX",
-            "value": 1.21
+            "value": 1.3
           }
         ]
       },
@@ -517,23 +521,23 @@
         "data": [
           {
             "name": "Google",
-            "value": 50.59
+            "value": 52.88
           },
           {
             "name": "Naver",
-            "value": 43.24
+            "value": 40.56
           },
           {
             "name": "YANDEX",
-            "value": 3.84
+            "value": 4.63
           },
           {
             "name": "CocCoc",
-            "value": 1.62
+            "value": 1.38
           },
           {
             "name": "bing",
-            "value": 0.27
+            "value": 0.22
           }
         ]
       }
@@ -544,23 +548,23 @@
         "data": [
           {
             "name": "YouTube",
-            "value": 76.16
+            "value": 69.11
           },
           {
             "name": "Facebook",
-            "value": 9.04
-          },
-          {
-            "name": "Twitter",
-            "value": 6.73
+            "value": 12.65
           },
           {
             "name": "Instagram",
-            "value": 4.35
+            "value": 7.61
+          },
+          {
+            "name": "Twitter",
+            "value": 7.15
           },
           {
             "name": "Pinterest",
-            "value": 1.8
+            "value": 1.91
           }
         ]
       },
@@ -569,23 +573,23 @@
         "data": [
           {
             "name": "YouTube",
-            "value": 79.43
+            "value": 72.21
           },
           {
             "name": "Facebook",
-            "value": 8.72
-          },
-          {
-            "name": "Twitter",
-            "value": 5.75
+            "value": 12.43
           },
           {
             "name": "Instagram",
-            "value": 4.9
+            "value": 8.44
+          },
+          {
+            "name": "Twitter",
+            "value": 6.0
           },
           {
             "name": "reddit",
-            "value": 0.78
+            "value": 0.57
           }
         ]
       },
@@ -594,23 +598,23 @@
         "data": [
           {
             "name": "YouTube",
-            "value": 60.92
+            "value": 52.72
           },
           {
             "name": "Twitter",
-            "value": 11.47
+            "value": 13.42
           },
           {
             "name": "Facebook",
-            "value": 10.14
+            "value": 13.34
           },
           {
             "name": "Pinterest",
-            "value": 8.57
+            "value": 10.62
           },
           {
             "name": "reddit",
-            "value": 5.29
+            "value": 4.71
           }
         ]
       },
@@ -619,23 +623,23 @@
         "data": [
           {
             "name": "Facebook",
-            "value": 29.69
+            "value": 34.53
           },
           {
             "name": "Pinterest",
             "value": 28.08
           },
           {
-            "name": "YouTube",
-            "value": 22.44
+            "name": "Twitter",
+            "value": 21.92
           },
           {
-            "name": "Twitter",
-            "value": 16.23
+            "name": "YouTube",
+            "value": 12.18
           },
           {
             "name": "reddit",
-            "value": 2.88
+            "value": 1.43
           }
         ]
       }

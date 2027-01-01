@@ -1,0 +1,644 @@
+{
+  "country_code": "id",
+  "country_name": "印尼",
+  "update_time": "2027-01-01 11:37:19",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/indonesia",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 59.43
+          },
+          {
+            "name": "Mobile",
+            "value": 40.11
+          },
+          {
+            "name": "Tablet",
+            "value": 0.46
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/indonesia",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 51.78
+          },
+          {
+            "name": "Android",
+            "value": 32.0
+          },
+          {
+            "name": "iOS",
+            "value": 8.8
+          },
+          {
+            "name": "OS X",
+            "value": 3.44
+          },
+          {
+            "name": "Linux",
+            "value": 2.76
+          },
+          {
+            "name": "macOS",
+            "value": 1.15
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/indonesia",
+        "data": [
+          {
+            "name": "Android",
+            "value": 78.57
+          },
+          {
+            "name": "iOS",
+            "value": 21.4
+          },
+          {
+            "name": "Linux",
+            "value": 0.03
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/indonesia",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 87.49
+          },
+          {
+            "name": "OS X",
+            "value": 5.81
+          },
+          {
+            "name": "Linux",
+            "value": 4.64
+          },
+          {
+            "name": "macOS",
+            "value": 1.94
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.12
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/indonesia",
+        "data": [
+          {
+            "name": "Android",
+            "value": 64.39
+          },
+          {
+            "name": "iOS",
+            "value": 35.6
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/indonesia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 79.14
+          },
+          {
+            "name": "Safari",
+            "value": 9.06
+          },
+          {
+            "name": "Edge",
+            "value": 5.67
+          },
+          {
+            "name": "Firefox",
+            "value": 2.89
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.22
+          },
+          {
+            "name": "Opera",
+            "value": 0.82
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/indonesia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 75.73
+          },
+          {
+            "name": "Safari",
+            "value": 17.88
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.86
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.72
+          },
+          {
+            "name": "Opera",
+            "value": 1.23
+          },
+          {
+            "name": "Firefox",
+            "value": 0.23
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/indonesia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 81.49
+          },
+          {
+            "name": "Edge",
+            "value": 9.44
+          },
+          {
+            "name": "Firefox",
+            "value": 4.7
+          },
+          {
+            "name": "Safari",
+            "value": 3.04
+          },
+          {
+            "name": "Opera",
+            "value": 0.53
+          },
+          {
+            "name": "Brave",
+            "value": 0.36
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/indonesia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 73.16
+          },
+          {
+            "name": "Safari",
+            "value": 16.78
+          },
+          {
+            "name": "Android",
+            "value": 5.33
+          },
+          {
+            "name": "Opera",
+            "value": 1.87
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.62
+          },
+          {
+            "name": "Edge",
+            "value": 0.61
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/indonesia",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 16.21
+          },
+          {
+            "name": "1280x720",
+            "value": 7.12
+          },
+          {
+            "name": "1366x768",
+            "value": 6.97
+          },
+          {
+            "name": "1536x864",
+            "value": 5.57
+          },
+          {
+            "name": "360x800",
+            "value": 5.44
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/indonesia",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 10.03
+          },
+          {
+            "name": "414x896",
+            "value": 4.8
+          },
+          {
+            "name": "384x832",
+            "value": 3.83
+          },
+          {
+            "name": "393x873",
+            "value": 3.54
+          },
+          {
+            "name": "390x844",
+            "value": 3.39
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/indonesia",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 33.91
+          },
+          {
+            "name": "1280x720",
+            "value": 15.13
+          },
+          {
+            "name": "1366x768",
+            "value": 14.71
+          },
+          {
+            "name": "1536x864",
+            "value": 11.76
+          },
+          {
+            "name": "1280x800",
+            "value": 4.43
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/indonesia",
+        "data": [
+          {
+            "name": "1098x686",
+            "value": 5.89
+          },
+          {
+            "name": "1138x712",
+            "value": 5.89
+          },
+          {
+            "name": "820x1180",
+            "value": 5.88
+          },
+          {
+            "name": "712x1138",
+            "value": 5.21
+          },
+          {
+            "name": "686x1098",
+            "value": 5.08
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/indonesia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 21.4
+          },
+          {
+            "name": "Unknown",
+            "value": 19.02
+          },
+          {
+            "name": "Samsung",
+            "value": 13.66
+          },
+          {
+            "name": "Oppo",
+            "value": 12.07
+          },
+          {
+            "name": "Xiaomi",
+            "value": 11.52
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/indonesia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 21.4
+          },
+          {
+            "name": "Unknown",
+            "value": 19.02
+          },
+          {
+            "name": "Samsung",
+            "value": 13.66
+          },
+          {
+            "name": "Oppo",
+            "value": 12.07
+          },
+          {
+            "name": "Xiaomi",
+            "value": 11.52
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/indonesia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 35.59
+          },
+          {
+            "name": "Samsung",
+            "value": 26.12
+          },
+          {
+            "name": "Xiaomi",
+            "value": 22.83
+          },
+          {
+            "name": "Huawei",
+            "value": 5.42
+          },
+          {
+            "name": "Infinix",
+            "value": 3.83
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/indonesia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 35.59
+          },
+          {
+            "name": "Samsung",
+            "value": 26.12
+          },
+          {
+            "name": "Xiaomi",
+            "value": 22.83
+          },
+          {
+            "name": "Huawei",
+            "value": 5.42
+          },
+          {
+            "name": "Infinix",
+            "value": 3.83
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/indonesia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 89.87
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 4.31
+          },
+          {
+            "name": "bing",
+            "value": 3.38
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.62
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.77
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/indonesia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 90.25
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 6.87
+          },
+          {
+            "name": "bing",
+            "value": 1.28
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.21
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.32
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/indonesia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 89.15
+          },
+          {
+            "name": "bing",
+            "value": 6.69
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.68
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.36
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.1
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/indonesia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.39
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.97
+          },
+          {
+            "name": "bing",
+            "value": 1.0
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.4
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.19
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/indonesia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 81.63
+          },
+          {
+            "name": "Instagram",
+            "value": 9.41
+          },
+          {
+            "name": "YouTube",
+            "value": 5.11
+          },
+          {
+            "name": "Twitter",
+            "value": 2.61
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.69
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/indonesia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 83.92
+          },
+          {
+            "name": "Instagram",
+            "value": 9.52
+          },
+          {
+            "name": "YouTube",
+            "value": 3.96
+          },
+          {
+            "name": "Twitter",
+            "value": 2.2
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.21
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/indonesia",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 36.91
+          },
+          {
+            "name": "Facebook",
+            "value": 19.85
+          },
+          {
+            "name": "Pinterest",
+            "value": 13.62
+          },
+          {
+            "name": "Twitter",
+            "value": 13.06
+          },
+          {
+            "name": "LinkedIn",
+            "value": 6.86
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/indonesia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 53.28
+          },
+          {
+            "name": "Twitter",
+            "value": 13.22
+          },
+          {
+            "name": "YouTube",
+            "value": 12.3
+          },
+          {
+            "name": "Instagram",
+            "value": 11.35
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.82
+          }
+        ]
+      }
+    }
+  }
+}

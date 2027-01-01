@@ -1,0 +1,648 @@
+{
+  "country_code": "hk",
+  "country_name": "香港",
+  "update_time": "2027-01-01 11:37:07",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/hong-kong",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 56.07
+          },
+          {
+            "name": "Desktop",
+            "value": 41.94
+          },
+          {
+            "name": "Tablet",
+            "value": 1.99
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/hong-kong",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 33.59
+          },
+          {
+            "name": "Windows",
+            "value": 28.82
+          },
+          {
+            "name": "Android",
+            "value": 25.94
+          },
+          {
+            "name": "OS X",
+            "value": 7.68
+          },
+          {
+            "name": "Linux",
+            "value": 2.02
+          },
+          {
+            "name": "macOS",
+            "value": 1.94
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/hong-kong",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 55.78
+          },
+          {
+            "name": "Android",
+            "value": 44.21
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/hong-kong",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 71.2
+          },
+          {
+            "name": "OS X",
+            "value": 18.99
+          },
+          {
+            "name": "Linux",
+            "value": 4.98
+          },
+          {
+            "name": "macOS",
+            "value": 4.79
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.05
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/hong-kong",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 74.31
+          },
+          {
+            "name": "Android",
+            "value": 25.57
+          },
+          {
+            "name": "Windows",
+            "value": 0.09
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/hong-kong",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 64.26
+          },
+          {
+            "name": "Safari",
+            "value": 18.02
+          },
+          {
+            "name": "Edge",
+            "value": 6.37
+          },
+          {
+            "name": "Mozilla",
+            "value": 4.71
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.21
+          },
+          {
+            "name": "Firefox",
+            "value": 1.7
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/hong-kong",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 62.17
+          },
+          {
+            "name": "Safari",
+            "value": 27.57
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 5.24
+          },
+          {
+            "name": "Edge",
+            "value": 2.77
+          },
+          {
+            "name": "Firefox",
+            "value": 1.03
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.42
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/hong-kong",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 66.55
+          },
+          {
+            "name": "Edge",
+            "value": 11.38
+          },
+          {
+            "name": "Mozilla",
+            "value": 11.24
+          },
+          {
+            "name": "Safari",
+            "value": 5.26
+          },
+          {
+            "name": "Firefox",
+            "value": 2.67
+          },
+          {
+            "name": "360 Safe",
+            "value": 1.2
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/hong-kong",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 75.0
+          },
+          {
+            "name": "Safari",
+            "value": 17.78
+          },
+          {
+            "name": "Edge",
+            "value": 2.25
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.17
+          },
+          {
+            "name": "Android",
+            "value": 1.8
+          },
+          {
+            "name": "Opera",
+            "value": 0.72
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/hong-kong",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 14.92
+          },
+          {
+            "name": "1920x1080",
+            "value": 12.93
+          },
+          {
+            "name": "375x812",
+            "value": 10.83
+          },
+          {
+            "name": "2560x1440",
+            "value": 3.86
+          },
+          {
+            "name": "360x800",
+            "value": 3.81
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/hong-kong",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 26.0
+          },
+          {
+            "name": "375x812",
+            "value": 16.1
+          },
+          {
+            "name": "360x800",
+            "value": 6.22
+          },
+          {
+            "name": "390x844",
+            "value": 5.52
+          },
+          {
+            "name": "384x832",
+            "value": 3.32
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/hong-kong",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 31.55
+          },
+          {
+            "name": "2560x1440",
+            "value": 9.47
+          },
+          {
+            "name": "1324x940",
+            "value": 5.42
+          },
+          {
+            "name": "1240x674",
+            "value": 4.82
+          },
+          {
+            "name": "1536x864",
+            "value": 4.29
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/hong-kong",
+        "data": [
+          {
+            "name": "810x1080",
+            "value": 5.05
+          },
+          {
+            "name": "1180x682",
+            "value": 4.91
+          },
+          {
+            "name": "820x1180",
+            "value": 4.39
+          },
+          {
+            "name": "1180x688",
+            "value": 3.64
+          },
+          {
+            "name": "768x1024",
+            "value": 3.63
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/hong-kong",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 55.77
+          },
+          {
+            "name": "Samsung",
+            "value": 13.45
+          },
+          {
+            "name": "Xiaomi",
+            "value": 11.08
+          },
+          {
+            "name": "Vivo",
+            "value": 4.41
+          },
+          {
+            "name": "Honor",
+            "value": 3.46
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/hong-kong",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 55.77
+          },
+          {
+            "name": "Samsung",
+            "value": 13.45
+          },
+          {
+            "name": "Xiaomi",
+            "value": 11.08
+          },
+          {
+            "name": "Vivo",
+            "value": 4.41
+          },
+          {
+            "name": "Honor",
+            "value": 3.46
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/hong-kong",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 74.31
+          },
+          {
+            "name": "Samsung",
+            "value": 12.25
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.47
+          },
+          {
+            "name": "Huawei",
+            "value": 2.22
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.32
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/hong-kong",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 74.31
+          },
+          {
+            "name": "Samsung",
+            "value": 12.25
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.47
+          },
+          {
+            "name": "Huawei",
+            "value": 2.22
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.32
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/hong-kong",
+        "data": [
+          {
+            "name": "Google",
+            "value": 90.01
+          },
+          {
+            "name": "bing",
+            "value": 4.43
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.31
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.41
+          },
+          {
+            "name": "Baidu",
+            "value": 0.43
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/hong-kong",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.74
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.8
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.76
+          },
+          {
+            "name": "bing",
+            "value": 1.02
+          },
+          {
+            "name": "Baidu",
+            "value": 0.28
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/hong-kong",
+        "data": [
+          {
+            "name": "Google",
+            "value": 82.72
+          },
+          {
+            "name": "bing",
+            "value": 11.05
+          },
+          {
+            "name": "Yahoo!",
+            "value": 4.34
+          },
+          {
+            "name": "Baidu",
+            "value": 0.74
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.73
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/hong-kong",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.12
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.9
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.66
+          },
+          {
+            "name": "bing",
+            "value": 0.92
+          },
+          {
+            "name": "Baidu",
+            "value": 0.17
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/hong-kong",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 74.12
+          },
+          {
+            "name": "Facebook",
+            "value": 11.96
+          },
+          {
+            "name": "YouTube",
+            "value": 7.6
+          },
+          {
+            "name": "Instagram",
+            "value": 2.31
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.77
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/hong-kong",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 76.36
+          },
+          {
+            "name": "Facebook",
+            "value": 12.6
+          },
+          {
+            "name": "YouTube",
+            "value": 7.32
+          },
+          {
+            "name": "Instagram",
+            "value": 2.38
+          },
+          {
+            "name": "reddit",
+            "value": 0.81
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/hong-kong",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 63.23
+          },
+          {
+            "name": "Pinterest",
+            "value": 9.11
+          },
+          {
+            "name": "YouTube",
+            "value": 8.62
+          },
+          {
+            "name": "Facebook",
+            "value": 8.2
+          },
+          {
+            "name": "LinkedIn",
+            "value": 4.53
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/hong-kong",
+        "data": [
+          {
+            "name": "Twitter",
+            "value": 65.59
+          },
+          {
+            "name": "Facebook",
+            "value": 14.41
+          },
+          {
+            "name": "YouTube",
+            "value": 11.45
+          },
+          {
+            "name": "Instagram",
+            "value": 4.34
+          },
+          {
+            "name": "Pinterest",
+            "value": 3.1
+          }
+        ]
+      }
+    }
+  }
+}

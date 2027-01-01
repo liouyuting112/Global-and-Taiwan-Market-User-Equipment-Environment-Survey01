@@ -1,0 +1,648 @@
+{
+  "country_code": "in",
+  "country_name": "印度",
+  "update_time": "2027-01-01 11:25:57",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/india",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 83.21
+          },
+          {
+            "name": "Desktop",
+            "value": 16.14
+          },
+          {
+            "name": "Tablet",
+            "value": 0.65
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/india",
+        "data": [
+          {
+            "name": "Android",
+            "value": 80.31
+          },
+          {
+            "name": "Windows",
+            "value": 11.92
+          },
+          {
+            "name": "iOS",
+            "value": 4.67
+          },
+          {
+            "name": "Linux",
+            "value": 2.13
+          },
+          {
+            "name": "OS X",
+            "value": 0.53
+          },
+          {
+            "name": "macOS",
+            "value": 0.36
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/india",
+        "data": [
+          {
+            "name": "Android",
+            "value": 94.55
+          },
+          {
+            "name": "iOS",
+            "value": 5.4
+          },
+          {
+            "name": "KaiOS",
+            "value": 0.03
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/india",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 79.56
+          },
+          {
+            "name": "Linux",
+            "value": 14.08
+          },
+          {
+            "name": "OS X",
+            "value": 3.55
+          },
+          {
+            "name": "macOS",
+            "value": 2.4
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.41
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/india",
+        "data": [
+          {
+            "name": "Android",
+            "value": 82.06
+          },
+          {
+            "name": "iOS",
+            "value": 17.91
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/india",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 89.59
+          },
+          {
+            "name": "Opera",
+            "value": 3.42
+          },
+          {
+            "name": "Safari",
+            "value": 2.76
+          },
+          {
+            "name": "Edge",
+            "value": 1.56
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.85
+          },
+          {
+            "name": "Firefox",
+            "value": 0.69
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/india",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 91.03
+          },
+          {
+            "name": "Opera",
+            "value": 3.88
+          },
+          {
+            "name": "Safari",
+            "value": 3.03
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.02
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.63
+          },
+          {
+            "name": "Firefox",
+            "value": 0.25
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/india",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 82.38
+          },
+          {
+            "name": "Edge",
+            "value": 9.5
+          },
+          {
+            "name": "Firefox",
+            "value": 3.01
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.68
+          },
+          {
+            "name": "Safari",
+            "value": 1.28
+          },
+          {
+            "name": "Opera",
+            "value": 1.01
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/india",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 84.25
+          },
+          {
+            "name": "Safari",
+            "value": 5.94
+          },
+          {
+            "name": "Android",
+            "value": 4.62
+          },
+          {
+            "name": "Opera",
+            "value": 3.67
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.82
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.51
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/india",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 13.52
+          },
+          {
+            "name": "393x873",
+            "value": 5.64
+          },
+          {
+            "name": "384x832",
+            "value": 3.73
+          },
+          {
+            "name": "385x854",
+            "value": 3.41
+          },
+          {
+            "name": "393x876",
+            "value": 3.15
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/india",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 15.46
+          },
+          {
+            "name": "393x873",
+            "value": 6.49
+          },
+          {
+            "name": "384x832",
+            "value": 4.32
+          },
+          {
+            "name": "385x854",
+            "value": 3.91
+          },
+          {
+            "name": "393x876",
+            "value": 3.71
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/india",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 17.64
+          },
+          {
+            "name": "1366x768",
+            "value": 16.19
+          },
+          {
+            "name": "1536x864",
+            "value": 14.85
+          },
+          {
+            "name": "1280x720",
+            "value": 7.08
+          },
+          {
+            "name": "1600x900",
+            "value": 3.11
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/india",
+        "data": [
+          {
+            "name": "601x1007",
+            "value": 21.66
+          },
+          {
+            "name": "534x854",
+            "value": 8.14
+          },
+          {
+            "name": "800x1280",
+            "value": 6.0
+          },
+          {
+            "name": "1280x800",
+            "value": 4.44
+          },
+          {
+            "name": "686x1143",
+            "value": 4.18
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/india",
+        "data": [
+          {
+            "name": "Vivo",
+            "value": 21.82
+          },
+          {
+            "name": "Oppo",
+            "value": 16.21
+          },
+          {
+            "name": "Xiaomi",
+            "value": 14.36
+          },
+          {
+            "name": "Samsung",
+            "value": 12.01
+          },
+          {
+            "name": "Realme",
+            "value": 8.62
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/india",
+        "data": [
+          {
+            "name": "Vivo",
+            "value": 21.82
+          },
+          {
+            "name": "Oppo",
+            "value": 16.21
+          },
+          {
+            "name": "Xiaomi",
+            "value": 14.36
+          },
+          {
+            "name": "Samsung",
+            "value": 12.01
+          },
+          {
+            "name": "Realme",
+            "value": 8.62
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/india",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 44.84
+          },
+          {
+            "name": "Apple",
+            "value": 17.91
+          },
+          {
+            "name": "Acer",
+            "value": 8.91
+          },
+          {
+            "name": "Xiaomi",
+            "value": 8.7
+          },
+          {
+            "name": "Realme",
+            "value": 7.81
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/india",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 44.84
+          },
+          {
+            "name": "Apple",
+            "value": 17.91
+          },
+          {
+            "name": "Acer",
+            "value": 8.91
+          },
+          {
+            "name": "Xiaomi",
+            "value": 8.7
+          },
+          {
+            "name": "Realme",
+            "value": 7.81
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/india",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.45
+          },
+          {
+            "name": "bing",
+            "value": 0.83
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.31
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.27
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.08
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/india",
+        "data": [
+          {
+            "name": "Google",
+            "value": 99.36
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.33
+          },
+          {
+            "name": "bing",
+            "value": 0.14
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.08
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.04
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/india",
+        "data": [
+          {
+            "name": "Google",
+            "value": 91.67
+          },
+          {
+            "name": "bing",
+            "value": 6.0
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.07
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.17
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.06
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/india",
+        "data": [
+          {
+            "name": "Google",
+            "value": 99.11
+          },
+          {
+            "name": "bing",
+            "value": 0.51
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.24
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.1
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/india",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 39.45
+          },
+          {
+            "name": "Facebook",
+            "value": 33.55
+          },
+          {
+            "name": "Instagram",
+            "value": 18.12
+          },
+          {
+            "name": "Twitter",
+            "value": 6.54
+          },
+          {
+            "name": "LinkedIn",
+            "value": 1.02
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/india",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 39.8
+          },
+          {
+            "name": "Facebook",
+            "value": 34.16
+          },
+          {
+            "name": "Instagram",
+            "value": 19.01
+          },
+          {
+            "name": "Twitter",
+            "value": 6.29
+          },
+          {
+            "name": "reddit",
+            "value": 0.33
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/india",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 34.23
+          },
+          {
+            "name": "Facebook",
+            "value": 23.29
+          },
+          {
+            "name": "LinkedIn",
+            "value": 15.66
+          },
+          {
+            "name": "Twitter",
+            "value": 10.29
+          },
+          {
+            "name": "Pinterest",
+            "value": 8.86
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/india",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 28.28
+          },
+          {
+            "name": "YouTube",
+            "value": 23.13
+          },
+          {
+            "name": "Instagram",
+            "value": 22.57
+          },
+          {
+            "name": "Twitter",
+            "value": 16.5
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.58
+          }
+        ]
+      }
+    }
+  }
+}

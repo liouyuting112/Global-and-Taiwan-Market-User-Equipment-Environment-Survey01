@@ -1,0 +1,652 @@
+{
+  "country_code": "asia",
+  "country_name": "亞洲",
+  "update_time": "2027-01-01 11:25:48",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/asia",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 72.08
+          },
+          {
+            "name": "Desktop",
+            "value": 26.81
+          },
+          {
+            "name": "Tablet",
+            "value": 1.11
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/asia",
+        "data": [
+          {
+            "name": "Android",
+            "value": 60.69
+          },
+          {
+            "name": "Windows",
+            "value": 21.5
+          },
+          {
+            "name": "iOS",
+            "value": 13.6
+          },
+          {
+            "name": "Linux",
+            "value": 2.07
+          },
+          {
+            "name": "OS X",
+            "value": 1.27
+          },
+          {
+            "name": "macOS",
+            "value": 0.73
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/asia",
+        "data": [
+          {
+            "name": "Android",
+            "value": 82.06
+          },
+          {
+            "name": "iOS",
+            "value": 17.9
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          },
+          {
+            "name": "KaiOS",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/asia",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 83.71
+          },
+          {
+            "name": "Linux",
+            "value": 8.01
+          },
+          {
+            "name": "OS X",
+            "value": 4.95
+          },
+          {
+            "name": "macOS",
+            "value": 2.86
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.47
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/asia",
+        "data": [
+          {
+            "name": "Android",
+            "value": 55.93
+          },
+          {
+            "name": "iOS",
+            "value": 43.93
+          },
+          {
+            "name": "Linux",
+            "value": 0.1
+          },
+          {
+            "name": "Windows",
+            "value": 0.04
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/asia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 78.89
+          },
+          {
+            "name": "Safari",
+            "value": 10.09
+          },
+          {
+            "name": "Edge",
+            "value": 3.79
+          },
+          {
+            "name": "Opera",
+            "value": 1.8
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.54
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.08
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/asia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 80.4
+          },
+          {
+            "name": "Safari",
+            "value": 12.52
+          },
+          {
+            "name": "Opera",
+            "value": 2.08
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.98
+          },
+          {
+            "name": "UC Browser",
+            "value": 1.49
+          },
+          {
+            "name": "Edge",
+            "value": 0.42
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/asia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 75.51
+          },
+          {
+            "name": "Edge",
+            "value": 12.98
+          },
+          {
+            "name": "Firefox",
+            "value": 3.17
+          },
+          {
+            "name": "Safari",
+            "value": 3.03
+          },
+          {
+            "name": "360 Safe",
+            "value": 1.07
+          },
+          {
+            "name": "Opera",
+            "value": 1.06
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/asia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 62.91
+          },
+          {
+            "name": "Safari",
+            "value": 23.17
+          },
+          {
+            "name": "Android",
+            "value": 8.91
+          },
+          {
+            "name": "Opera",
+            "value": 1.51
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.4
+          },
+          {
+            "name": "Edge",
+            "value": 0.92
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/asia",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 9.38
+          },
+          {
+            "name": "1920x1080",
+            "value": 8.5
+          },
+          {
+            "name": "414x896",
+            "value": 6.26
+          },
+          {
+            "name": "393x873",
+            "value": 3.39
+          },
+          {
+            "name": "384x832",
+            "value": 3.28
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/asia",
+        "data": [
+          {
+            "name": "360x800",
+            "value": 12.26
+          },
+          {
+            "name": "414x896",
+            "value": 8.41
+          },
+          {
+            "name": "393x873",
+            "value": 4.47
+          },
+          {
+            "name": "384x832",
+            "value": 4.35
+          },
+          {
+            "name": "385x854",
+            "value": 3.14
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/asia",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 33.84
+          },
+          {
+            "name": "1536x864",
+            "value": 10.41
+          },
+          {
+            "name": "1366x768",
+            "value": 10.14
+          },
+          {
+            "name": "1280x720",
+            "value": 6.48
+          },
+          {
+            "name": "2560x1440",
+            "value": 3.77
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/asia",
+        "data": [
+          {
+            "name": "601x1007",
+            "value": 7.94
+          },
+          {
+            "name": "768x1024",
+            "value": 5.14
+          },
+          {
+            "name": "820x1180",
+            "value": 4.75
+          },
+          {
+            "name": "800x1280",
+            "value": 4.29
+          },
+          {
+            "name": "1280x800",
+            "value": 4.04
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/asia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 17.9
+          },
+          {
+            "name": "Samsung",
+            "value": 14.34
+          },
+          {
+            "name": "Vivo",
+            "value": 12.76
+          },
+          {
+            "name": "Xiaomi",
+            "value": 11.95
+          },
+          {
+            "name": "Oppo",
+            "value": 11.69
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/asia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 17.9
+          },
+          {
+            "name": "Samsung",
+            "value": 14.34
+          },
+          {
+            "name": "Vivo",
+            "value": 12.76
+          },
+          {
+            "name": "Xiaomi",
+            "value": 11.95
+          },
+          {
+            "name": "Oppo",
+            "value": 11.69
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/asia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 43.92
+          },
+          {
+            "name": "Samsung",
+            "value": 26.95
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.2
+          },
+          {
+            "name": "Unknown",
+            "value": 6.25
+          },
+          {
+            "name": "Honor",
+            "value": 3.62
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/asia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 43.92
+          },
+          {
+            "name": "Samsung",
+            "value": 26.95
+          },
+          {
+            "name": "Xiaomi",
+            "value": 7.2
+          },
+          {
+            "name": "Unknown",
+            "value": 6.25
+          },
+          {
+            "name": "Honor",
+            "value": 3.62
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/asia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 94.63
+          },
+          {
+            "name": "bing",
+            "value": 1.94
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.73
+          },
+          {
+            "name": "Baidu",
+            "value": 0.68
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.48
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/asia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.87
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.69
+          },
+          {
+            "name": "Baidu",
+            "value": 0.62
+          },
+          {
+            "name": "Naver",
+            "value": 0.42
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.42
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/asia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 85.01
+          },
+          {
+            "name": "bing",
+            "value": 9.19
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.92
+          },
+          {
+            "name": "Baidu",
+            "value": 0.9
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.86
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/asia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.13
+          },
+          {
+            "name": "Baidu",
+            "value": 1.03
+          },
+          {
+            "name": "bing",
+            "value": 1.0
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.93
+          },
+          {
+            "name": "Naver",
+            "value": 0.61
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/asia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 63.78
+          },
+          {
+            "name": "YouTube",
+            "value": 21.98
+          },
+          {
+            "name": "Instagram",
+            "value": 6.67
+          },
+          {
+            "name": "Twitter",
+            "value": 6.17
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.62
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/asia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 65.49
+          },
+          {
+            "name": "YouTube",
+            "value": 21.4
+          },
+          {
+            "name": "Instagram",
+            "value": 6.98
+          },
+          {
+            "name": "Twitter",
+            "value": 5.64
+          },
+          {
+            "name": "reddit",
+            "value": 0.2
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/asia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 33.4
+          },
+          {
+            "name": "YouTube",
+            "value": 31.54
+          },
+          {
+            "name": "Twitter",
+            "value": 15.52
+          },
+          {
+            "name": "Pinterest",
+            "value": 8.01
+          },
+          {
+            "name": "LinkedIn",
+            "value": 5.7
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/asia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 58.82
+          },
+          {
+            "name": "YouTube",
+            "value": 26.74
+          },
+          {
+            "name": "Twitter",
+            "value": 7.67
+          },
+          {
+            "name": "Instagram",
+            "value": 3.44
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.8
+          }
+        ]
+      }
+    }
+  }
+}
