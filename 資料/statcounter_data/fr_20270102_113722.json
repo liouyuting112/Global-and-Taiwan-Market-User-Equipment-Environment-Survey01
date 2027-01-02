@@ -1,0 +1,652 @@
+{
+  "country_code": "fr",
+  "country_name": "法國",
+  "update_time": "2027-01-02 11:33:40",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/france",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 53.8
+          },
+          {
+            "name": "Desktop",
+            "value": 43.53
+          },
+          {
+            "name": "Tablet",
+            "value": 2.67
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/france",
+        "data": [
+          {
+            "name": "Android",
+            "value": 36.67
+          },
+          {
+            "name": "Windows",
+            "value": 33.76
+          },
+          {
+            "name": "iOS",
+            "value": 20.28
+          },
+          {
+            "name": "OS X",
+            "value": 4.4
+          },
+          {
+            "name": "Linux",
+            "value": 2.66
+          },
+          {
+            "name": "macOS",
+            "value": 1.86
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/france",
+        "data": [
+          {
+            "name": "Android",
+            "value": 64.45
+          },
+          {
+            "name": "iOS",
+            "value": 35.53
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/france",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 78.52
+          },
+          {
+            "name": "OS X",
+            "value": 10.24
+          },
+          {
+            "name": "Linux",
+            "value": 6.18
+          },
+          {
+            "name": "macOS",
+            "value": 4.32
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.75
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/france",
+        "data": [
+          {
+            "name": "Android",
+            "value": 63.02
+          },
+          {
+            "name": "iOS",
+            "value": 36.92
+          },
+          {
+            "name": "Linux",
+            "value": 0.04
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/france",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 61.21
+          },
+          {
+            "name": "Safari",
+            "value": 19.26
+          },
+          {
+            "name": "Edge",
+            "value": 6.58
+          },
+          {
+            "name": "Firefox",
+            "value": 6.42
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.79
+          },
+          {
+            "name": "Opera",
+            "value": 1.39
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/france",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 62.87
+          },
+          {
+            "name": "Safari",
+            "value": 28.31
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.6
+          },
+          {
+            "name": "Firefox",
+            "value": 1.74
+          },
+          {
+            "name": "Opera",
+            "value": 0.82
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.63
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/france",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 59.64
+          },
+          {
+            "name": "Edge",
+            "value": 14.78
+          },
+          {
+            "name": "Firefox",
+            "value": 12.61
+          },
+          {
+            "name": "Safari",
+            "value": 7.66
+          },
+          {
+            "name": "Opera",
+            "value": 2.13
+          },
+          {
+            "name": "Brave",
+            "value": 1.39
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/france",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 54.18
+          },
+          {
+            "name": "Safari",
+            "value": 26.44
+          },
+          {
+            "name": "Android",
+            "value": 15.82
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.66
+          },
+          {
+            "name": "Opera",
+            "value": 0.8
+          },
+          {
+            "name": "Edge",
+            "value": 0.3
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/france",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 15.96
+          },
+          {
+            "name": "414x896",
+            "value": 8.7
+          },
+          {
+            "name": "384x832",
+            "value": 5.68
+          },
+          {
+            "name": "390x844",
+            "value": 5.2
+          },
+          {
+            "name": "360x800",
+            "value": 4.7
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/france",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 16.1
+          },
+          {
+            "name": "384x832",
+            "value": 10.43
+          },
+          {
+            "name": "390x844",
+            "value": 9.63
+          },
+          {
+            "name": "360x800",
+            "value": 8.37
+          },
+          {
+            "name": "360x780",
+            "value": 5.67
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/france",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 36.4
+          },
+          {
+            "name": "1536x864",
+            "value": 9.3
+          },
+          {
+            "name": "1600x900",
+            "value": 5.28
+          },
+          {
+            "name": "1366x768",
+            "value": 5.08
+          },
+          {
+            "name": "1280x720",
+            "value": 4.16
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/france",
+        "data": [
+          {
+            "name": "1280x800",
+            "value": 13.39
+          },
+          {
+            "name": "800x1280",
+            "value": 13.36
+          },
+          {
+            "name": "768x1024",
+            "value": 8.05
+          },
+          {
+            "name": "810x1080",
+            "value": 3.7
+          },
+          {
+            "name": "1334x800",
+            "value": 2.99
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/france",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 35.53
+          },
+          {
+            "name": "Samsung",
+            "value": 32.39
+          },
+          {
+            "name": "Xiaomi",
+            "value": 13.45
+          },
+          {
+            "name": "Unknown",
+            "value": 5.46
+          },
+          {
+            "name": "Honor",
+            "value": 2.47
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/france",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 35.53
+          },
+          {
+            "name": "Samsung",
+            "value": 32.39
+          },
+          {
+            "name": "Xiaomi",
+            "value": 13.45
+          },
+          {
+            "name": "Unknown",
+            "value": 5.46
+          },
+          {
+            "name": "Honor",
+            "value": 2.47
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/france",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 44.63
+          },
+          {
+            "name": "Apple",
+            "value": 36.91
+          },
+          {
+            "name": "Xiaomi",
+            "value": 6.37
+          },
+          {
+            "name": "Unknown",
+            "value": 4.27
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.4
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/france",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 44.63
+          },
+          {
+            "name": "Apple",
+            "value": 36.91
+          },
+          {
+            "name": "Xiaomi",
+            "value": 6.37
+          },
+          {
+            "name": "Unknown",
+            "value": 4.27
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.4
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/france",
+        "data": [
+          {
+            "name": "Google",
+            "value": 89.46
+          },
+          {
+            "name": "bing",
+            "value": 4.35
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.06
+          },
+          {
+            "name": "Ecosia",
+            "value": 1.2
+          },
+          {
+            "name": "Qwant",
+            "value": 0.74
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/france",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.75
+          },
+          {
+            "name": "Ecosia",
+            "value": 1.18
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.55
+          },
+          {
+            "name": "Qwant",
+            "value": 0.47
+          },
+          {
+            "name": "bing",
+            "value": 0.4
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/france",
+        "data": [
+          {
+            "name": "Google",
+            "value": 71.52
+          },
+          {
+            "name": "bing",
+            "value": 13.96
+          },
+          {
+            "name": "Yahoo!",
+            "value": 9.95
+          },
+          {
+            "name": "Qwant",
+            "value": 1.43
+          },
+          {
+            "name": "Ecosia",
+            "value": 1.32
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/france",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.79
+          },
+          {
+            "name": "bing",
+            "value": 1.05
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.62
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.41
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.39
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/france",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 87.27
+          },
+          {
+            "name": "Twitter",
+            "value": 5.35
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.82
+          },
+          {
+            "name": "Instagram",
+            "value": 2.29
+          },
+          {
+            "name": "YouTube",
+            "value": 1.39
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/france",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 89.59
+          },
+          {
+            "name": "Twitter",
+            "value": 4.81
+          },
+          {
+            "name": "Instagram",
+            "value": 2.6
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.45
+          },
+          {
+            "name": "YouTube",
+            "value": 1.1
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/france",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 69.22
+          },
+          {
+            "name": "Twitter",
+            "value": 10.98
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.62
+          },
+          {
+            "name": "YouTube",
+            "value": 4.05
+          },
+          {
+            "name": "reddit",
+            "value": 2.25
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/france",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 85.23
+          },
+          {
+            "name": "Pinterest",
+            "value": 9.73
+          },
+          {
+            "name": "Twitter",
+            "value": 2.94
+          },
+          {
+            "name": "YouTube",
+            "value": 0.96
+          },
+          {
+            "name": "Instagram",
+            "value": 0.58
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,640 @@
+{
+  "country_code": "dk",
+  "country_name": "丹麥",
+  "update_time": "2027-01-02 11:18:51",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/denmark",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 56.26
+          },
+          {
+            "name": "Mobile",
+            "value": 41.2
+          },
+          {
+            "name": "Tablet",
+            "value": 2.54
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/denmark",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 39.11
+          },
+          {
+            "name": "iOS",
+            "value": 27.91
+          },
+          {
+            "name": "Android",
+            "value": 15.98
+          },
+          {
+            "name": "OS X",
+            "value": 7.65
+          },
+          {
+            "name": "macOS",
+            "value": 5.72
+          },
+          {
+            "name": "Linux",
+            "value": 2.6
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/denmark",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 63.46
+          },
+          {
+            "name": "Android",
+            "value": 36.52
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/denmark",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 69.73
+          },
+          {
+            "name": "OS X",
+            "value": 13.64
+          },
+          {
+            "name": "macOS",
+            "value": 10.2
+          },
+          {
+            "name": "Linux",
+            "value": 4.63
+          },
+          {
+            "name": "Chrome OS",
+            "value": 1.79
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/denmark",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 65.64
+          },
+          {
+            "name": "Android",
+            "value": 34.36
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/denmark",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 52.29
+          },
+          {
+            "name": "Safari",
+            "value": 29.63
+          },
+          {
+            "name": "Edge",
+            "value": 9.49
+          },
+          {
+            "name": "Firefox",
+            "value": 3.67
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.98
+          },
+          {
+            "name": "Opera",
+            "value": 1.47
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/denmark",
+        "data": [
+          {
+            "name": "Safari",
+            "value": 52.9
+          },
+          {
+            "name": "Chrome",
+            "value": 40.24
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.28
+          },
+          {
+            "name": "Firefox",
+            "value": 1.1
+          },
+          {
+            "name": "Edge",
+            "value": 0.49
+          },
+          {
+            "name": "Opera",
+            "value": 0.36
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/denmark",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 61.16
+          },
+          {
+            "name": "Edge",
+            "value": 16.46
+          },
+          {
+            "name": "Safari",
+            "value": 12.05
+          },
+          {
+            "name": "Firefox",
+            "value": 5.72
+          },
+          {
+            "name": "Opera",
+            "value": 2.3
+          },
+          {
+            "name": "Brave",
+            "value": 1.53
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/denmark",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 51.69
+          },
+          {
+            "name": "Safari",
+            "value": 41.84
+          },
+          {
+            "name": "Android",
+            "value": 3.13
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.14
+          },
+          {
+            "name": "Opera",
+            "value": 1.11
+          },
+          {
+            "name": "Edge",
+            "value": 0.87
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/denmark",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 18.82
+          },
+          {
+            "name": "414x896",
+            "value": 13.63
+          },
+          {
+            "name": "390x844",
+            "value": 7.38
+          },
+          {
+            "name": "1536x864",
+            "value": 4.92
+          },
+          {
+            "name": "2560x1440",
+            "value": 4.29
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/denmark",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 32.79
+          },
+          {
+            "name": "390x844",
+            "value": 17.81
+          },
+          {
+            "name": "384x832",
+            "value": 6.33
+          },
+          {
+            "name": "360x800",
+            "value": 5.6
+          },
+          {
+            "name": "360x780",
+            "value": 5.0
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/denmark",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 33.25
+          },
+          {
+            "name": "1536x864",
+            "value": 8.79
+          },
+          {
+            "name": "2560x1440",
+            "value": 7.65
+          },
+          {
+            "name": "1440x900",
+            "value": 4.76
+          },
+          {
+            "name": "1280x720",
+            "value": 4.3
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/denmark",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 7.33
+          },
+          {
+            "name": "1280x800",
+            "value": 6.91
+          },
+          {
+            "name": "810x1080",
+            "value": 6.14
+          },
+          {
+            "name": "820x1180",
+            "value": 5.94
+          },
+          {
+            "name": "1920x1080",
+            "value": 5.92
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/denmark",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 63.46
+          },
+          {
+            "name": "Samsung",
+            "value": 20.88
+          },
+          {
+            "name": "OnePlus",
+            "value": 3.55
+          },
+          {
+            "name": "Unknown",
+            "value": 3.05
+          },
+          {
+            "name": "Motorola",
+            "value": 2.75
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/denmark",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 63.46
+          },
+          {
+            "name": "Samsung",
+            "value": 20.88
+          },
+          {
+            "name": "OnePlus",
+            "value": 3.55
+          },
+          {
+            "name": "Unknown",
+            "value": 3.05
+          },
+          {
+            "name": "Motorola",
+            "value": 2.75
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/denmark",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 65.64
+          },
+          {
+            "name": "Samsung",
+            "value": 27.02
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.8
+          },
+          {
+            "name": "Huawei",
+            "value": 2.02
+          },
+          {
+            "name": "Unknown",
+            "value": 1.1
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/denmark",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 65.64
+          },
+          {
+            "name": "Samsung",
+            "value": 27.02
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.8
+          },
+          {
+            "name": "Huawei",
+            "value": 2.02
+          },
+          {
+            "name": "Unknown",
+            "value": 1.1
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/denmark",
+        "data": [
+          {
+            "name": "Google",
+            "value": 81.96
+          },
+          {
+            "name": "bing",
+            "value": 9.07
+          },
+          {
+            "name": "Yahoo!",
+            "value": 6.3
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.54
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.48
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/denmark",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.36
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.48
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.6
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.54
+          },
+          {
+            "name": "bing",
+            "value": 0.5
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/denmark",
+        "data": [
+          {
+            "name": "Google",
+            "value": 71.57
+          },
+          {
+            "name": "bing",
+            "value": 15.2
+          },
+          {
+            "name": "Yahoo!",
+            "value": 10.65
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.58
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.44
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/denmark",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.42
+          },
+          {
+            "name": "bing",
+            "value": 2.08
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.41
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.38
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.28
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/denmark",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 80.48
+          },
+          {
+            "name": "Instagram",
+            "value": 6.23
+          },
+          {
+            "name": "Twitter",
+            "value": 5.1
+          },
+          {
+            "name": "reddit",
+            "value": 3.18
+          },
+          {
+            "name": "Pinterest",
+            "value": 2.91
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/denmark",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 83.1
+          },
+          {
+            "name": "Instagram",
+            "value": 7.32
+          },
+          {
+            "name": "Twitter",
+            "value": 4.8
+          },
+          {
+            "name": "reddit",
+            "value": 2.63
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.98
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/denmark",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 61.9
+          },
+          {
+            "name": "Pinterest",
+            "value": 12.21
+          },
+          {
+            "name": "Twitter",
+            "value": 8.38
+          },
+          {
+            "name": "reddit",
+            "value": 7.99
+          },
+          {
+            "name": "YouTube",
+            "value": 4.58
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/denmark",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 83.81
+          },
+          {
+            "name": "Pinterest",
+            "value": 9.69
+          },
+          {
+            "name": "Instagram",
+            "value": 2.76
+          },
+          {
+            "name": "Twitter",
+            "value": 2.31
+          },
+          {
+            "name": "YouTube",
+            "value": 0.75
+          }
+        ]
+      }
+    }
+  }
+}

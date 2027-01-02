@@ -1,0 +1,640 @@
+{
+  "country_code": "se",
+  "country_name": "瑞典",
+  "update_time": "2027-01-02 11:11:26",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/sweden",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 60.07
+          },
+          {
+            "name": "Desktop",
+            "value": 38.07
+          },
+          {
+            "name": "Tablet",
+            "value": 1.86
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/sweden",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 33.9
+          },
+          {
+            "name": "Android",
+            "value": 28.39
+          },
+          {
+            "name": "Windows",
+            "value": 26.23
+          },
+          {
+            "name": "OS X",
+            "value": 4.87
+          },
+          {
+            "name": "macOS",
+            "value": 2.68
+          },
+          {
+            "name": "Linux",
+            "value": 2.24
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/sweden",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 54.31
+          },
+          {
+            "name": "Android",
+            "value": 45.69
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/sweden",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 69.58
+          },
+          {
+            "name": "OS X",
+            "value": 12.91
+          },
+          {
+            "name": "macOS",
+            "value": 7.12
+          },
+          {
+            "name": "Linux",
+            "value": 5.93
+          },
+          {
+            "name": "Chrome OS",
+            "value": 4.46
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/sweden",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 58.18
+          },
+          {
+            "name": "Android",
+            "value": 41.81
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/sweden",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 48.23
+          },
+          {
+            "name": "Safari",
+            "value": 32.41
+          },
+          {
+            "name": "Edge",
+            "value": 7.52
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.64
+          },
+          {
+            "name": "Firefox",
+            "value": 3.71
+          },
+          {
+            "name": "Opera",
+            "value": 1.15
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/sweden",
+        "data": [
+          {
+            "name": "Safari",
+            "value": 46.15
+          },
+          {
+            "name": "Chrome",
+            "value": 43.18
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 7.22
+          },
+          {
+            "name": "Firefox",
+            "value": 1.08
+          },
+          {
+            "name": "Yandex Browser",
+            "value": 1.0
+          },
+          {
+            "name": "Edge",
+            "value": 0.57
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/sweden",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.85
+          },
+          {
+            "name": "Edge",
+            "value": 18.76
+          },
+          {
+            "name": "Safari",
+            "value": 10.56
+          },
+          {
+            "name": "Firefox",
+            "value": 8.04
+          },
+          {
+            "name": "Opera",
+            "value": 2.26
+          },
+          {
+            "name": "Brave",
+            "value": 1.8
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/sweden",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.83
+          },
+          {
+            "name": "Safari",
+            "value": 36.4
+          },
+          {
+            "name": "Android",
+            "value": 2.42
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.95
+          },
+          {
+            "name": "Opera",
+            "value": 1.74
+          },
+          {
+            "name": "Edge",
+            "value": 1.09
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/sweden",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 14.28
+          },
+          {
+            "name": "1920x1080",
+            "value": 11.18
+          },
+          {
+            "name": "390x844",
+            "value": 8.39
+          },
+          {
+            "name": "360x800",
+            "value": 4.87
+          },
+          {
+            "name": "384x832",
+            "value": 4.79
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/sweden",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 23.62
+          },
+          {
+            "name": "390x844",
+            "value": 13.91
+          },
+          {
+            "name": "384x832",
+            "value": 7.84
+          },
+          {
+            "name": "360x800",
+            "value": 7.83
+          },
+          {
+            "name": "360x780",
+            "value": 6.95
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/sweden",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 29.39
+          },
+          {
+            "name": "1536x864",
+            "value": 7.87
+          },
+          {
+            "name": "2560x1440",
+            "value": 7.43
+          },
+          {
+            "name": "1366x768",
+            "value": 5.35
+          },
+          {
+            "name": "1280x720",
+            "value": 5.07
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/sweden",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 9.51
+          },
+          {
+            "name": "800x1280",
+            "value": 9.01
+          },
+          {
+            "name": "1280x800",
+            "value": 8.94
+          },
+          {
+            "name": "820x1180",
+            "value": 6.77
+          },
+          {
+            "name": "810x1080",
+            "value": 6.56
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/sweden",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 54.31
+          },
+          {
+            "name": "Samsung",
+            "value": 30.27
+          },
+          {
+            "name": "Xiaomi",
+            "value": 4.33
+          },
+          {
+            "name": "Unknown",
+            "value": 2.73
+          },
+          {
+            "name": "Google",
+            "value": 2.63
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/sweden",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 54.31
+          },
+          {
+            "name": "Samsung",
+            "value": 30.27
+          },
+          {
+            "name": "Xiaomi",
+            "value": 4.33
+          },
+          {
+            "name": "Unknown",
+            "value": 2.73
+          },
+          {
+            "name": "Google",
+            "value": 2.63
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/sweden",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 58.18
+          },
+          {
+            "name": "Samsung",
+            "value": 32.32
+          },
+          {
+            "name": "Lenovo",
+            "value": 5.13
+          },
+          {
+            "name": "Huawei",
+            "value": 2.01
+          },
+          {
+            "name": "Xiaomi",
+            "value": 1.23
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/sweden",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 58.18
+          },
+          {
+            "name": "Samsung",
+            "value": 32.32
+          },
+          {
+            "name": "Lenovo",
+            "value": 5.13
+          },
+          {
+            "name": "Huawei",
+            "value": 2.01
+          },
+          {
+            "name": "Xiaomi",
+            "value": 1.23
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/sweden",
+        "data": [
+          {
+            "name": "Google",
+            "value": 85.86
+          },
+          {
+            "name": "bing",
+            "value": 7.82
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.45
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.86
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.53
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/sweden",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.23
+          },
+          {
+            "name": "YANDEX",
+            "value": 2.01
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.27
+          },
+          {
+            "name": "bing",
+            "value": 0.57
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.44
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/sweden",
+        "data": [
+          {
+            "name": "Google",
+            "value": 71.59
+          },
+          {
+            "name": "bing",
+            "value": 18.78
+          },
+          {
+            "name": "Yahoo!",
+            "value": 5.58
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.96
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.7
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/sweden",
+        "data": [
+          {
+            "name": "Google",
+            "value": 96.25
+          },
+          {
+            "name": "bing",
+            "value": 1.14
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.97
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.82
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.55
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/sweden",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 67.57
+          },
+          {
+            "name": "Instagram",
+            "value": 20.22
+          },
+          {
+            "name": "Twitter",
+            "value": 6.2
+          },
+          {
+            "name": "YouTube",
+            "value": 1.87
+          },
+          {
+            "name": "reddit",
+            "value": 1.71
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/sweden",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 69.37
+          },
+          {
+            "name": "Instagram",
+            "value": 22.32
+          },
+          {
+            "name": "Twitter",
+            "value": 4.86
+          },
+          {
+            "name": "YouTube",
+            "value": 1.38
+          },
+          {
+            "name": "reddit",
+            "value": 1.23
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/sweden",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 46.25
+          },
+          {
+            "name": "Twitter",
+            "value": 20.43
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.06
+          },
+          {
+            "name": "reddit",
+            "value": 7.12
+          },
+          {
+            "name": "YouTube",
+            "value": 7.1
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/sweden",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 73.54
+          },
+          {
+            "name": "Instagram",
+            "value": 11.77
+          },
+          {
+            "name": "Pinterest",
+            "value": 6.36
+          },
+          {
+            "name": "Twitter",
+            "value": 5.66
+          },
+          {
+            "name": "YouTube",
+            "value": 1.83
+          }
+        ]
+      }
+    }
+  }
+}

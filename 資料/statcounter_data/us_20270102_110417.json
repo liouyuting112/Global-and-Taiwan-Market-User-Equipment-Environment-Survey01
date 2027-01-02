@@ -1,0 +1,644 @@
+{
+  "country_code": "us",
+  "country_name": "美國",
+  "update_time": "2027-01-02 11:00:32",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 55.2
+          },
+          {
+            "name": "Mobile",
+            "value": 42.83
+          },
+          {
+            "name": "Tablet",
+            "value": 1.97
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/united-states-of-america",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 35.91
+          },
+          {
+            "name": "iOS",
+            "value": 25.08
+          },
+          {
+            "name": "Android",
+            "value": 19.91
+          },
+          {
+            "name": "OS X",
+            "value": 9.26
+          },
+          {
+            "name": "Linux",
+            "value": 4.51
+          },
+          {
+            "name": "macOS",
+            "value": 3.38
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 55.89
+          },
+          {
+            "name": "Android",
+            "value": 44.09
+          },
+          {
+            "name": "KaiOS",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/united-states-of-america",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 65.36
+          },
+          {
+            "name": "OS X",
+            "value": 16.86
+          },
+          {
+            "name": "Linux",
+            "value": 8.21
+          },
+          {
+            "name": "macOS",
+            "value": 6.15
+          },
+          {
+            "name": "Chrome OS",
+            "value": 3.42
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 52.6
+          },
+          {
+            "name": "Android",
+            "value": 47.34
+          },
+          {
+            "name": "Linux",
+            "value": 0.06
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/united-states-of-america",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 59.38
+          },
+          {
+            "name": "Safari",
+            "value": 26.19
+          },
+          {
+            "name": "Edge",
+            "value": 6.35
+          },
+          {
+            "name": "Firefox",
+            "value": 2.83
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.82
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.4
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 50.51
+          },
+          {
+            "name": "Safari",
+            "value": 43.59
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.0
+          },
+          {
+            "name": "Firefox",
+            "value": 1.24
+          },
+          {
+            "name": "Opera",
+            "value": 0.75
+          },
+          {
+            "name": "Edge",
+            "value": 0.48
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/united-states-of-america",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 66.79
+          },
+          {
+            "name": "Safari",
+            "value": 12.48
+          },
+          {
+            "name": "Edge",
+            "value": 10.99
+          },
+          {
+            "name": "Firefox",
+            "value": 4.17
+          },
+          {
+            "name": "Mozilla",
+            "value": 3.3
+          },
+          {
+            "name": "Opera",
+            "value": 1.02
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 46.67
+          },
+          {
+            "name": "Safari",
+            "value": 32.99
+          },
+          {
+            "name": "Android",
+            "value": 17.06
+          },
+          {
+            "name": "Edge",
+            "value": 1.47
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.81
+          },
+          {
+            "name": "Opera",
+            "value": 0.75
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/united-states-of-america",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 21.27
+          },
+          {
+            "name": "414x896",
+            "value": 9.25
+          },
+          {
+            "name": "390x844",
+            "value": 3.86
+          },
+          {
+            "name": "384x832",
+            "value": 3.5
+          },
+          {
+            "name": "375x812",
+            "value": 3.33
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 21.19
+          },
+          {
+            "name": "390x844",
+            "value": 8.88
+          },
+          {
+            "name": "384x832",
+            "value": 7.92
+          },
+          {
+            "name": "375x812",
+            "value": 7.34
+          },
+          {
+            "name": "360x800",
+            "value": 4.24
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/united-states-of-america",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 38.76
+          },
+          {
+            "name": "1536x864",
+            "value": 5.71
+          },
+          {
+            "name": "1366x768",
+            "value": 5.22
+          },
+          {
+            "name": "2560x1440",
+            "value": 4.16
+          },
+          {
+            "name": "1440x900",
+            "value": 4.03
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "800x1280",
+            "value": 10.89
+          },
+          {
+            "name": "1280x800",
+            "value": 10.19
+          },
+          {
+            "name": "820x1180",
+            "value": 7.52
+          },
+          {
+            "name": "768x1024",
+            "value": 7.1
+          },
+          {
+            "name": "810x1080",
+            "value": 5.9
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 55.88
+          },
+          {
+            "name": "Samsung",
+            "value": 24.95
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.26
+          },
+          {
+            "name": "Motorola",
+            "value": 3.37
+          },
+          {
+            "name": "Google",
+            "value": 3.13
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 55.88
+          },
+          {
+            "name": "Samsung",
+            "value": 24.95
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.26
+          },
+          {
+            "name": "Motorola",
+            "value": 3.37
+          },
+          {
+            "name": "Google",
+            "value": 3.13
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 52.6
+          },
+          {
+            "name": "Amazon",
+            "value": 21.25
+          },
+          {
+            "name": "Samsung",
+            "value": 19.05
+          },
+          {
+            "name": "Unknown",
+            "value": 3.38
+          },
+          {
+            "name": "T-Mobile",
+            "value": 1.02
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 52.6
+          },
+          {
+            "name": "Amazon",
+            "value": 21.25
+          },
+          {
+            "name": "Samsung",
+            "value": 19.05
+          },
+          {
+            "name": "Unknown",
+            "value": 3.38
+          },
+          {
+            "name": "T-Mobile",
+            "value": 1.02
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/united-states-of-america",
+        "data": [
+          {
+            "name": "Google",
+            "value": 85.37
+          },
+          {
+            "name": "bing",
+            "value": 9.95
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.54
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.64
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.33
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.74
+          },
+          {
+            "name": "bing",
+            "value": 2.71
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.57
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.44
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.38
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/united-states-of-america",
+        "data": [
+          {
+            "name": "Google",
+            "value": 75.21
+          },
+          {
+            "name": "bing",
+            "value": 18.61
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.89
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.83
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.26
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "Google",
+            "value": 69.95
+          },
+          {
+            "name": "bing",
+            "value": 25.49
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 2.99
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.08
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.43
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/united-states-of-america",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 57.47
+          },
+          {
+            "name": "Twitter",
+            "value": 21.05
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.12
+          },
+          {
+            "name": "reddit",
+            "value": 6.78
+          },
+          {
+            "name": "Instagram",
+            "value": 4.12
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/united-states-of-america",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 60.81
+          },
+          {
+            "name": "Twitter",
+            "value": 21.23
+          },
+          {
+            "name": "reddit",
+            "value": 6.87
+          },
+          {
+            "name": "Instagram",
+            "value": 4.88
+          },
+          {
+            "name": "Pinterest",
+            "value": 3.9
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/united-states-of-america",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 35.49
+          },
+          {
+            "name": "Twitter",
+            "value": 22.74
+          },
+          {
+            "name": "Pinterest",
+            "value": 21.24
+          },
+          {
+            "name": "reddit",
+            "value": 8.69
+          },
+          {
+            "name": "YouTube",
+            "value": 6.74
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/united-states-of-america",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 64.55
+          },
+          {
+            "name": "Twitter",
+            "value": 15.27
+          },
+          {
+            "name": "Pinterest",
+            "value": 15.15
+          },
+          {
+            "name": "Instagram",
+            "value": 1.73
+          },
+          {
+            "name": "reddit",
+            "value": 1.64
+          }
+        ]
+      }
+    }
+  }
+}

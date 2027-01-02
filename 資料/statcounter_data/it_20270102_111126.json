@@ -1,0 +1,644 @@
+{
+  "country_code": "it",
+  "country_name": "義大利",
+  "update_time": "2027-01-02 11:07:44",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/italy",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 49.63
+          },
+          {
+            "name": "Desktop",
+            "value": 48.76
+          },
+          {
+            "name": "Tablet",
+            "value": 1.61
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/italy",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 38.11
+          },
+          {
+            "name": "Android",
+            "value": 33.14
+          },
+          {
+            "name": "iOS",
+            "value": 18.56
+          },
+          {
+            "name": "OS X",
+            "value": 4.18
+          },
+          {
+            "name": "Linux",
+            "value": 2.89
+          },
+          {
+            "name": "macOS",
+            "value": 2.74
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/italy",
+        "data": [
+          {
+            "name": "Android",
+            "value": 64.19
+          },
+          {
+            "name": "iOS",
+            "value": 35.79
+          },
+          {
+            "name": "Linux",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/italy",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 79.02
+          },
+          {
+            "name": "OS X",
+            "value": 8.67
+          },
+          {
+            "name": "Linux",
+            "value": 5.99
+          },
+          {
+            "name": "macOS",
+            "value": 5.67
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.65
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/italy",
+        "data": [
+          {
+            "name": "Android",
+            "value": 60.83
+          },
+          {
+            "name": "iOS",
+            "value": 39.08
+          },
+          {
+            "name": "Linux",
+            "value": 0.08
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/italy",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 68.38
+          },
+          {
+            "name": "Safari",
+            "value": 16.78
+          },
+          {
+            "name": "Edge",
+            "value": 5.3
+          },
+          {
+            "name": "Firefox",
+            "value": 3.64
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.48
+          },
+          {
+            "name": "Opera",
+            "value": 1.4
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/italy",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 65.08
+          },
+          {
+            "name": "Safari",
+            "value": 27.42
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.55
+          },
+          {
+            "name": "Opera",
+            "value": 0.96
+          },
+          {
+            "name": "Firefox",
+            "value": 0.84
+          },
+          {
+            "name": "Edge",
+            "value": 0.29
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/italy",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 71.91
+          },
+          {
+            "name": "Edge",
+            "value": 10.46
+          },
+          {
+            "name": "Firefox",
+            "value": 6.61
+          },
+          {
+            "name": "Safari",
+            "value": 5.9
+          },
+          {
+            "name": "Opera",
+            "value": 1.86
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.55
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/italy",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 66.09
+          },
+          {
+            "name": "Safari",
+            "value": 18.58
+          },
+          {
+            "name": "Android",
+            "value": 10.32
+          },
+          {
+            "name": "Opera",
+            "value": 1.59
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.54
+          },
+          {
+            "name": "Edge",
+            "value": 0.82
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/italy",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 17.59
+          },
+          {
+            "name": "414x896",
+            "value": 8.65
+          },
+          {
+            "name": "1536x864",
+            "value": 6.01
+          },
+          {
+            "name": "360x800",
+            "value": 5.2
+          },
+          {
+            "name": "384x832",
+            "value": 4.98
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/italy",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 17.25
+          },
+          {
+            "name": "360x800",
+            "value": 9.94
+          },
+          {
+            "name": "384x832",
+            "value": 9.07
+          },
+          {
+            "name": "390x844",
+            "value": 7.92
+          },
+          {
+            "name": "393x873",
+            "value": 4.12
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/italy",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 36.22
+          },
+          {
+            "name": "1536x864",
+            "value": 12.44
+          },
+          {
+            "name": "1366x768",
+            "value": 7.28
+          },
+          {
+            "name": "2560x1440",
+            "value": 4.54
+          },
+          {
+            "name": "1280x720",
+            "value": 3.46
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/italy",
+        "data": [
+          {
+            "name": "1280x800",
+            "value": 11.95
+          },
+          {
+            "name": "800x1280",
+            "value": 7.57
+          },
+          {
+            "name": "768x1024",
+            "value": 7.33
+          },
+          {
+            "name": "960x540",
+            "value": 4.11
+          },
+          {
+            "name": "1334x800",
+            "value": 3.29
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/italy",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 35.79
+          },
+          {
+            "name": "Samsung",
+            "value": 26.64
+          },
+          {
+            "name": "Xiaomi",
+            "value": 12.24
+          },
+          {
+            "name": "Oppo",
+            "value": 5.28
+          },
+          {
+            "name": "Motorola",
+            "value": 4.97
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/italy",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 35.79
+          },
+          {
+            "name": "Samsung",
+            "value": 26.64
+          },
+          {
+            "name": "Xiaomi",
+            "value": 12.24
+          },
+          {
+            "name": "Oppo",
+            "value": 5.28
+          },
+          {
+            "name": "Motorola",
+            "value": 4.97
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/italy",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 39.05
+          },
+          {
+            "name": "Samsung",
+            "value": 35.51
+          },
+          {
+            "name": "Unknown",
+            "value": 7.5
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.45
+          },
+          {
+            "name": "Lenovo",
+            "value": 5.16
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/italy",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 39.05
+          },
+          {
+            "name": "Samsung",
+            "value": 35.51
+          },
+          {
+            "name": "Unknown",
+            "value": 7.5
+          },
+          {
+            "name": "Xiaomi",
+            "value": 5.45
+          },
+          {
+            "name": "Lenovo",
+            "value": 5.16
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/italy",
+        "data": [
+          {
+            "name": "Google",
+            "value": 87.79
+          },
+          {
+            "name": "Yahoo!",
+            "value": 5.69
+          },
+          {
+            "name": "bing",
+            "value": 5.04
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.61
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.41
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/italy",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.69
+          },
+          {
+            "name": "bing",
+            "value": 0.58
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.49
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.42
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.35
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/italy",
+        "data": [
+          {
+            "name": "Google",
+            "value": 72.74
+          },
+          {
+            "name": "Yahoo!",
+            "value": 13.94
+          },
+          {
+            "name": "bing",
+            "value": 11.71
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.77
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.39
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/italy",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.61
+          },
+          {
+            "name": "bing",
+            "value": 4.12
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.82
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.53
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.44
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/italy",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 75.01
+          },
+          {
+            "name": "Instagram",
+            "value": 11.18
+          },
+          {
+            "name": "Twitter",
+            "value": 5.46
+          },
+          {
+            "name": "YouTube",
+            "value": 3.44
+          },
+          {
+            "name": "Pinterest",
+            "value": 3.03
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/italy",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 78.01
+          },
+          {
+            "name": "Instagram",
+            "value": 12.2
+          },
+          {
+            "name": "Twitter",
+            "value": 4.52
+          },
+          {
+            "name": "YouTube",
+            "value": 2.85
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.57
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/italy",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 45.37
+          },
+          {
+            "name": "Pinterest",
+            "value": 15.89
+          },
+          {
+            "name": "Twitter",
+            "value": 14.36
+          },
+          {
+            "name": "YouTube",
+            "value": 9.53
+          },
+          {
+            "name": "reddit",
+            "value": 5.98
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/italy",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 62.7
+          },
+          {
+            "name": "Pinterest",
+            "value": 17.56
+          },
+          {
+            "name": "Twitter",
+            "value": 11.42
+          },
+          {
+            "name": "YouTube",
+            "value": 4.28
+          },
+          {
+            "name": "Instagram",
+            "value": 2.85
+          }
+        ]
+      }
+    }
+  }
+}

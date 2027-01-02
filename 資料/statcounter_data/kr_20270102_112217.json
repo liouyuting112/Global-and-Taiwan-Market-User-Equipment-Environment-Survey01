@@ -1,0 +1,648 @@
+{
+  "country_code": "kr",
+  "country_name": "韓國",
+  "update_time": "2027-01-02 11:18:37",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/south-korea",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 49.89
+          },
+          {
+            "name": "Mobile",
+            "value": 49.23
+          },
+          {
+            "name": "Tablet",
+            "value": 0.89
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/south-korea",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 41.43
+          },
+          {
+            "name": "iOS",
+            "value": 26.44
+          },
+          {
+            "name": "Android",
+            "value": 24.05
+          },
+          {
+            "name": "OS X",
+            "value": 5.25
+          },
+          {
+            "name": "macOS",
+            "value": 1.52
+          },
+          {
+            "name": "Linux",
+            "value": 1.21
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/south-korea",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 52.18
+          },
+          {
+            "name": "Android",
+            "value": 47.81
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/south-korea",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 83.69
+          },
+          {
+            "name": "OS X",
+            "value": 10.6
+          },
+          {
+            "name": "macOS",
+            "value": 3.08
+          },
+          {
+            "name": "Linux",
+            "value": 2.44
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.2
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/south-korea",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 62.19
+          },
+          {
+            "name": "Android",
+            "value": 37.79
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.01
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/south-korea",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 48.55
+          },
+          {
+            "name": "Safari",
+            "value": 28.57
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 7.17
+          },
+          {
+            "name": "Edge",
+            "value": 6.69
+          },
+          {
+            "name": "Whale Browser",
+            "value": 6.19
+          },
+          {
+            "name": "Mozilla",
+            "value": 0.81
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/south-korea",
+        "data": [
+          {
+            "name": "Safari",
+            "value": 48.41
+          },
+          {
+            "name": "Chrome",
+            "value": 27.77
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 13.63
+          },
+          {
+            "name": "Whale Browser",
+            "value": 8.81
+          },
+          {
+            "name": "Coc Coc",
+            "value": 0.39
+          },
+          {
+            "name": "Edge",
+            "value": 0.21
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/south-korea",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 69.26
+          },
+          {
+            "name": "Edge",
+            "value": 13.2
+          },
+          {
+            "name": "Safari",
+            "value": 8.7
+          },
+          {
+            "name": "Whale Browser",
+            "value": 3.72
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.61
+          },
+          {
+            "name": "Firefox",
+            "value": 1.26
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/south-korea",
+        "data": [
+          {
+            "name": "Safari",
+            "value": 45.49
+          },
+          {
+            "name": "Chrome",
+            "value": 37.32
+          },
+          {
+            "name": "Android",
+            "value": 11.91
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.78
+          },
+          {
+            "name": "Opera",
+            "value": 0.32
+          },
+          {
+            "name": "UC Browser",
+            "value": 0.28
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/south-korea",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 19.98
+          },
+          {
+            "name": "414x896",
+            "value": 14.41
+          },
+          {
+            "name": "2560x1440",
+            "value": 7.15
+          },
+          {
+            "name": "360x800",
+            "value": 6.02
+          },
+          {
+            "name": "390x844",
+            "value": 4.71
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/south-korea",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 29.02
+          },
+          {
+            "name": "360x800",
+            "value": 11.74
+          },
+          {
+            "name": "390x844",
+            "value": 9.52
+          },
+          {
+            "name": "384x832",
+            "value": 8.32
+          },
+          {
+            "name": "360x780",
+            "value": 5.17
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/south-korea",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 40.11
+          },
+          {
+            "name": "2560x1440",
+            "value": 14.39
+          },
+          {
+            "name": "1536x864",
+            "value": 7.17
+          },
+          {
+            "name": "1366x768",
+            "value": 3.1
+          },
+          {
+            "name": "1280x720",
+            "value": 2.61
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/south-korea",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 8.02
+          },
+          {
+            "name": "1334x800",
+            "value": 4.92
+          },
+          {
+            "name": "1280x800",
+            "value": 3.97
+          },
+          {
+            "name": "820x1180",
+            "value": 3.75
+          },
+          {
+            "name": "1205x753",
+            "value": 3.66
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/south-korea",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 52.17
+          },
+          {
+            "name": "Samsung",
+            "value": 45.25
+          },
+          {
+            "name": "Unknown",
+            "value": 1.15
+          },
+          {
+            "name": "Xiaomi",
+            "value": 0.48
+          },
+          {
+            "name": "LG",
+            "value": 0.25
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/south-korea",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 52.17
+          },
+          {
+            "name": "Samsung",
+            "value": 45.25
+          },
+          {
+            "name": "Unknown",
+            "value": 1.15
+          },
+          {
+            "name": "Xiaomi",
+            "value": 0.48
+          },
+          {
+            "name": "LG",
+            "value": 0.25
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/south-korea",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 62.19
+          },
+          {
+            "name": "Samsung",
+            "value": 28.99
+          },
+          {
+            "name": "Unknown",
+            "value": 5.96
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.39
+          },
+          {
+            "name": "Xiaomi",
+            "value": 1.07
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/south-korea",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 62.19
+          },
+          {
+            "name": "Samsung",
+            "value": 28.99
+          },
+          {
+            "name": "Unknown",
+            "value": 5.96
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.39
+          },
+          {
+            "name": "Xiaomi",
+            "value": 1.07
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/south-korea",
+        "data": [
+          {
+            "name": "Google",
+            "value": 57.64
+          },
+          {
+            "name": "Naver",
+            "value": 34.2
+          },
+          {
+            "name": "bing",
+            "value": 4.2
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.93
+          },
+          {
+            "name": "CocCoc",
+            "value": 1.09
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/south-korea",
+        "data": [
+          {
+            "name": "Google",
+            "value": 51.21
+          },
+          {
+            "name": "Naver",
+            "value": 44.42
+          },
+          {
+            "name": "YANDEX",
+            "value": 2.3
+          },
+          {
+            "name": "CocCoc",
+            "value": 1.67
+          },
+          {
+            "name": "bing",
+            "value": 0.12
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/south-korea",
+        "data": [
+          {
+            "name": "Google",
+            "value": 67.15
+          },
+          {
+            "name": "Naver",
+            "value": 19.12
+          },
+          {
+            "name": "bing",
+            "value": 10.27
+          },
+          {
+            "name": "Daum",
+            "value": 1.4
+          },
+          {
+            "name": "YANDEX",
+            "value": 1.3
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/south-korea",
+        "data": [
+          {
+            "name": "Google",
+            "value": 52.88
+          },
+          {
+            "name": "Naver",
+            "value": 40.56
+          },
+          {
+            "name": "YANDEX",
+            "value": 4.63
+          },
+          {
+            "name": "CocCoc",
+            "value": 1.38
+          },
+          {
+            "name": "bing",
+            "value": 0.22
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/south-korea",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 69.11
+          },
+          {
+            "name": "Facebook",
+            "value": 12.65
+          },
+          {
+            "name": "Instagram",
+            "value": 7.61
+          },
+          {
+            "name": "Twitter",
+            "value": 7.15
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.91
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/south-korea",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 72.21
+          },
+          {
+            "name": "Facebook",
+            "value": 12.43
+          },
+          {
+            "name": "Instagram",
+            "value": 8.44
+          },
+          {
+            "name": "Twitter",
+            "value": 6.0
+          },
+          {
+            "name": "reddit",
+            "value": 0.57
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/south-korea",
+        "data": [
+          {
+            "name": "YouTube",
+            "value": 52.72
+          },
+          {
+            "name": "Twitter",
+            "value": 13.42
+          },
+          {
+            "name": "Facebook",
+            "value": 13.34
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.62
+          },
+          {
+            "name": "reddit",
+            "value": 4.71
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/south-korea",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 34.53
+          },
+          {
+            "name": "Pinterest",
+            "value": 28.08
+          },
+          {
+            "name": "Twitter",
+            "value": 21.92
+          },
+          {
+            "name": "YouTube",
+            "value": 12.18
+          },
+          {
+            "name": "reddit",
+            "value": 1.43
+          }
+        ]
+      }
+    }
+  }
+}

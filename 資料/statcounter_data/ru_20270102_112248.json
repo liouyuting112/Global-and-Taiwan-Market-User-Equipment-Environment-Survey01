@@ -1,0 +1,640 @@
+{
+  "country_code": "ru",
+  "country_name": "俄羅斯",
+  "update_time": "2027-01-02 11:19:05",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/russian-federation",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 64.55
+          },
+          {
+            "name": "Mobile",
+            "value": 34.6
+          },
+          {
+            "name": "Tablet",
+            "value": 0.85
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/russian-federation",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 59.21
+          },
+          {
+            "name": "Android",
+            "value": 27.09
+          },
+          {
+            "name": "iOS",
+            "value": 8.98
+          },
+          {
+            "name": "Linux",
+            "value": 2.41
+          },
+          {
+            "name": "OS X",
+            "value": 1.3
+          },
+          {
+            "name": "macOS",
+            "value": 1.0
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/russian-federation",
+        "data": [
+          {
+            "name": "Android",
+            "value": 75.08
+          },
+          {
+            "name": "iOS",
+            "value": 24.91
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/russian-federation",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 92.62
+          },
+          {
+            "name": "Linux",
+            "value": 3.77
+          },
+          {
+            "name": "OS X",
+            "value": 2.03
+          },
+          {
+            "name": "macOS",
+            "value": 1.57
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.01
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/russian-federation",
+        "data": [
+          {
+            "name": "Android",
+            "value": 75.58
+          },
+          {
+            "name": "iOS",
+            "value": 24.23
+          },
+          {
+            "name": "Linux",
+            "value": 0.2
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/russian-federation",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 47.46
+          },
+          {
+            "name": "Yandex Browser",
+            "value": 30.86
+          },
+          {
+            "name": "Safari",
+            "value": 6.76
+          },
+          {
+            "name": "Opera",
+            "value": 5.29
+          },
+          {
+            "name": "Edge",
+            "value": 4.61
+          },
+          {
+            "name": "Firefox",
+            "value": 3.47
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/russian-federation",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 54.47
+          },
+          {
+            "name": "Yandex Browser",
+            "value": 23.37
+          },
+          {
+            "name": "Safari",
+            "value": 16.59
+          },
+          {
+            "name": "Opera",
+            "value": 2.41
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.97
+          },
+          {
+            "name": "Firefox",
+            "value": 0.75
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/russian-federation",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 43.81
+          },
+          {
+            "name": "Yandex Browser",
+            "value": 34.84
+          },
+          {
+            "name": "Edge",
+            "value": 7.09
+          },
+          {
+            "name": "Opera",
+            "value": 6.84
+          },
+          {
+            "name": "Firefox",
+            "value": 4.97
+          },
+          {
+            "name": "Safari",
+            "value": 1.42
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/russian-federation",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 40.16
+          },
+          {
+            "name": "Yandex Browser",
+            "value": 34.08
+          },
+          {
+            "name": "Safari",
+            "value": 12.44
+          },
+          {
+            "name": "Android",
+            "value": 6.89
+          },
+          {
+            "name": "Opera",
+            "value": 5.32
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 0.85
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/russian-federation",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 28.19
+          },
+          {
+            "name": "1536x864",
+            "value": 6.76
+          },
+          {
+            "name": "414x896",
+            "value": 5.08
+          },
+          {
+            "name": "1366x768",
+            "value": 4.87
+          },
+          {
+            "name": "2560x1440",
+            "value": 4.36
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/russian-federation",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 14.51
+          },
+          {
+            "name": "360x800",
+            "value": 11.18
+          },
+          {
+            "name": "393x873",
+            "value": 7.23
+          },
+          {
+            "name": "384x832",
+            "value": 6.52
+          },
+          {
+            "name": "390x844",
+            "value": 5.15
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/russian-federation",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 43.82
+          },
+          {
+            "name": "1536x864",
+            "value": 10.53
+          },
+          {
+            "name": "1366x768",
+            "value": 7.59
+          },
+          {
+            "name": "2560x1440",
+            "value": 6.8
+          },
+          {
+            "name": "1280x720",
+            "value": 3.25
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/russian-federation",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 12.96
+          },
+          {
+            "name": "1280x800",
+            "value": 9.75
+          },
+          {
+            "name": "1098x686",
+            "value": 6.98
+          },
+          {
+            "name": "686x1098",
+            "value": 6.04
+          },
+          {
+            "name": "1138x712",
+            "value": 4.77
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/russian-federation",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 24.91
+          },
+          {
+            "name": "Xiaomi",
+            "value": 21.71
+          },
+          {
+            "name": "Samsung",
+            "value": 19.36
+          },
+          {
+            "name": "Honor",
+            "value": 6.93
+          },
+          {
+            "name": "Tecno",
+            "value": 5.82
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/russian-federation",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 24.91
+          },
+          {
+            "name": "Xiaomi",
+            "value": 21.71
+          },
+          {
+            "name": "Samsung",
+            "value": 19.36
+          },
+          {
+            "name": "Honor",
+            "value": 6.93
+          },
+          {
+            "name": "Tecno",
+            "value": 5.82
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/russian-federation",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 26.29
+          },
+          {
+            "name": "Apple",
+            "value": 24.17
+          },
+          {
+            "name": "Xiaomi",
+            "value": 19.62
+          },
+          {
+            "name": "Huawei",
+            "value": 11.22
+          },
+          {
+            "name": "Honor",
+            "value": 10.61
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/russian-federation",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 26.29
+          },
+          {
+            "name": "Apple",
+            "value": 24.17
+          },
+          {
+            "name": "Xiaomi",
+            "value": 19.62
+          },
+          {
+            "name": "Huawei",
+            "value": 11.22
+          },
+          {
+            "name": "Honor",
+            "value": 10.61
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/russian-federation",
+        "data": [
+          {
+            "name": "YANDEX",
+            "value": 67.39
+          },
+          {
+            "name": "Google",
+            "value": 31.26
+          },
+          {
+            "name": "bing",
+            "value": 0.78
+          },
+          {
+            "name": "Mail.ru",
+            "value": 0.34
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.18
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/russian-federation",
+        "data": [
+          {
+            "name": "YANDEX",
+            "value": 66.54
+          },
+          {
+            "name": "Google",
+            "value": 32.77
+          },
+          {
+            "name": "Mail.ru",
+            "value": 0.33
+          },
+          {
+            "name": "bing",
+            "value": 0.17
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.1
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/russian-federation",
+        "data": [
+          {
+            "name": "YANDEX",
+            "value": 68.15
+          },
+          {
+            "name": "Google",
+            "value": 29.91
+          },
+          {
+            "name": "bing",
+            "value": 1.31
+          },
+          {
+            "name": "Mail.ru",
+            "value": 0.35
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.25
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/russian-federation",
+        "data": [
+          {
+            "name": "YANDEX",
+            "value": 66.28
+          },
+          {
+            "name": "Google",
+            "value": 33.0
+          },
+          {
+            "name": "bing",
+            "value": 0.39
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.24
+          },
+          {
+            "name": "Mail.ru",
+            "value": 0.05
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/russian-federation",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 57.89
+          },
+          {
+            "name": "Pinterest",
+            "value": 16.3
+          },
+          {
+            "name": "reddit",
+            "value": 9.71
+          },
+          {
+            "name": "YouTube",
+            "value": 9.35
+          },
+          {
+            "name": "Twitter",
+            "value": 2.8
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/russian-federation",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 73.08
+          },
+          {
+            "name": "Pinterest",
+            "value": 10.7
+          },
+          {
+            "name": "reddit",
+            "value": 5.58
+          },
+          {
+            "name": "Instagram",
+            "value": 3.69
+          },
+          {
+            "name": "YouTube",
+            "value": 3.2
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/russian-federation",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 45.59
+          },
+          {
+            "name": "Pinterest",
+            "value": 20.45
+          },
+          {
+            "name": "YouTube",
+            "value": 14.82
+          },
+          {
+            "name": "reddit",
+            "value": 13.18
+          },
+          {
+            "name": "Twitter",
+            "value": 2.86
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/russian-federation",
+        "data": [
+          {
+            "name": "Pinterest",
+            "value": 45.24
+          },
+          {
+            "name": "Facebook",
+            "value": 23.81
+          },
+          {
+            "name": "reddit",
+            "value": 13.49
+          },
+          {
+            "name": "Tumblr",
+            "value": 11.11
+          },
+          {
+            "name": "YouTube",
+            "value": 2.78
+          }
+        ]
+      }
+    }
+  }
+}

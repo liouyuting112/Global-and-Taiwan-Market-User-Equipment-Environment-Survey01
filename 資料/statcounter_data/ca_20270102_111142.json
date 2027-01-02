@@ -1,0 +1,640 @@
+{
+  "country_code": "ca",
+  "country_name": "加拿大",
+  "update_time": "2027-01-02 11:08:00",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/canada",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 54.45
+          },
+          {
+            "name": "Mobile",
+            "value": 42.58
+          },
+          {
+            "name": "Tablet",
+            "value": 2.97
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/canada",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 33.45
+          },
+          {
+            "name": "iOS",
+            "value": 29.51
+          },
+          {
+            "name": "Android",
+            "value": 16.27
+          },
+          {
+            "name": "OS X",
+            "value": 13.13
+          },
+          {
+            "name": "macOS",
+            "value": 3.4
+          },
+          {
+            "name": "Linux",
+            "value": 2.19
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/canada",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 64.64
+          },
+          {
+            "name": "Android",
+            "value": 35.36
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/canada",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 61.77
+          },
+          {
+            "name": "OS X",
+            "value": 24.24
+          },
+          {
+            "name": "macOS",
+            "value": 6.28
+          },
+          {
+            "name": "Linux",
+            "value": 4.04
+          },
+          {
+            "name": "Chrome OS",
+            "value": 3.67
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/canada",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 61.89
+          },
+          {
+            "name": "Android",
+            "value": 38.08
+          },
+          {
+            "name": "Linux",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/canada",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 46.54
+          },
+          {
+            "name": "Safari",
+            "value": 34.02
+          },
+          {
+            "name": "Edge",
+            "value": 8.51
+          },
+          {
+            "name": "Mozilla",
+            "value": 3.94
+          },
+          {
+            "name": "Firefox",
+            "value": 3.22
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.93
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/canada",
+        "data": [
+          {
+            "name": "Safari",
+            "value": 56.88
+          },
+          {
+            "name": "Chrome",
+            "value": 36.86
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.02
+          },
+          {
+            "name": "Firefox",
+            "value": 1.05
+          },
+          {
+            "name": "Edge",
+            "value": 0.45
+          },
+          {
+            "name": "Opera",
+            "value": 0.35
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/canada",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 54.2
+          },
+          {
+            "name": "Safari",
+            "value": 15.71
+          },
+          {
+            "name": "Edge",
+            "value": 15.15
+          },
+          {
+            "name": "Mozilla",
+            "value": 7.24
+          },
+          {
+            "name": "Firefox",
+            "value": 5.1
+          },
+          {
+            "name": "Brave",
+            "value": 1.14
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/canada",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 45.94
+          },
+          {
+            "name": "Safari",
+            "value": 42.63
+          },
+          {
+            "name": "Android",
+            "value": 8.76
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.39
+          },
+          {
+            "name": "Edge",
+            "value": 0.6
+          },
+          {
+            "name": "Opera",
+            "value": 0.39
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/canada",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 15.89
+          },
+          {
+            "name": "414x896",
+            "value": 10.1
+          },
+          {
+            "name": "390x844",
+            "value": 5.34
+          },
+          {
+            "name": "1536x864",
+            "value": 4.55
+          },
+          {
+            "name": "1366x768",
+            "value": 3.14
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/canada",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 23.5
+          },
+          {
+            "name": "390x844",
+            "value": 12.47
+          },
+          {
+            "name": "384x832",
+            "value": 6.48
+          },
+          {
+            "name": "393x852",
+            "value": 5.71
+          },
+          {
+            "name": "360x780",
+            "value": 5.0
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/canada",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 29.12
+          },
+          {
+            "name": "1536x864",
+            "value": 8.4
+          },
+          {
+            "name": "1366x768",
+            "value": 5.79
+          },
+          {
+            "name": "1324x940",
+            "value": 4.68
+          },
+          {
+            "name": "1280x720",
+            "value": 4.2
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/canada",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 10.54
+          },
+          {
+            "name": "1280x800",
+            "value": 7.27
+          },
+          {
+            "name": "810x1080",
+            "value": 6.56
+          },
+          {
+            "name": "820x1180",
+            "value": 6.07
+          },
+          {
+            "name": "800x1280",
+            "value": 5.96
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/canada",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 64.64
+          },
+          {
+            "name": "Samsung",
+            "value": 22.73
+          },
+          {
+            "name": "Google",
+            "value": 5.29
+          },
+          {
+            "name": "Unknown",
+            "value": 2.25
+          },
+          {
+            "name": "Motorola",
+            "value": 1.58
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/canada",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 64.64
+          },
+          {
+            "name": "Samsung",
+            "value": 22.73
+          },
+          {
+            "name": "Google",
+            "value": 5.29
+          },
+          {
+            "name": "Unknown",
+            "value": 2.25
+          },
+          {
+            "name": "Motorola",
+            "value": 1.58
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/canada",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 61.89
+          },
+          {
+            "name": "Samsung",
+            "value": 27.29
+          },
+          {
+            "name": "Amazon",
+            "value": 5.75
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.91
+          },
+          {
+            "name": "Unknown",
+            "value": 1.88
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/canada",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 61.89
+          },
+          {
+            "name": "Samsung",
+            "value": 27.29
+          },
+          {
+            "name": "Amazon",
+            "value": 5.75
+          },
+          {
+            "name": "Lenovo",
+            "value": 1.91
+          },
+          {
+            "name": "Unknown",
+            "value": 1.88
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/canada",
+        "data": [
+          {
+            "name": "Google",
+            "value": 85.21
+          },
+          {
+            "name": "bing",
+            "value": 10.47
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.36
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.47
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.23
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/canada",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.66
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.62
+          },
+          {
+            "name": "bing",
+            "value": 1.31
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.81
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.26
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/canada",
+        "data": [
+          {
+            "name": "Google",
+            "value": 75.94
+          },
+          {
+            "name": "bing",
+            "value": 18.48
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.81
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.35
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.21
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/canada",
+        "data": [
+          {
+            "name": "Google",
+            "value": 90.43
+          },
+          {
+            "name": "bing",
+            "value": 7.5
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.21
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.57
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.2
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/canada",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 57.77
+          },
+          {
+            "name": "Twitter",
+            "value": 16.56
+          },
+          {
+            "name": "Pinterest",
+            "value": 8.74
+          },
+          {
+            "name": "reddit",
+            "value": 7.86
+          },
+          {
+            "name": "YouTube",
+            "value": 4.55
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/canada",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 56.03
+          },
+          {
+            "name": "Twitter",
+            "value": 18.94
+          },
+          {
+            "name": "reddit",
+            "value": 8.74
+          },
+          {
+            "name": "YouTube",
+            "value": 5.44
+          },
+          {
+            "name": "Instagram",
+            "value": 5.41
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/canada",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 60.43
+          },
+          {
+            "name": "Pinterest",
+            "value": 13.34
+          },
+          {
+            "name": "Twitter",
+            "value": 12.87
+          },
+          {
+            "name": "reddit",
+            "value": 7.53
+          },
+          {
+            "name": "YouTube",
+            "value": 3.22
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/canada",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 64.13
+          },
+          {
+            "name": "Pinterest",
+            "value": 23.92
+          },
+          {
+            "name": "Twitter",
+            "value": 8.04
+          },
+          {
+            "name": "reddit",
+            "value": 1.96
+          },
+          {
+            "name": "YouTube",
+            "value": 1.22
+          }
+        ]
+      }
+    }
+  }
+}

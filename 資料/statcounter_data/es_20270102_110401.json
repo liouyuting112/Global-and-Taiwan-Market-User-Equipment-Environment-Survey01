@@ -1,0 +1,640 @@
+{
+  "country_code": "es",
+  "country_name": "西班牙",
+  "update_time": "2027-01-02 11:00:18",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/spain",
+        "data": [
+          {
+            "name": "Mobile",
+            "value": 62.56
+          },
+          {
+            "name": "Desktop",
+            "value": 36.06
+          },
+          {
+            "name": "Tablet",
+            "value": 1.38
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/spain",
+        "data": [
+          {
+            "name": "Android",
+            "value": 46.78
+          },
+          {
+            "name": "Windows",
+            "value": 27.56
+          },
+          {
+            "name": "iOS",
+            "value": 18.04
+          },
+          {
+            "name": "OS X",
+            "value": 3.08
+          },
+          {
+            "name": "Linux",
+            "value": 2.38
+          },
+          {
+            "name": "macOS",
+            "value": 1.69
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/spain",
+        "data": [
+          {
+            "name": "Android",
+            "value": 72.35
+          },
+          {
+            "name": "iOS",
+            "value": 27.65
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/spain",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 78.38
+          },
+          {
+            "name": "OS X",
+            "value": 8.76
+          },
+          {
+            "name": "Linux",
+            "value": 6.75
+          },
+          {
+            "name": "macOS",
+            "value": 4.8
+          },
+          {
+            "name": "Chrome OS",
+            "value": 1.31
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/spain",
+        "data": [
+          {
+            "name": "Android",
+            "value": 64.23
+          },
+          {
+            "name": "iOS",
+            "value": 35.71
+          },
+          {
+            "name": "Linux",
+            "value": 0.06
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/spain",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 73.16
+          },
+          {
+            "name": "Safari",
+            "value": 14.7
+          },
+          {
+            "name": "Edge",
+            "value": 4.07
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 2.56
+          },
+          {
+            "name": "Firefox",
+            "value": 2.29
+          },
+          {
+            "name": "Opera",
+            "value": 1.45
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/spain",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 74.04
+          },
+          {
+            "name": "Safari",
+            "value": 19.97
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.77
+          },
+          {
+            "name": "Firefox",
+            "value": 0.83
+          },
+          {
+            "name": "Opera",
+            "value": 0.79
+          },
+          {
+            "name": "Edge",
+            "value": 0.27
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/spain",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 71.79
+          },
+          {
+            "name": "Edge",
+            "value": 10.77
+          },
+          {
+            "name": "Safari",
+            "value": 5.43
+          },
+          {
+            "name": "Firefox",
+            "value": 4.9
+          },
+          {
+            "name": "Opera",
+            "value": 2.59
+          },
+          {
+            "name": "Mozilla",
+            "value": 2.31
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/spain",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 69.76
+          },
+          {
+            "name": "Safari",
+            "value": 17.98
+          },
+          {
+            "name": "Android",
+            "value": 8.29
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 1.45
+          },
+          {
+            "name": "Opera",
+            "value": 1.23
+          },
+          {
+            "name": "Edge",
+            "value": 0.61
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/spain",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 13.45
+          },
+          {
+            "name": "414x896",
+            "value": 9.87
+          },
+          {
+            "name": "360x800",
+            "value": 7.12
+          },
+          {
+            "name": "384x832",
+            "value": 6.32
+          },
+          {
+            "name": "393x873",
+            "value": 4.66
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/spain",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 15.51
+          },
+          {
+            "name": "360x800",
+            "value": 10.69
+          },
+          {
+            "name": "384x832",
+            "value": 9.86
+          },
+          {
+            "name": "393x873",
+            "value": 7.24
+          },
+          {
+            "name": "390x844",
+            "value": 6.1
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/spain",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 38.12
+          },
+          {
+            "name": "1536x864",
+            "value": 10.86
+          },
+          {
+            "name": "1366x768",
+            "value": 6.69
+          },
+          {
+            "name": "1280x720",
+            "value": 5.14
+          },
+          {
+            "name": "2560x1440",
+            "value": 4.43
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/spain",
+        "data": [
+          {
+            "name": "1280x800",
+            "value": 13.03
+          },
+          {
+            "name": "800x1280",
+            "value": 10.63
+          },
+          {
+            "name": "768x1024",
+            "value": 9.58
+          },
+          {
+            "name": "1334x800",
+            "value": 3.21
+          },
+          {
+            "name": "820x1180",
+            "value": 2.79
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/spain",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 27.65
+          },
+          {
+            "name": "Samsung",
+            "value": 26.31
+          },
+          {
+            "name": "Xiaomi",
+            "value": 25.67
+          },
+          {
+            "name": "Oppo",
+            "value": 6.56
+          },
+          {
+            "name": "Motorola",
+            "value": 2.4
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/spain",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 27.65
+          },
+          {
+            "name": "Samsung",
+            "value": 26.31
+          },
+          {
+            "name": "Xiaomi",
+            "value": 25.67
+          },
+          {
+            "name": "Oppo",
+            "value": 6.56
+          },
+          {
+            "name": "Motorola",
+            "value": 2.4
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/spain",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 36.15
+          },
+          {
+            "name": "Apple",
+            "value": 35.69
+          },
+          {
+            "name": "Xiaomi",
+            "value": 8.84
+          },
+          {
+            "name": "Unknown",
+            "value": 5.95
+          },
+          {
+            "name": "Lenovo",
+            "value": 5.3
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/spain",
+        "data": [
+          {
+            "name": "Samsung",
+            "value": 36.15
+          },
+          {
+            "name": "Apple",
+            "value": 35.69
+          },
+          {
+            "name": "Xiaomi",
+            "value": 8.84
+          },
+          {
+            "name": "Unknown",
+            "value": 5.95
+          },
+          {
+            "name": "Lenovo",
+            "value": 5.3
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/spain",
+        "data": [
+          {
+            "name": "Google",
+            "value": 93.02
+          },
+          {
+            "name": "bing",
+            "value": 3.65
+          },
+          {
+            "name": "Yahoo!",
+            "value": 2.5
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.43
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.19
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/spain",
+        "data": [
+          {
+            "name": "Google",
+            "value": 98.76
+          },
+          {
+            "name": "bing",
+            "value": 0.4
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.29
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.19
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.17
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/spain",
+        "data": [
+          {
+            "name": "Google",
+            "value": 77.53
+          },
+          {
+            "name": "bing",
+            "value": 12.3
+          },
+          {
+            "name": "Yahoo!",
+            "value": 8.81
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.81
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.25
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/spain",
+        "data": [
+          {
+            "name": "Google",
+            "value": 95.49
+          },
+          {
+            "name": "bing",
+            "value": 3.45
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.44
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.21
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.18
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/spain",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 82.55
+          },
+          {
+            "name": "Instagram",
+            "value": 7.04
+          },
+          {
+            "name": "Twitter",
+            "value": 6.2
+          },
+          {
+            "name": "Pinterest",
+            "value": 1.44
+          },
+          {
+            "name": "YouTube",
+            "value": 0.95
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/spain",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 85.71
+          },
+          {
+            "name": "Instagram",
+            "value": 7.41
+          },
+          {
+            "name": "Twitter",
+            "value": 5.09
+          },
+          {
+            "name": "YouTube",
+            "value": 0.54
+          },
+          {
+            "name": "Pinterest",
+            "value": 0.5
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/spain",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 30.85
+          },
+          {
+            "name": "Twitter",
+            "value": 23.17
+          },
+          {
+            "name": "Pinterest",
+            "value": 15.41
+          },
+          {
+            "name": "LinkedIn",
+            "value": 12.44
+          },
+          {
+            "name": "YouTube",
+            "value": 7.92
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/spain",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 75.61
+          },
+          {
+            "name": "Twitter",
+            "value": 11.79
+          },
+          {
+            "name": "Pinterest",
+            "value": 7.38
+          },
+          {
+            "name": "Instagram",
+            "value": 2.87
+          },
+          {
+            "name": "YouTube",
+            "value": 1.28
+          }
+        ]
+      }
+    }
+  }
+}

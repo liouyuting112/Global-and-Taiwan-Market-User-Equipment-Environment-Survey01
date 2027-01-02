@@ -1,0 +1,640 @@
+{
+  "country_code": "au",
+  "country_name": "澳洲",
+  "update_time": "2027-01-02 11:11:42",
+  "data": {
+    "platform": {
+      "all": {
+        "url": "https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/australia",
+        "data": [
+          {
+            "name": "Desktop",
+            "value": 49.77
+          },
+          {
+            "name": "Mobile",
+            "value": 46.91
+          },
+          {
+            "name": "Tablet",
+            "value": 3.32
+          }
+        ]
+      }
+    },
+    "os_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/os-market-share/all/australia",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 33.04
+          },
+          {
+            "name": "iOS",
+            "value": 30.6
+          },
+          {
+            "name": "Android",
+            "value": 19.99
+          },
+          {
+            "name": "OS X",
+            "value": 9.38
+          },
+          {
+            "name": "macOS",
+            "value": 4.8
+          },
+          {
+            "name": "Linux",
+            "value": 1.64
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/os-market-share/mobile/australia",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 59.8
+          },
+          {
+            "name": "Android",
+            "value": 40.19
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/os-market-share/desktop/australia",
+        "data": [
+          {
+            "name": "Windows",
+            "value": 66.98
+          },
+          {
+            "name": "OS X",
+            "value": 19.01
+          },
+          {
+            "name": "macOS",
+            "value": 9.73
+          },
+          {
+            "name": "Linux",
+            "value": 3.33
+          },
+          {
+            "name": "Chrome OS",
+            "value": 0.94
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/os-market-share/tablet/australia",
+        "data": [
+          {
+            "name": "iOS",
+            "value": 70.02
+          },
+          {
+            "name": "Android",
+            "value": 29.94
+          },
+          {
+            "name": "Linux",
+            "value": 0.04
+          }
+        ]
+      }
+    },
+    "browser_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/browser-market-share/all/australia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 49.27
+          },
+          {
+            "name": "Safari",
+            "value": 31.27
+          },
+          {
+            "name": "Edge",
+            "value": 9.75
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 3.27
+          },
+          {
+            "name": "Firefox",
+            "value": 2.86
+          },
+          {
+            "name": "Mozilla",
+            "value": 1.66
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/browser-market-share/mobile/australia",
+        "data": [
+          {
+            "name": "Safari",
+            "value": 48.72
+          },
+          {
+            "name": "Chrome",
+            "value": 43.04
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 5.94
+          },
+          {
+            "name": "Firefox",
+            "value": 1.12
+          },
+          {
+            "name": "Edge",
+            "value": 0.54
+          },
+          {
+            "name": "Opera",
+            "value": 0.29
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/browser-market-share/desktop/australia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 55.06
+          },
+          {
+            "name": "Edge",
+            "value": 18.92
+          },
+          {
+            "name": "Safari",
+            "value": 14.36
+          },
+          {
+            "name": "Firefox",
+            "value": 4.68
+          },
+          {
+            "name": "Mozilla",
+            "value": 3.34
+          },
+          {
+            "name": "Opera",
+            "value": 1.56
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/browser-market-share/tablet/australia",
+        "data": [
+          {
+            "name": "Chrome",
+            "value": 51.63
+          },
+          {
+            "name": "Safari",
+            "value": 38.82
+          },
+          {
+            "name": "Samsung Internet",
+            "value": 4.81
+          },
+          {
+            "name": "Android",
+            "value": 3.4
+          },
+          {
+            "name": "Edge",
+            "value": 0.77
+          },
+          {
+            "name": "Opera",
+            "value": 0.36
+          }
+        ]
+      }
+    },
+    "resolution_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/all/australia",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 14.0
+          },
+          {
+            "name": "1920x1080",
+            "value": 12.7
+          },
+          {
+            "name": "390x844",
+            "value": 5.28
+          },
+          {
+            "name": "1536x864",
+            "value": 4.14
+          },
+          {
+            "name": "384x832",
+            "value": 3.47
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/mobile/australia",
+        "data": [
+          {
+            "name": "414x896",
+            "value": 29.54
+          },
+          {
+            "name": "390x844",
+            "value": 11.16
+          },
+          {
+            "name": "384x832",
+            "value": 7.22
+          },
+          {
+            "name": "360x800",
+            "value": 6.46
+          },
+          {
+            "name": "360x780",
+            "value": 4.1
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/desktop/australia",
+        "data": [
+          {
+            "name": "1920x1080",
+            "value": 25.65
+          },
+          {
+            "name": "1536x864",
+            "value": 8.4
+          },
+          {
+            "name": "2560x1440",
+            "value": 6.46
+          },
+          {
+            "name": "1280x720",
+            "value": 5.04
+          },
+          {
+            "name": "1366x768",
+            "value": 4.22
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/screen-resolution-stats/tablet/australia",
+        "data": [
+          {
+            "name": "768x1024",
+            "value": 12.76
+          },
+          {
+            "name": "800x1280",
+            "value": 5.69
+          },
+          {
+            "name": "1280x800",
+            "value": 5.62
+          },
+          {
+            "name": "820x1180",
+            "value": 5.21
+          },
+          {
+            "name": "810x1080",
+            "value": 5.21
+          }
+        ]
+      }
+    },
+    "vendor_mobile": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/australia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 59.8
+          },
+          {
+            "name": "Samsung",
+            "value": 26.03
+          },
+          {
+            "name": "Google",
+            "value": 3.64
+          },
+          {
+            "name": "Unknown",
+            "value": 2.82
+          },
+          {
+            "name": "Oppo",
+            "value": 2.45
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/vendor-market-share/mobile/australia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 59.8
+          },
+          {
+            "name": "Samsung",
+            "value": 26.03
+          },
+          {
+            "name": "Google",
+            "value": 3.64
+          },
+          {
+            "name": "Unknown",
+            "value": 2.82
+          },
+          {
+            "name": "Oppo",
+            "value": 2.45
+          }
+        ]
+      }
+    },
+    "vendor_tablet": {
+      "all": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/australia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 70.0
+          },
+          {
+            "name": "Samsung",
+            "value": 23.33
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.6
+          },
+          {
+            "name": "Unknown",
+            "value": 1.66
+          },
+          {
+            "name": "Amazon",
+            "value": 0.5
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/vendor-market-share/tablet/australia",
+        "data": [
+          {
+            "name": "Apple",
+            "value": 70.0
+          },
+          {
+            "name": "Samsung",
+            "value": 23.33
+          },
+          {
+            "name": "Lenovo",
+            "value": 3.6
+          },
+          {
+            "name": "Unknown",
+            "value": 1.66
+          },
+          {
+            "name": "Amazon",
+            "value": 0.5
+          }
+        ]
+      }
+    },
+    "search_engine_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/all/australia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 88.25
+          },
+          {
+            "name": "bing",
+            "value": 8.7
+          },
+          {
+            "name": "Yahoo!",
+            "value": 1.64
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.95
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.19
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/mobile/australia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.35
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.9
+          },
+          {
+            "name": "bing",
+            "value": 0.7
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.57
+          },
+          {
+            "name": "Ecosia",
+            "value": 0.2
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/desktop/australia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 76.01
+          },
+          {
+            "name": "bing",
+            "value": 19.4
+          },
+          {
+            "name": "Yahoo!",
+            "value": 3.1
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 1.06
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.19
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/search-engine-market-share/tablet/australia",
+        "data": [
+          {
+            "name": "Google",
+            "value": 97.69
+          },
+          {
+            "name": "bing",
+            "value": 1.03
+          },
+          {
+            "name": "Yahoo!",
+            "value": 0.49
+          },
+          {
+            "name": "DuckDuckGo",
+            "value": 0.47
+          },
+          {
+            "name": "YANDEX",
+            "value": 0.23
+          }
+        ]
+      }
+    },
+    "social_media_all": {
+      "all": {
+        "url": "https://gs.statcounter.com/social-media-stats/all/australia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 74.53
+          },
+          {
+            "name": "Twitter",
+            "value": 10.38
+          },
+          {
+            "name": "Instagram",
+            "value": 4.64
+          },
+          {
+            "name": "Pinterest",
+            "value": 4.12
+          },
+          {
+            "name": "reddit",
+            "value": 3.92
+          }
+        ]
+      },
+      "mobile": {
+        "url": "https://gs.statcounter.com/social-media-stats/mobile/australia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 76.57
+          },
+          {
+            "name": "Twitter",
+            "value": 10.84
+          },
+          {
+            "name": "Instagram",
+            "value": 5.62
+          },
+          {
+            "name": "reddit",
+            "value": 3.63
+          },
+          {
+            "name": "YouTube",
+            "value": 1.67
+          }
+        ]
+      },
+      "desktop": {
+        "url": "https://gs.statcounter.com/social-media-stats/desktop/australia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 64.3
+          },
+          {
+            "name": "Pinterest",
+            "value": 13.45
+          },
+          {
+            "name": "Twitter",
+            "value": 9.64
+          },
+          {
+            "name": "reddit",
+            "value": 6.02
+          },
+          {
+            "name": "YouTube",
+            "value": 3.71
+          }
+        ]
+      },
+      "tablet": {
+        "url": "https://gs.statcounter.com/social-media-stats/tablet/australia",
+        "data": [
+          {
+            "name": "Facebook",
+            "value": 76.27
+          },
+          {
+            "name": "Pinterest",
+            "value": 11.69
+          },
+          {
+            "name": "Twitter",
+            "value": 6.5
+          },
+          {
+            "name": "Instagram",
+            "value": 2.41
+          },
+          {
+            "name": "reddit",
+            "value": 1.87
+          }
+        ]
+      }
+    }
+  }
+}
